@@ -1,0 +1,27 @@
+{
+  "group": "Digit permutations; row permutations within bands and band permutations; column permutations within stacks and stack permutations; transpose",
+  "n": {
+    "train": 1000,
+    "monitor": 512,
+    "test": 422786
+  },
+  "transformed_positive_checks": 20,
+  "pairs": {
+    "train_vs_test": {
+      "signature_candidates": 14516,
+      "equivalent_pairs": 0,
+      "matches": []
+    },
+    "monitor_vs_test": {
+      "signature_candidates": 5578,
+      "equivalent_pairs": 0,
+      "matches": []
+    },
+    "train_vs_monitor": {
+      "signature_candidates": 11,
+      "equivalent_pairs": 0,
+      "matches": []
+    }
+  },
+  "input_sha256": "cc1050de0b4c2a79fdccc2ede6c2e13bfe0a5cb12ed3993d7b4a8624b888dc9a"
+}

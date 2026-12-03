@@ -1,0 +1,47 @@
+{
+  "status": "complete; independent saved-prediction recount and scientific review pending",
+  "summaries": {
+    "release_margin001/queries": {
+      "n": 40,
+      "first_draw_correct": 16,
+      "endpoint_coverage": 16,
+      "all_step_coverage": 20,
+      "residual_selected": 16,
+      "q_selected": 16
+    },
+    "release_margin001/demonstrations": {
+      "n": 150,
+      "first_draw_correct": 140,
+      "endpoint_coverage": 140,
+      "all_step_coverage": 145,
+      "residual_selected": 140,
+      "q_selected": 140
+    },
+    "strict_margin000/queries": {
+      "n": 40,
+      "first_draw_correct": 16,
+      "endpoint_coverage": 16,
+      "all_step_coverage": 20,
+      "residual_selected": 16,
+      "q_selected": 16
+    },
+    "strict_margin000/demonstrations": {
+      "n": 150,
+      "first_draw_correct": 140,
+      "endpoint_coverage": 140,
+      "all_step_coverage": 145,
+      "residual_selected": 140,
+      "q_selected": 140
+    },
+    "release_margin001_deranged_ids/demonstrations": {
+      "n": 150,
+      "first_draw_correct": 13,
+      "endpoint_coverage": 13,
+      "all_step_coverage": 30,
+      "residual_selected": 13,
+      "q_selected": 13
+    }
+  },
+  "pilot_trajectory_mismatches": 0,
+  "wall_seconds": 3017.1125609874725
+}

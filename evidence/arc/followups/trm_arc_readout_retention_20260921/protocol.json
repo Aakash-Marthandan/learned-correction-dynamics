@@ -1,0 +1,264 @@
+{
+  "model": "alphaXiv TRM ARC-AGI-1 h3l4",
+  "exploratory": true,
+  "args": {
+    "assets": "archive:runs/field_ckpts",
+    "checkpoint": "archive:runs/field_ckpts/ckpts/trm_arc1/step_259320_arc_ag1_attn_type_h3l4",
+    "out": "paper/final draft/experiments/trm_arc_readout_retention_20260921",
+    "device": "mps",
+    "n": 40,
+    "depth": 16,
+    "horizon": 8,
+    "seed": 20260921,
+    "batch": 8
+  },
+  "torch": "2.14.0",
+  "numpy": "2.5.2",
+  "dtype": "float32",
+  "config": {
+    "halt_exploration_prob": 0.1,
+    "halt_max_steps": 16,
+    "H_cycles": 3,
+    "L_cycles": 4,
+    "H_layers": 0,
+    "L_layers": 2,
+    "hidden_size": 512,
+    "num_heads": 8,
+    "expansion": 4,
+    "puzzle_emb_ndim": 512,
+    "pos_encodings": "rope",
+    "forward_dtype": "float32",
+    "mlp_t": false,
+    "puzzle_emb_len": 16,
+    "no_ACT_continue": true,
+    "batch_size": 1,
+    "seq_len": 900,
+    "vocab_size": 12,
+    "num_puzzle_identifiers": 876406
+  },
+  "source_commit": "413f2f5c290e4091fda8efd73c7a2b3e329e1527",
+  "source_hashes": {
+    "paper/tools/arc_readout_retention.py": "42a75874446e25fd58af70ff233c63db26eb5669a704153ce60808aaf7a8328d",
+    "paper/code/adapters/arc/field_models_arc.py": "5068231f3620d0270691b37501def6823f4942e72a17a1bcf66ce640b049ac9c",
+    "paper/code/adapters/arc/arc_shims/mps_patches.py": "e02b529050b54b4e9f9f42942ff6a49f7d3b8a33a740fee84610ef54992f2944",
+    "runs/field_ckpts/src/TRM_alphaxiv/src/trm/models/architectures/trm.py": "6b16cdc698021ebfed3dfb521c5fa0f7f32660386ec78ce7d40c6dd3f60a78ad",
+    "runs/field_ckpts/src/TRM_alphaxiv/src/trm/models/layers.py": "c8e626e6105477b3fdd408ec10dc2feacf24bcf4547b74b2b1816d07c8d89f00",
+    "runs/field_ckpts/src/TRM_alphaxiv/src/trm/models/sparse_embedding.py": "7653074ef200178ecc7aeffeb69329396c2f0cc264801e3800f9109ef63eed43",
+    "runs/field_ckpts/src/TRM_alphaxiv/src/trm/evaluation/arc.py": "0a7f3b3de3aca23703debf35f606eb542a1a85518c1e3f1bb090eaa40d09ad63",
+    "paper/code/evidence/arc/model_data/canonical.npz": "d53f0c75ac33f35fed0740cde60702e61980837b5565caa9a4784a5ff572cf82",
+    "runs/field_ckpts/ckpts/trm_arc1/step_259320_arc_ag1_attn_type_h3l4": "98ec606e68ac1448bdd60c3dcbca9666f3d183b8debde46f33b202f32db273a1"
+  },
+  "population": 419,
+  "query_indices": [
+    22,
+    40,
+    59,
+    67,
+    75,
+    79,
+    82,
+    94,
+    97,
+    102,
+    121,
+    124,
+    126,
+    134,
+    147,
+    149,
+    167,
+    172,
+    179,
+    184,
+    185,
+    205,
+    209,
+    222,
+    223,
+    229,
+    238,
+    257,
+    269,
+    272,
+    273,
+    296,
+    304,
+    326,
+    363,
+    373,
+    386,
+    397,
+    406,
+    418
+  ],
+  "row_keys": [
+    [
+      "c3202e5a",
+      0
+    ],
+    [
+      "4e45f183",
+      0
+    ],
+    [
+      "1acc24af",
+      0
+    ],
+    [
+      "ed98d772",
+      0
+    ],
+    [
+      "47996f11",
+      0
+    ],
+    [
+      "9c56f360",
+      0
+    ],
+    [
+      "4acc7107",
+      0
+    ],
+    [
+      "bf699163",
+      0
+    ],
+    [
+      "cad67732",
+      0
+    ],
+    [
+      "3f23242b",
+      0
+    ],
+    [
+      "2685904e",
+      0
+    ],
+    [
+      "c48954c1",
+      0
+    ],
+    [
+      "c074846d",
+      0
+    ],
+    [
+      "baf41dbf",
+      0
+    ],
+    [
+      "12422b43",
+      0
+    ],
+    [
+      "992798f6",
+      0
+    ],
+    [
+      "009d5c81",
+      0
+    ],
+    [
+      "d4b1c2b1",
+      0
+    ],
+    [
+      "319f2597",
+      0
+    ],
+    [
+      "e345f17b",
+      1
+    ],
+    [
+      "85fa5666",
+      0
+    ],
+    [
+      "506d28a5",
+      0
+    ],
+    [
+      "414297c0",
+      0
+    ],
+    [
+      "aa300dc3",
+      0
+    ],
+    [
+      "15663ba9",
+      0
+    ],
+    [
+      "e7b06bea",
+      0
+    ],
+    [
+      "070dd51e",
+      0
+    ],
+    [
+      "7ee1c6ea",
+      0
+    ],
+    [
+      "20981f0e",
+      0
+    ],
+    [
+      "9110e3c5",
+      1
+    ],
+    [
+      "67b4a34d",
+      0
+    ],
+    [
+      "a3f84088",
+      0
+    ],
+    [
+      "c62e2108",
+      0
+    ],
+    [
+      "af24b4cc",
+      0
+    ],
+    [
+      "55059096",
+      0
+    ],
+    [
+      "4852f2fa",
+      0
+    ],
+    [
+      "e872b94a",
+      0
+    ],
+    [
+      "782b5218",
+      0
+    ],
+    [
+      "dc2e9a9d",
+      0
+    ],
+    [
+      "62ab2642",
+      0
+    ]
+  ],
+  "branches": [
+    "untouched",
+    "corrected_preserve_fast",
+    "corrected_reset_fast"
+  ],
+  "injection": "one-time minimum-norm realization of predicted/target logit swaps at D; no edit to already grid-correct rows; PAD/EOS included otherwise",
+  "retention": "all H subsequent cropped grids exact, after verified exact readout at intervention time",
+  "limitation": "readout correctness does not validate a semantic answer encoding; negative retention cannot establish absent rules or fixed points"
+}

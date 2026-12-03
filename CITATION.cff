@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, weights or records, please cite the paper."
+title: "Learned Correction Dynamics in Recursive Reasoning Models: code, weights and records"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Aakash-Marthandan/learned-correction-dynamics"
+authors:
+  - family-names: Marthandan
+    given-names: Aakash
+    affiliation: "The City College of New York, CUNY"
+  - family-names: Raja
+    given-names: Anita
+    affiliation: "Hunter College, CUNY"
+preferred-citation:
+  type: unpublished
+  notes: "Manuscript"
+  title: "Learned Correction Dynamics in Recursive Reasoning Models"
+  authors:
+    - family-names: Marthandan
+      given-names: Aakash
+      affiliation: "The City College of New York, CUNY"
+    - family-names: Raja
+      given-names: Anita
+      affiliation: "Hunter College, CUNY"
+  year: 2026

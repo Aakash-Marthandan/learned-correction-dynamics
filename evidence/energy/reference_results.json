@@ -1,0 +1,502 @@
+{
+  "two_state": {
+    "confirmation_puzzles": 96,
+    "uniform_confirmation": 32,
+    "historical_failure_confirmation": 64,
+    "precompletion_eligible_puzzles": 83,
+    "puzzles_completing_after_iteration_one": 79,
+    "all_eight_negative_mean_endpoint": true,
+    "all_eight_have_rises": true,
+    "potentials": {
+      "peer_collision": {
+        "mean_endpoint_change": -0.035847374225792226,
+        "end_below_start_fraction": 0.9270833333333334,
+        "precompletion_increase_fraction": 0.47602972400987986,
+        "whole_precompletion_nonincreasing_fraction": 0.08433734939759036,
+        "maximum_precompletion_increase": 0.0394700796019644,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.169658267065034,
+        "endpoint_mean_interval": [
+          -0.03966558418531096,
+          -0.03177125495839222
+        ]
+      },
+      "unit_balance": {
+        "mean_endpoint_change": -0.0005003687329830734,
+        "end_below_start_fraction": 0.8541666666666666,
+        "precompletion_increase_fraction": 0.2762095731000763,
+        "whole_precompletion_nonincreasing_fraction": 0.3132530120481928,
+        "maximum_precompletion_increase": 0.0034835459537108622,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 0.7031415452488348,
+        "endpoint_mean_interval": [
+          -0.0005641351300429116,
+          -0.0004378033266231651
+        ]
+      },
+      "gini": {
+        "mean_endpoint_change": -0.3240125117104602,
+        "end_below_start_fraction": 0.9270833333333334,
+        "precompletion_increase_fraction": 0.4783858078950213,
+        "whole_precompletion_nonincreasing_fraction": 0.08433734939759036,
+        "maximum_precompletion_increase": 0.37540950671684586,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.1680920215754758,
+        "endpoint_mean_interval": [
+          -0.3590767644060166,
+          -0.2844882616552035
+        ]
+      },
+      "entropy": {
+        "mean_endpoint_change": -0.23572542788380027,
+        "end_below_start_fraction": 0.9270833333333334,
+        "precompletion_increase_fraction": 0.46916529968443504,
+        "whole_precompletion_nonincreasing_fraction": 0.08433734939759036,
+        "maximum_precompletion_increase": 0.2624011052922145,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.1669764952672341,
+        "endpoint_mean_interval": [
+          -0.26207377300939627,
+          -0.20916094546643457
+        ]
+      },
+      "clue_mismatch": {
+        "mean_endpoint_change": -0.00041722705963820236,
+        "end_below_start_fraction": 0.96875,
+        "precompletion_increase_fraction": 0.3459253004522317,
+        "whole_precompletion_nonincreasing_fraction": 0.1927710843373494,
+        "maximum_precompletion_increase": 0.001698396306637164,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.15688749338529,
+        "endpoint_mean_interval": [
+          -0.0004599828506047368,
+          -0.00037031680055327697
+        ]
+      },
+      "fixed_collision_gini_clue": {
+        "mean_endpoint_change": -0.36027711299589055,
+        "end_below_start_fraction": 0.9270833333333334,
+        "precompletion_increase_fraction": 0.47403644174551324,
+        "whole_precompletion_nonincreasing_fraction": 0.08433734939759036,
+        "maximum_precompletion_increase": 0.41408313059357316,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.168238234721566,
+        "endpoint_mean_interval": [
+          -0.4004902342019986,
+          -0.3182781330858565
+        ]
+      },
+      "fixed_all_constraints_gini_clue": {
+        "mean_endpoint_change": -0.36077748172887364,
+        "end_below_start_fraction": 0.9270833333333334,
+        "precompletion_increase_fraction": 0.4741320623230616,
+        "whole_precompletion_nonincreasing_fraction": 0.08433734939759036,
+        "maximum_precompletion_increase": 0.41087209237026384,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.16760743612663,
+        "endpoint_mean_interval": [
+          -0.4013472418312328,
+          -0.31819014931414114
+        ]
+      },
+      "fitted_nonnegative_potential": {
+        "mean_endpoint_change": -1.9078423946868224,
+        "end_below_start_fraction": 0.9375,
+        "precompletion_increase_fraction": 0.40067312205866423,
+        "whole_precompletion_nonincreasing_fraction": 0.14457831325301204,
+        "maximum_precompletion_increase": 1.1274559449320425,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0801219270748517,
+        "endpoint_mean_interval": [
+          -2.0865810849063875,
+          -1.711019240204365
+        ]
+      }
+    },
+    "explicit_constraint_update": {
+      "frozen_eta": 10.0,
+      "persistence_mse": 0.013372795328090294,
+      "constraint_mse": 0.013375915026639776,
+      "fractional_mse_gain": -0.000393097064079071,
+      "fractional_mse_gain_interval": [
+        -0.0009282339991912226,
+        0.0002698283992736926
+      ]
+    }
+  },
+  "two_state_dropout": {
+    "confirmation_puzzles": 96,
+    "uniform_confirmation": 32,
+    "historical_failure_confirmation": 64,
+    "precompletion_eligible_puzzles": 85,
+    "puzzles_completing_after_iteration_one": 85,
+    "all_eight_negative_mean_endpoint": true,
+    "all_eight_have_rises": true,
+    "potentials": {
+      "peer_collision": {
+        "mean_endpoint_change": -0.04388836759221553,
+        "end_below_start_fraction": 1.0,
+        "precompletion_increase_fraction": 0.3548311758952334,
+        "whole_precompletion_nonincreasing_fraction": 0.29411764705882354,
+        "maximum_precompletion_increase": 0.018359382621023997,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0417815236655157,
+        "endpoint_mean_interval": [
+          -0.04759379993388309,
+          -0.03999758762164626
+        ]
+      },
+      "unit_balance": {
+        "mean_endpoint_change": -0.000400122928542224,
+        "end_below_start_fraction": 0.8958333333333334,
+        "precompletion_increase_fraction": 0.29802572464283905,
+        "whole_precompletion_nonincreasing_fraction": 0.3058823529411765,
+        "maximum_precompletion_increase": 0.0008974018124532233,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 0.9107688533304114,
+        "endpoint_mean_interval": [
+          -0.00044145905788434006,
+          -0.00035851579725470437
+        ]
+      },
+      "gini": {
+        "mean_endpoint_change": -0.39685194618464914,
+        "end_below_start_fraction": 1.0,
+        "precompletion_increase_fraction": 0.3584886429366209,
+        "whole_precompletion_nonincreasing_fraction": 0.29411764705882354,
+        "maximum_precompletion_increase": 0.16309210413065833,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0387595011647854,
+        "endpoint_mean_interval": [
+          -0.4277243552748,
+          -0.3632498008000467
+        ]
+      },
+      "entropy": {
+        "mean_endpoint_change": -0.2905848885799474,
+        "end_below_start_fraction": 1.0,
+        "precompletion_increase_fraction": 0.3524438295193329,
+        "whole_precompletion_nonincreasing_fraction": 0.29411764705882354,
+        "maximum_precompletion_increase": 0.10865416592445348,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0346837642052387,
+        "endpoint_mean_interval": [
+          -0.314953205737347,
+          -0.2665497614307982
+        ]
+      },
+      "clue_mismatch": {
+        "mean_endpoint_change": -0.0007988321888534569,
+        "end_below_start_fraction": 1.0,
+        "precompletion_increase_fraction": 0.2463927042267465,
+        "whole_precompletion_nonincreasing_fraction": 0.36470588235294116,
+        "maximum_precompletion_increase": 0.004746825707083957,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 0.6249063414894025,
+        "endpoint_mean_interval": [
+          -0.0008541145805817738,
+          -0.0007395913632686492
+        ]
+      },
+      "fixed_collision_gini_clue": {
+        "mean_endpoint_change": -0.44153914596571814,
+        "end_below_start_fraction": 1.0,
+        "precompletion_increase_fraction": 0.35854880336442846,
+        "whole_precompletion_nonincreasing_fraction": 0.29411764705882354,
+        "maximum_precompletion_increase": 0.1815584245221732,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0384297883710176,
+        "endpoint_mean_interval": [
+          -0.4768526519601507,
+          -0.4058794523222677
+        ]
+      },
+      "fixed_all_constraints_gini_clue": {
+        "mean_endpoint_change": -0.44193926889426044,
+        "end_below_start_fraction": 1.0,
+        "precompletion_increase_fraction": 0.35854880336442846,
+        "whole_precompletion_nonincreasing_fraction": 0.29411764705882354,
+        "maximum_precompletion_increase": 0.1814424636929977,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0383174671127142,
+        "endpoint_mean_interval": [
+          -0.47699116132325153,
+          -0.4044520458265937
+        ]
+      },
+      "fitted_nonnegative_potential": {
+        "mean_endpoint_change": -2.690192693661617,
+        "end_below_start_fraction": 1.0,
+        "precompletion_increase_fraction": 0.3386208946373379,
+        "whole_precompletion_nonincreasing_fraction": 0.29411764705882354,
+        "maximum_precompletion_increase": 0.855397379315304,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0190851966540175,
+        "endpoint_mean_interval": [
+          -2.8955069418893324,
+          -2.4846728544535774
+        ]
+      }
+    },
+    "explicit_constraint_update": {
+      "frozen_eta": 56.23413251903491,
+      "persistence_mse": 0.01579657272991593,
+      "constraint_mse": 0.01575979799015116,
+      "fractional_mse_gain": 0.00035726440825858605,
+      "fractional_mse_gain_interval": [
+        -0.0025427505633739823,
+        0.003939115941850638
+      ]
+    }
+  },
+  "one_state": {
+    "confirmation_puzzles": 96,
+    "uniform_confirmation": 32,
+    "historical_failure_confirmation": 64,
+    "precompletion_eligible_puzzles": 85,
+    "puzzles_completing_after_iteration_one": 61,
+    "all_eight_negative_mean_endpoint": true,
+    "all_eight_have_rises": true,
+    "potentials": {
+      "peer_collision": {
+        "mean_endpoint_change": -0.027388961818907247,
+        "end_below_start_fraction": 0.7708333333333334,
+        "precompletion_increase_fraction": 0.4183313613483747,
+        "whole_precompletion_nonincreasing_fraction": 0.16470588235294117,
+        "maximum_precompletion_increase": 0.044983284206059695,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.070093819298497,
+        "endpoint_mean_interval": [
+          -0.032621087651519484,
+          -0.021971321963730427
+        ]
+      },
+      "unit_balance": {
+        "mean_endpoint_change": -0.0007022371478211091,
+        "end_below_start_fraction": 0.9166666666666666,
+        "precompletion_increase_fraction": 0.3606114092469965,
+        "whole_precompletion_nonincreasing_fraction": 0.2235294117647059,
+        "maximum_precompletion_increase": 0.0013373160860338667,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 0.6061410221423613,
+        "endpoint_mean_interval": [
+          -0.0007971608276537703,
+          -0.0006057252479243837
+        ]
+      },
+      "gini": {
+        "mean_endpoint_change": -0.24247007097117657,
+        "end_below_start_fraction": 0.78125,
+        "precompletion_increase_fraction": 0.42288963295956444,
+        "whole_precompletion_nonincreasing_fraction": 0.16470588235294117,
+        "maximum_precompletion_increase": 0.4154326803569569,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.077601147243974,
+        "endpoint_mean_interval": [
+          -0.28793130790323945,
+          -0.19293731336846792
+        ]
+      },
+      "entropy": {
+        "mean_endpoint_change": -0.1812979615617204,
+        "end_below_start_fraction": 0.78125,
+        "precompletion_increase_fraction": 0.4106371293689321,
+        "whole_precompletion_nonincreasing_fraction": 0.17647058823529413,
+        "maximum_precompletion_increase": 0.2873863272005589,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.068154703861201,
+        "endpoint_mean_interval": [
+          -0.21799324730489494,
+          -0.14409346265503242
+        ]
+      },
+      "clue_mismatch": {
+        "mean_endpoint_change": -0.002398194834486503,
+        "end_below_start_fraction": 0.78125,
+        "precompletion_increase_fraction": 0.4132441753389864,
+        "whole_precompletion_nonincreasing_fraction": 0.16470588235294117,
+        "maximum_precompletion_increase": 0.002592458581217913,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0853389845395227,
+        "endpoint_mean_interval": [
+          -0.0028175904905838674,
+          -0.001969386287896337
+        ]
+      },
+      "fixed_collision_gini_clue": {
+        "mean_endpoint_change": -0.27225722762457033,
+        "end_below_start_fraction": 0.78125,
+        "precompletion_increase_fraction": 0.4207965352897869,
+        "whole_precompletion_nonincreasing_fraction": 0.16470588235294117,
+        "maximum_precompletion_increase": 0.4629565450390111,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0769150283313844,
+        "endpoint_mean_interval": [
+          -0.3257374478541807,
+          -0.21787522623469058
+        ]
+      },
+      "fixed_all_constraints_gini_clue": {
+        "mean_endpoint_change": -0.2729594647723914,
+        "end_below_start_fraction": 0.78125,
+        "precompletion_increase_fraction": 0.42157462430317,
+        "whole_precompletion_nonincreasing_fraction": 0.16470588235294117,
+        "maximum_precompletion_increase": 0.46219008163747655,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0760360850092725,
+        "endpoint_mean_interval": [
+          -0.32692745003953033,
+          -0.21716705902463507
+        ]
+      },
+      "fitted_nonnegative_potential": {
+        "mean_endpoint_change": -1.412362428179554,
+        "end_below_start_fraction": 0.8958333333333334,
+        "precompletion_increase_fraction": 0.34457557630799635,
+        "whole_precompletion_nonincreasing_fraction": 0.23529411764705882,
+        "maximum_precompletion_increase": 1.0810526851486033,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 0.958849147022699,
+        "endpoint_mean_interval": [
+          -1.6174300097924674,
+          -1.1904331082746096
+        ]
+      }
+    },
+    "explicit_constraint_update": {
+      "frozen_eta": 10.0,
+      "persistence_mse": 0.01098616643888983,
+      "constraint_mse": 0.010987257396898932,
+      "fractional_mse_gain": -0.0012455985225029848,
+      "fractional_mse_gain_interval": [
+        -0.002017634207860023,
+        -0.0003708959622378229
+      ]
+    }
+  },
+  "one_state_dropout": {
+    "confirmation_puzzles": 96,
+    "uniform_confirmation": 32,
+    "historical_failure_confirmation": 64,
+    "precompletion_eligible_puzzles": 84,
+    "puzzles_completing_after_iteration_one": 78,
+    "all_eight_negative_mean_endpoint": true,
+    "all_eight_have_rises": true,
+    "potentials": {
+      "peer_collision": {
+        "mean_endpoint_change": -0.03748570981592143,
+        "end_below_start_fraction": 0.8854166666666666,
+        "precompletion_increase_fraction": 0.36512081983822614,
+        "whole_precompletion_nonincreasing_fraction": 0.2619047619047619,
+        "maximum_precompletion_increase": 0.03679195758234144,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0890258922040612,
+        "endpoint_mean_interval": [
+          -0.041864465168335176,
+          -0.032808433452375316
+        ]
+      },
+      "unit_balance": {
+        "mean_endpoint_change": -0.0004855993264600876,
+        "end_below_start_fraction": 0.90625,
+        "precompletion_increase_fraction": 0.24808598354418138,
+        "whole_precompletion_nonincreasing_fraction": 0.39285714285714285,
+        "maximum_precompletion_increase": 0.0006088376730663228,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 0.6875002192605134,
+        "endpoint_mean_interval": [
+          -0.0005432268114129251,
+          -0.00043097412524594706
+        ]
+      },
+      "gini": {
+        "mean_endpoint_change": -0.33701242468785303,
+        "end_below_start_fraction": 0.8854166666666666,
+        "precompletion_increase_fraction": 0.3675689111101323,
+        "whole_precompletion_nonincreasing_fraction": 0.2619047619047619,
+        "maximum_precompletion_increase": 0.3502976801883642,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0929985231214465,
+        "endpoint_mean_interval": [
+          -0.37444327539994937,
+          -0.2968947945714659
+        ]
+      },
+      "entropy": {
+        "mean_endpoint_change": -0.2499283605655195,
+        "end_below_start_fraction": 0.8854166666666666,
+        "precompletion_increase_fraction": 0.37749322941415714,
+        "whole_precompletion_nonincreasing_fraction": 0.25,
+        "maximum_precompletion_increase": 0.25590547589834617,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0868853142791994,
+        "endpoint_mean_interval": [
+          -0.27891532791618895,
+          -0.2203651023657763
+        ]
+      },
+      "clue_mismatch": {
+        "mean_endpoint_change": -0.004855729202103697,
+        "end_below_start_fraction": 0.90625,
+        "precompletion_increase_fraction": 0.3061842037061803,
+        "whole_precompletion_nonincreasing_fraction": 0.30952380952380953,
+        "maximum_precompletion_increase": 0.002695411733576237,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 0.9567859615732593,
+        "endpoint_mean_interval": [
+          -0.005302278759056377,
+          -0.004378057983198497
+        ]
+      },
+      "fixed_collision_gini_clue": {
+        "mean_endpoint_change": -0.3793538637058782,
+        "end_below_start_fraction": 0.8854166666666666,
+        "precompletion_increase_fraction": 0.3726215013502627,
+        "whole_precompletion_nonincreasing_fraction": 0.25,
+        "maximum_precompletion_increase": 0.3897850495042819,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0909348165919786,
+        "endpoint_mean_interval": [
+          -0.4231271507382626,
+          -0.3335445386838287
+        ]
+      },
+      "fixed_all_constraints_gini_clue": {
+        "mean_endpoint_change": -0.3798394630323383,
+        "end_below_start_fraction": 0.8854166666666666,
+        "precompletion_increase_fraction": 0.37375528819833526,
+        "whole_precompletion_nonincreasing_fraction": 0.25,
+        "maximum_precompletion_increase": 0.38968136210157467,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.0904527896225622,
+        "endpoint_mean_interval": [
+          -0.4249162489475847,
+          -0.33387056139795046
+        ]
+      },
+      "fitted_nonnegative_potential": {
+        "mean_endpoint_change": -1.9475111133435787,
+        "end_below_start_fraction": 0.90625,
+        "precompletion_increase_fraction": 0.3246659237662024,
+        "whole_precompletion_nonincreasing_fraction": 0.2976190476190476,
+        "maximum_precompletion_increase": 1.5488148566869073,
+        "any_rising_transition": true,
+        "completing_share_of_first_to_solution_change": 1.01825849842651,
+        "endpoint_mean_interval": [
+          -2.1458062614925297,
+          -1.7432137067866575
+        ]
+      }
+    },
+    "explicit_constraint_update": {
+      "frozen_eta": 56.23413251903491,
+      "persistence_mse": 0.015925045454648016,
+      "constraint_mse": 0.015970843501101832,
+      "fractional_mse_gain": -0.006307551797020326,
+      "fractional_mse_gain_interval": [
+        -0.009968009319855593,
+        -0.0024623150584861496
+      ]
+    }
+  }
+}

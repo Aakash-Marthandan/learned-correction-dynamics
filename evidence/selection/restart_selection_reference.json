@@ -1,0 +1,102 @@
+{
+  "example_loss_with_lowest_test_id": {
+    "128": {
+      "correct_candidates": 121,
+      "winning_correct": false,
+      "winning_draw": 33,
+      "winning_residual": 0.0030002593994140625
+    },
+    "8": {
+      "correct_candidates": 8,
+      "winning_correct": true,
+      "winning_draw": 4,
+      "winning_residual": 0.006511688232421875
+    },
+    "test_id": 151
+  },
+  "nested_pools": {
+    "1": {
+      "covered": 18425,
+      "missed": 0,
+      "selected": 18425,
+      "uncovered": 1575
+    },
+    "128": {
+      "covered": 19941,
+      "missed": 1445,
+      "selected": 18496,
+      "uncovered": 59
+    },
+    "16": {
+      "covered": 19643,
+      "missed": 533,
+      "selected": 19110,
+      "uncovered": 357
+    },
+    "2": {
+      "covered": 19002,
+      "missed": 210,
+      "selected": 18792,
+      "uncovered": 998
+    },
+    "32": {
+      "covered": 19766,
+      "missed": 751,
+      "selected": 19015,
+      "uncovered": 234
+    },
+    "4": {
+      "covered": 19295,
+      "missed": 294,
+      "selected": 19001,
+      "uncovered": 705
+    },
+    "64": {
+      "covered": 19869,
+      "missed": 1037,
+      "selected": 18832,
+      "uncovered": 131
+    },
+    "8": {
+      "covered": 19492,
+      "missed": 393,
+      "selected": 19099,
+      "uncovered": 508
+    }
+  },
+  "paired_8_to_128": {
+    "correct_returns_overturned": 1205,
+    "gains_already_covered_at_8": 230,
+    "losses_to_a_new_strictly_lower_score": 1205,
+    "losses_with_correct_majority": 1146,
+    "losses_with_exactly_half_correct": 1,
+    "losses_with_fewer_than_half_correct": 58,
+    "median_correct_among_128_on_losses": 124.0,
+    "newly_covered_and_returned": 372,
+    "newly_covered_but_wrong_return": 77,
+    "solutions_newly_covered": 449,
+    "wrong_returns_corrected": 602
+  },
+  "puzzles": 20000,
+  "retrospective_checks": {
+    "full_bank_accuracy_pct": 92.47999999999999,
+    "net_decline_8_to_128_at_least": 594,
+    "plurality_gain_over_residual_rule_at_least": 199,
+    "plurality_returns_at_128_at_least": 18695,
+    "tied_minimum_bounds": {
+      "128": {
+        "lower": 18492,
+        "upper": 18504
+      },
+      "8": {
+        "lower": 19098,
+        "upper": 19100
+      }
+    },
+    "uniform_8_subset_expected_accuracy_pct": 95.5613317619429,
+    "uniform_8_subset_winning_counts": [
+      27324857897385226,
+      28594053048000000
+    ]
+  }
+}

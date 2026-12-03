@@ -1,0 +1,60 @@
+{
+  "study": "Width-128 cooperation follow-up (Appendix A.9)",
+  "registered": "2026-11-09, frozen before any row of this cohort was collected",
+  "registration_sha256": "8404bd8b65585c156f217e910208e00639f3d760dec706f7be3f416ef1e72c2f",
+  "question": "Do joint corrections improve untouched decisions beyond the additive prediction four outer iterations after the edit?",
+  "model": {
+    "checkpoint": "checkpoints/attention_128.npz",
+    "sha256": "80f5c885bce8cea309fe5ae247136747a1ca40d0ca44050944cf3629971b9202",
+    "weights": "ema",
+    "step": 42000,
+    "backend": "cpu",
+    "jax": "0.10.2",
+    "numpy": "2.5.1",
+    "batch": 128
+  },
+  "cohort": {
+    "sampled": 1024,
+    "construction": "128 test puzzles per full-test rating octile",
+    "seed": 20261110,
+    "excluded_prior_diagnostic_ids": 13373,
+    "cohort_sha256_int64": "772393a75c14f91ab130fc6b3935d675b5b86d01d5be0a6512e4157d3b029cc7"
+  },
+  "design": {
+    "states": "fixed-start states after outer iterations 1 and 2, unsolved with at least 10 wrong cells",
+    "evaluation_cells": "four wrong cells per state, never edited",
+    "panels": "correction fractions 0.15 and 0.25, two panels each, disjoint equal-sized sets A and B",
+    "arms": [
+      "no edit",
+      "A",
+      "B",
+      "A and B jointly"
+    ],
+    "edit": "cell relabeling with the solution digit",
+    "horizons": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "estimand": "1[argmax s_AB = solution] - 1[argmax(s_A + s_B - s_0) = solution] at k = 4 for each eligible state, panel and evaluation cell; observation-weighted mean; ties select the lowest digit",
+  "uncertainty": "percentile bootstrap over whole puzzle IDs, 10,000 resamples, seed [20261110, 3, 128, k]",
+  "decision_rule": {
+    "CONFIRMED": "lower bound > 0",
+    "NEGATIVE": "upper bound < 0",
+    "PRECISE-NULL": "upper bound < 1.765 points",
+    "UNRESOLVED": "otherwise"
+  },
+  "secondaries": "k = 1 to 3, help and harm directions, equal-puzzle weighting; no decision letters",
+  "outcome": "CONFIRMED at k = 4",
+  "source_record": {
+    "file": "m1.npz",
+    "sha256": "6f32eb7bd94bf8386532eb6edf86765b82dadeeaa251459770f4f0750a5a4695"
+  },
+  "producing_scripts_sha256": {
+    "m1_coop128_k4.py": "5b342bbf120834df5145d201e975221a7dddbc6860994301fe940f4303426bef",
+    "r1c_cooperation.py": "41ebf76cddbff7e205d288bdab25a943a5d6cda6b6fe82817961d50c3c545d28"
+  },
+  "export": "Displayed digits (argmax + 1) for the five arms at each horizon and evaluation cell; state arrays copied unchanged. The export reproduces every registered estimate and interval."
+}

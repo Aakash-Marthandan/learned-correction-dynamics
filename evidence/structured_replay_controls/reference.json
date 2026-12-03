@@ -1,0 +1,698 @@
+{
+  "repair": {
+    "Attention 128": {
+      "eqr": 36.955008871219064,
+      "early_draws": [
+        36.39459266704367,
+        37.19103596873019,
+        36.3620104950708,
+        36.40322692657124
+      ],
+      "structured": 36.58771651435398,
+      "eqr_endpoint": 417,
+      "endpoint_draws": [
+        417,
+        406,
+        418,
+        418
+      ],
+      "endpoint_delta_pp": -0.5136986301369862,
+      "ci": [
+        -2.3972602739726026,
+        1.4840182648401825
+      ]
+    },
+    "Attention 192": {
+      "eqr": 35.939833800759146,
+      "early_draws": [
+        29.344739484690415,
+        29.868389846432336,
+        29.603652558687276,
+        29.534776821376607
+      ],
+      "structured": 29.58788967779666,
+      "eqr_endpoint": 426,
+      "endpoint_draws": [
+        429,
+        426,
+        425,
+        427
+      ],
+      "endpoint_delta_pp": 0.17123287671232876,
+      "ci": [
+        -1.1986301369863013,
+        1.6552511415525113
+      ]
+    },
+    "Attention 256": {
+      "eqr": 35.15490088541944,
+      "early_draws": [
+        31.11615904521428,
+        31.03025970594397,
+        31.69846049832853,
+        31.214297515326667
+      ],
+      "structured": 31.26479419120336,
+      "eqr_endpoint": 430,
+      "endpoint_draws": [
+        427,
+        428,
+        427,
+        427
+      ],
+      "endpoint_delta_pp": -0.6278538812785388,
+      "ci": [
+        -1.7694063926940637,
+        0.5136986301369862
+      ]
+    },
+    "MLP 192": {
+      "eqr": 41.202588748392095,
+      "early_draws": [
+        36.29680174589358,
+        36.554429739826006,
+        36.70201360029714,
+        36.75511168707495
+      ],
+      "structured": 36.57708919327292,
+      "eqr_endpoint": 414,
+      "endpoint_draws": [
+        413,
+        409,
+        410,
+        403
+      ],
+      "endpoint_delta_pp": -1.1986301369863013
+    },
+    "EqR": {
+      "eqr": 37.54826835302257,
+      "early_draws": [
+        29.400137937416403,
+        29.91619952400052,
+        29.772306637787022,
+        29.89351390279717
+      ],
+      "structured": 29.74553950050028,
+      "eqr_endpoint": 373,
+      "endpoint_draws": [
+        386,
+        390,
+        391,
+        388
+      ],
+      "endpoint_delta_pp": 3.595890410958904
+    }
+  },
+  "messages": {
+    "128": {
+      "initial_correct": 58,
+      "intact_final": 250,
+      "intact_new": 192,
+      "messages_frozen": {
+        "final": 58,
+        "new_final": 0,
+        "new_ever": 0,
+        "initial_retained_every_iteration": 58,
+        "initially_correct_lost_at_end": 0,
+        "discoveries": [],
+        "grids_unchanged_last": 180
+      },
+      "messages_mean": {
+        "final": 0,
+        "new_final": 0,
+        "new_ever": 0,
+        "initial_retained_every_iteration": 0,
+        "initially_correct_lost_at_end": 58,
+        "discoveries": [],
+        "grids_unchanged_last": 9
+      },
+      "implementation_validation": {
+        "width": 128,
+        "n_first_states": 256,
+        "intact_n": 64,
+        "intact_iterations": 16,
+        "passed": true,
+        "checks": [
+          {
+            "batch_start": 0,
+            "n": 64,
+            "first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "replay_first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "intact_record_vs_original_batch64": {
+              "bitwise": true,
+              "max_abs": 0.0
+            },
+            "intact_record_vs_archived_batch128": {
+              "bitwise": true,
+              "max_abs": 0.0
+            }
+          },
+          {
+            "batch_start": 64,
+            "n": 64,
+            "first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "replay_first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            }
+          },
+          {
+            "batch_start": 128,
+            "n": 64,
+            "first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "replay_first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            }
+          },
+          {
+            "batch_start": 192,
+            "n": 64,
+            "first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "replay_first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            }
+          }
+        ],
+        "sources": {
+          "tools/verify_p2b_continuation.py": "29cae9257c056f8cfb9d30e3a42e18680fa8d0d14cabb81b062de27be3d9ccbd",
+          "tools/rebuttal_p2b.py": "1a6e34e355a8bb9f192d7f7034b28ce6e84cf99cfeb8399e87604d6dc8837ffc",
+          "tools/rebuttal_p1p2.py": "438cc63168b9a34207db4c74cdd1e3a507b5628c8ac3e04bac7c879eb3214ac8",
+          "paper/code/checkpoints/attention_128.npz": "80f5c885bce8cea309fe5ae247136747a1ca40d0ca44050944cf3629971b9202"
+        }
+      }
+    },
+    "192": {
+      "initial_correct": 94,
+      "intact_final": 250,
+      "intact_new": 156,
+      "messages_frozen": {
+        "final": 100,
+        "new_final": 6,
+        "new_ever": 6,
+        "initial_retained_every_iteration": 94,
+        "initially_correct_lost_at_end": 0,
+        "discoveries": [
+          {
+            "id": 166751,
+            "initial_wrong": 1,
+            "first_correct": 2
+          },
+          {
+            "id": 214008,
+            "initial_wrong": 5,
+            "first_correct": 3
+          },
+          {
+            "id": 236026,
+            "initial_wrong": 4,
+            "first_correct": 3
+          },
+          {
+            "id": 236471,
+            "initial_wrong": 3,
+            "first_correct": 3
+          },
+          {
+            "id": 253902,
+            "initial_wrong": 1,
+            "first_correct": 2
+          },
+          {
+            "id": 419199,
+            "initial_wrong": 1,
+            "first_correct": 2
+          }
+        ],
+        "grids_unchanged_last": 251
+      },
+      "messages_mean": {
+        "final": 0,
+        "new_final": 0,
+        "new_ever": 3,
+        "initial_retained_every_iteration": 0,
+        "initially_correct_lost_at_end": 94,
+        "discoveries": [],
+        "grids_unchanged_last": 224
+      },
+      "implementation_validation": {
+        "width": 192,
+        "n_first_states": 256,
+        "intact_n": 64,
+        "intact_iterations": 16,
+        "passed": true,
+        "checks": [
+          {
+            "batch_start": 0,
+            "n": 64,
+            "first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "replay_first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "intact_record_vs_original_batch64": {
+              "bitwise": true,
+              "max_abs": 0.0
+            },
+            "intact_record_vs_archived_batch128": {
+              "bitwise": true,
+              "max_abs": 0.0
+            }
+          },
+          {
+            "batch_start": 64,
+            "n": 64,
+            "first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "replay_first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            }
+          },
+          {
+            "batch_start": 128,
+            "n": 64,
+            "first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "replay_first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            }
+          },
+          {
+            "batch_start": 192,
+            "n": 64,
+            "first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "replay_first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            }
+          }
+        ],
+        "sources": {
+          "tools/verify_p2b_continuation.py": "29cae9257c056f8cfb9d30e3a42e18680fa8d0d14cabb81b062de27be3d9ccbd",
+          "tools/rebuttal_p2b.py": "1a6e34e355a8bb9f192d7f7034b28ce6e84cf99cfeb8399e87604d6dc8837ffc",
+          "tools/rebuttal_p1p2.py": "438cc63168b9a34207db4c74cdd1e3a507b5628c8ac3e04bac7c879eb3214ac8",
+          "paper/code/checkpoints/attention_192.npz": "e4a25230dde3179e1715926614d2cbdb3df368e88a2700d7544cabe16221d905"
+        }
+      }
+    },
+    "256": {
+      "initial_correct": 79,
+      "intact_final": 250,
+      "intact_new": 171,
+      "messages_frozen": {
+        "final": 79,
+        "new_final": 0,
+        "new_ever": 0,
+        "initial_retained_every_iteration": 79,
+        "initially_correct_lost_at_end": 0,
+        "discoveries": [],
+        "grids_unchanged_last": 255
+      },
+      "messages_mean": {
+        "final": 0,
+        "new_final": 0,
+        "new_ever": 0,
+        "initial_retained_every_iteration": 0,
+        "initially_correct_lost_at_end": 79,
+        "discoveries": [],
+        "grids_unchanged_last": 148
+      },
+      "implementation_validation": {
+        "width": 256,
+        "n_first_states": 256,
+        "intact_n": 64,
+        "intact_iterations": 16,
+        "passed": true,
+        "checks": [
+          {
+            "batch_start": 0,
+            "n": 64,
+            "first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "replay_first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "intact_record_vs_original_batch64": {
+              "bitwise": true,
+              "max_abs": 0.0
+            },
+            "intact_record_vs_archived_batch128": {
+              "bitwise": true,
+              "max_abs": 0.0
+            }
+          },
+          {
+            "batch_start": 64,
+            "n": 64,
+            "first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "replay_first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            }
+          },
+          {
+            "batch_start": 128,
+            "n": 64,
+            "first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "replay_first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            }
+          },
+          {
+            "batch_start": 192,
+            "n": 64,
+            "first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            },
+            "replay_first_state": {
+              "carries": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "feedback": {
+                "bitwise": true,
+                "max_abs": 0.0
+              },
+              "logits": {
+                "bitwise": true,
+                "max_abs": 0.0
+              }
+            }
+          }
+        ],
+        "sources": {
+          "tools/verify_p2b_continuation.py": "29cae9257c056f8cfb9d30e3a42e18680fa8d0d14cabb81b062de27be3d9ccbd",
+          "tools/rebuttal_p2b.py": "1a6e34e355a8bb9f192d7f7034b28ce6e84cf99cfeb8399e87604d6dc8837ffc",
+          "tools/rebuttal_p1p2.py": "438cc63168b9a34207db4c74cdd1e3a507b5628c8ac3e04bac7c879eb3214ac8",
+          "paper/code/checkpoints/attention_256.npz": "f1d75cb7b8d99866af25c14bc4e584c0419b5ce3e0856d7293fe90e96f909a92"
+        }
+      }
+    }
+  },
+  "input_statistics": {
+    "eqr": {
+      "wrong": 10185,
+      "clue_conflicts": 17,
+      "conflict_free_fraction": 0.5449189985272459
+    },
+    "uniform_0": {
+      "wrong": 10185,
+      "clue_conflicts": 6409,
+      "conflict_free_fraction": 0.030927835051546393
+    },
+    "legal_random_0": {
+      "wrong": 10185,
+      "clue_conflicts": 0,
+      "conflict_free_fraction": 0.06381934216985763
+    },
+    "consistent_random_0": {
+      "wrong": 10185,
+      "clue_conflicts": 0,
+      "conflict_free_fraction": 0.5699558173784978
+    },
+    "consistent_random_1": {
+      "wrong": 10185,
+      "clue_conflicts": 0,
+      "conflict_free_fraction": 0.5755522827687776
+    },
+    "consistent_random_2": {
+      "wrong": 10185,
+      "clue_conflicts": 0,
+      "conflict_free_fraction": 0.5690721649484536
+    },
+    "consistent_random_3": {
+      "wrong": 10185,
+      "clue_conflicts": 0,
+      "conflict_free_fraction": 0.5720176730486008
+    }
+  }
+}

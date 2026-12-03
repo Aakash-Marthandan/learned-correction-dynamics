@@ -1,0 +1,16 @@
+{
+  "training_count": 1000,
+  "validation_count": 512,
+  "test_count": 422786,
+  "subset_seed": 0,
+  "monitor_extension_seed": 20260908,
+  "array_sha256": {
+    "train_q": "269bc65def709631d40dbf967984100717066e92c03e84ff27a39970ac837115",
+    "train_a": "966b1a38871aa9fb441edee1e326b0f4ef5f0fe5f02f31e3e964339f540464b5",
+    "val_q": "f694d6a1237917b109fd1cdd53217800cce90597ff1f1b922a76e34bcbb6ee5e",
+    "val_a": "093049cac3ac5d3396ebd2834fa9ba0685c1c86b5d6755452a2caf9995448534",
+    "test_q": "2e7aec02ba1ec77e621681a4fb4c39d04e91220fc5eafa482f0ce5f046376e09",
+    "test_a": "a5e17f4ccb438fc54ea2b1c00eb76b1dcc05269d826b8380a2d79089c797dacd"
+  },
+  "prepared_file_sha256": "0c78e6d10d97372800118cd36e5a44439160d56d5922481a8d467a71cc17b68f"
+}

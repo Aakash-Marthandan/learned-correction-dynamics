@@ -1,0 +1,11 @@
+{
+  "status": "complete; pending scientific and compatibility review",
+  "n": 40,
+  "first_draw_correct": 16,
+  "any_endpoint_correct": 16,
+  "residual_selected": 16,
+  "q_selected": 16,
+  "n_demonstrations": 150,
+  "demonstrations_correct": 140,
+  "wall_seconds": 698.4936640262604
+}

@@ -1,0 +1,124 @@
+{
+  "public_TRM": {
+    "n_queries": 419,
+    "n_tasks": 400,
+    "correct_by_step": [
+      124,
+      132,
+      129,
+      129,
+      129,
+      129,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "first_to_last_gains": 12,
+    "first_to_last_losses": 8,
+    "ever_correct": 138,
+    "any_correct_to_wrong_transition": 12,
+    "ever_correct_terminal_wrong": 10,
+    "restart_coverage": 136,
+    "restart_residual_selected": 131,
+    "time_and_start_intersection": 128,
+    "time_only": 10,
+    "start_only": 8,
+    "time_start_union": 146,
+    "missing_from_time_start_union": 273,
+    "demonstration_pairs": 1363,
+    "demonstrations_correct": 1295,
+    "tasks_all_demonstrations_correct": 352,
+    "query_groups": {
+      "True": {
+        "n": 367,
+        "correct": 121
+      },
+      "False": {
+        "n": 52,
+        "correct": 7
+      }
+    },
+    "transfer_gains": 3,
+    "transfer_losses": 3
+  },
+  "supporting_ConceptARC": {
+    "C53": {
+      "n_tasks": 48,
+      "n_queries": 144,
+      "cell_kind": "rg",
+      "not_DEC_ARC": true,
+      "pretraining_overlap_with_valhard": 0,
+      "query_counts_by_retention_then_coverage": [
+        [
+          21,
+          19
+        ],
+        [
+          1,
+          103
+        ]
+      ],
+      "table_rows": [
+        "retained",
+        "not_retained"
+      ],
+      "table_columns": [
+        "restart_hit",
+        "restart_miss"
+      ],
+      "clean_D16": 11,
+      "residual_selected": 11,
+      "retention_protocol": "one-hot correct answer canvas; reset companion; 8 final-map-only updates; all decoded outputs exact",
+      "coverage_protocol": "32 uniform random full color canvases; D16 trained time ramp; endpoint exactness",
+      "inference": "observed association, not equivalence or a fixed-point existence test"
+    },
+    "Dri": {
+      "n_tasks": 48,
+      "n_queries": 144,
+      "cell_kind": "rg",
+      "not_DEC_ARC": true,
+      "pretraining_overlap_with_valhard": 0,
+      "query_counts_by_retention_then_coverage": [
+        [
+          7,
+          20
+        ],
+        [
+          0,
+          117
+        ]
+      ],
+      "table_rows": [
+        "retained",
+        "not_retained"
+      ],
+      "table_columns": [
+        "restart_hit",
+        "restart_miss"
+      ],
+      "clean_D16": 7,
+      "residual_selected": 7,
+      "retention_protocol": "one-hot correct answer canvas; reset companion; 8 final-map-only updates; all decoded outputs exact",
+      "coverage_protocol": "32 uniform random full color canvases; D16 trained time ramp; endpoint exactness",
+      "inference": "observed association, not equivalence or a fixed-point existence test"
+    }
+  },
+  "source_sha256": {
+    "paper/code/evidence/arc/cold.jsonl": "4ddfe41f32d1475e984646cf1a5d1d4bc4bfca56957141db47380e801a7fe3ff",
+    "paper/code/evidence/arc/restarts.jsonl": "bffafefa7bc9f241ec4974a5b0c8249bf74bba3a72414fe08127f0ed8607b903",
+    "paper/code/evidence/arc/demonstrations_and_transfer.jsonl": "b8a975c99e88aaa1c6f5df9b4492ee538ddc58259d7b95092c32e8f350448151",
+    "tools/valhard.json": "6c78d463b6eb54630573355ab083510687f042255a4b422d68975cd2f72ed2b5",
+    "runs/pretrain13_C53/config.json": "a1e20231694dfbc9a7cd868584e0d50520e3420c6809b59132882c743338bda4",
+    "runs/filler_arcsuite/p13C53_valhard/results.jsonl": "c4d727bb8ce3fb572303a6c4d87d4e974e84343e7f501f62b5ca703fb13ed938",
+    "runs/pretrain13_Dri/config.json": "29e559009077a0bd53b33f54d7dc50be19edb8b2c4080f605bd53298ca051329",
+    "runs/filler_arcsuite/p13Dri_valhard/results.jsonl": "6718763b66893793a08f9d6dd56f7af8c11d89682b8ed74aace47cb27739c182"
+  },
+  "scope": "Public TRM primary; earlier non-DEC-ARC ConceptARC secondary; distinct checkpoints, encodings and schedules are not pooled."
+}

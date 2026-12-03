@@ -1,0 +1,312 @@
+{
+  "_id": "6a38ee10c78161fb0bfd7a89",
+  "id": "fixed-point-reasoners/fprm",
+  "private": false,
+  "tags": [
+    "license:mit",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 2,
+  "modelId": "fixed-point-reasoners/fprm",
+  "author": "fixed-point-reasoners",
+  "sha": "0f20ef7cf2c0f444d9549a9372ce6f0e5adf637e",
+  "lastModified": "2026-06-22T10:12:31.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "mit"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "arc1/README.md"
+    },
+    {
+      "rfilename": "arc1/all_config.yaml"
+    },
+    {
+      "rfilename": "arc1/evaluator_ARC_step_0/submission.json"
+    },
+    {
+      "rfilename": "arc1/fp_trm_singlez.py"
+    },
+    {
+      "rfilename": "arc1/losses.py"
+    },
+    {
+      "rfilename": "arc1/step_103614"
+    },
+    {
+      "rfilename": "arc1/step_155422"
+    },
+    {
+      "rfilename": "arc1/step_207229"
+    },
+    {
+      "rfilename": "arc1/step_259036"
+    },
+    {
+      "rfilename": "arc1/step_310843"
+    },
+    {
+      "rfilename": "arc1/step_362650"
+    },
+    {
+      "rfilename": "arc1/step_414457"
+    },
+    {
+      "rfilename": "arc1/step_466264"
+    },
+    {
+      "rfilename": "arc1/step_51807"
+    },
+    {
+      "rfilename": "arc1/step_518071"
+    },
+    {
+      "rfilename": "arc2/README.md"
+    },
+    {
+      "rfilename": "arc2/all_config.yaml"
+    },
+    {
+      "rfilename": "arc2/evaluator_ARC_step_0/submission.json"
+    },
+    {
+      "rfilename": "arc2/fp_trm_singlez.py"
+    },
+    {
+      "rfilename": "arc2/losses.py"
+    },
+    {
+      "rfilename": "arc2/step_144783"
+    },
+    {
+      "rfilename": "arc2/step_217174"
+    },
+    {
+      "rfilename": "arc2/step_289565"
+    },
+    {
+      "rfilename": "arc2/step_361957"
+    },
+    {
+      "rfilename": "arc2/step_434348"
+    },
+    {
+      "rfilename": "arc2/step_506739"
+    },
+    {
+      "rfilename": "arc2/step_579130"
+    },
+    {
+      "rfilename": "arc2/step_651522"
+    },
+    {
+      "rfilename": "arc2/step_72391"
+    },
+    {
+      "rfilename": "arc2/step_723914"
+    },
+    {
+      "rfilename": "maze/README.md"
+    },
+    {
+      "rfilename": "maze/all_config.yaml"
+    },
+    {
+      "rfilename": "maze/eval_results/conv1d_s0_decay0.996_pat10.json"
+    },
+    {
+      "rfilename": "maze/eval_results/conv1d_s1_decay0.996_pat10.json"
+    },
+    {
+      "rfilename": "maze/eval_results/conv1d_s2_decay0.996_pat10.json"
+    },
+    {
+      "rfilename": "maze/eval_results/conv1d_s3_decay0.996_pat10.json"
+    },
+    {
+      "rfilename": "maze/eval_results/conv1d_s4_decay0.996_pat10.json"
+    },
+    {
+      "rfilename": "maze/eval_results/conv1d_s5_decay0.996_pat10.json"
+    },
+    {
+      "rfilename": "maze/fp_trm_singlez.py"
+    },
+    {
+      "rfilename": "maze/losses.py"
+    },
+    {
+      "rfilename": "maze/reproduce/singlez_eval_sweep.py"
+    },
+    {
+      "rfilename": "maze/reproduce/submit_fptrm_maze_87pct_repro_8gpu.sh"
+    },
+    {
+      "rfilename": "maze/step_13020"
+    },
+    {
+      "rfilename": "maze/step_13020_train_state.pt"
+    },
+    {
+      "rfilename": "maze/step_19530"
+    },
+    {
+      "rfilename": "maze/step_19530_train_state.pt"
+    },
+    {
+      "rfilename": "maze/step_26040"
+    },
+    {
+      "rfilename": "maze/step_26040_train_state.pt"
+    },
+    {
+      "rfilename": "maze/step_32550"
+    },
+    {
+      "rfilename": "maze/step_32550_train_state.pt"
+    },
+    {
+      "rfilename": "maze/step_39060"
+    },
+    {
+      "rfilename": "maze/step_39060_train_state.pt"
+    },
+    {
+      "rfilename": "maze/step_45570"
+    },
+    {
+      "rfilename": "maze/step_45570_train_state.pt"
+    },
+    {
+      "rfilename": "maze/step_52080"
+    },
+    {
+      "rfilename": "maze/step_52080_train_state.pt"
+    },
+    {
+      "rfilename": "maze/step_58590"
+    },
+    {
+      "rfilename": "maze/step_58590_train_state.pt"
+    },
+    {
+      "rfilename": "maze/step_6510"
+    },
+    {
+      "rfilename": "maze/step_65100"
+    },
+    {
+      "rfilename": "maze/step_65100_train_state.pt"
+    },
+    {
+      "rfilename": "maze/step_6510_train_state.pt"
+    },
+    {
+      "rfilename": "maze/step_71610"
+    },
+    {
+      "rfilename": "maze/step_71610_train_state.pt"
+    },
+    {
+      "rfilename": "maze/step_78120"
+    },
+    {
+      "rfilename": "maze/step_78120_train_state.pt"
+    },
+    {
+      "rfilename": "sudoku/all_config.yaml"
+    },
+    {
+      "rfilename": "sudoku/fp_trm_singlez.py"
+    },
+    {
+      "rfilename": "sudoku/losses.py"
+    },
+    {
+      "rfilename": "sudoku/step_13020"
+    },
+    {
+      "rfilename": "sudoku/step_13020_train_state.pt"
+    },
+    {
+      "rfilename": "sudoku/step_19530"
+    },
+    {
+      "rfilename": "sudoku/step_19530_train_state.pt"
+    },
+    {
+      "rfilename": "sudoku/step_26040"
+    },
+    {
+      "rfilename": "sudoku/step_26040_train_state.pt"
+    },
+    {
+      "rfilename": "sudoku/step_32550"
+    },
+    {
+      "rfilename": "sudoku/step_32550_train_state.pt"
+    },
+    {
+      "rfilename": "sudoku/step_39060"
+    },
+    {
+      "rfilename": "sudoku/step_39060_train_state.pt"
+    },
+    {
+      "rfilename": "sudoku/step_45570"
+    },
+    {
+      "rfilename": "sudoku/step_45570_train_state.pt"
+    },
+    {
+      "rfilename": "sudoku/step_52080"
+    },
+    {
+      "rfilename": "sudoku/step_52080_train_state.pt"
+    },
+    {
+      "rfilename": "sudoku/step_58590"
+    },
+    {
+      "rfilename": "sudoku/step_58590_train_state.pt"
+    },
+    {
+      "rfilename": "sudoku/step_6510"
+    },
+    {
+      "rfilename": "sudoku/step_65100"
+    },
+    {
+      "rfilename": "sudoku/step_65100_train_state.pt"
+    },
+    {
+      "rfilename": "sudoku/step_6510_train_state.pt"
+    },
+    {
+      "rfilename": "sudoku/step_71610"
+    },
+    {
+      "rfilename": "sudoku/step_71610_train_state.pt"
+    },
+    {
+      "rfilename": "sudoku/step_78120"
+    },
+    {
+      "rfilename": "sudoku/step_78120_train_state.pt"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-06-22T08:10:56.000Z",
+  "usedStorage": 47491241832
+}

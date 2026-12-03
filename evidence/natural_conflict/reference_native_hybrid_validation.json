@@ -1,0 +1,30 @@
+{
+  "n_puzzles": 37,
+  "n_edits": 148,
+  "conditions": [
+    "full",
+    "random"
+  ],
+  "n_digits": 11988,
+  "n_scores": 107892,
+  "n_endpoint_digits": 296,
+  "native_vs_mask_grid_digit_mismatches": 0,
+  "native_vs_mask_endpoint_mismatches": 0,
+  "native_vs_saved_endpoint_mismatches": 0,
+  "native_vs_mask_max_abs_score_diff": 0.0,
+  "native_vs_mask_unequal_score_values": 0,
+  "native_batch": 64,
+  "masked_batch": 28,
+  "variant_gate": {
+    "current_flips": 0,
+    "max_score_shift": 6.108447863084621e-07,
+    "relative_norm_or_displacement": 1.5923639057021891e-15
+  },
+  "operator_hashes": {
+    "native_dec_cell.py": "6104b58407977273e737e35926f410f1dfd6784c160cc99de5b74ba01f7e6bd4",
+    "native_model.py": "4db06a50070919c1ee26a5b884c3a3a1a9f6c7899234d1b3fa1b394f8d791d56",
+    "native_eval_sudoku_extreme.py": "b2d25b01e922f6c844ed85fa755f8052e4c3e4b88b0679493e5b413b2e6c789e",
+    "intervene.py": "ce264c6c73b2ebe9de35d22896d13b30730aee5e7dd25fbc37a8e5f5f9424693",
+    "validate_hybrids.py": "fa0d58faa68e93209175733838187a115fb9b380689512c47d420e11cbf11023"
+  }
+}

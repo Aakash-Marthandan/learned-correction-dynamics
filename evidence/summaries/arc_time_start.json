@@ -1,0 +1,233 @@
+{
+  "analysis": "Exploratory descriptive reanalysis of frozen public ARC traces; no model execution",
+  "population": {
+    "n_tasks": 400,
+    "n_queries": 419,
+    "dataset": "ARC-AGI-1 evaluation canonical queries",
+    "checkpoint": "alphaXiv TRM ARC h3l4",
+    "aggregation": "query-weighted; no pooling with native ConceptARC"
+  },
+  "definitions": {
+    "cold_ever": "Any exact output across steps 1 through 16 of one fixed-initialization trajectory",
+    "random_terminal_oracle": "Any exact step-16 output among eight random latent starts",
+    "union": "Retrospective oracle over 16 cold-time outputs plus eight random-start terminal outputs",
+    "random_start_distribution": "Independent Gaussian N(0,1) fast and slow latent arrays, per field_models_arc.py",
+    "native_retention_for_paper": "Separate assay: exact output shape AND values at EVERY one of 8 final-map steps from injected answer, with companion state reset. Not only terminal equality."
+  },
+  "counts": {
+    "cold_ever": 138,
+    "random_terminal_oracle": 136,
+    "intersection": 128,
+    "cold_ever_only": 10,
+    "random_terminal_only": 8,
+    "union": 146,
+    "neither": 273,
+    "cold_initial": 124,
+    "cold_final": 128,
+    "initial_correct_final_wrong": 8,
+    "initial_wrong_final_correct": 12
+  },
+  "query_rates": {
+    "cold_ever": 0.32935560859188545,
+    "random_terminal_oracle": 0.324582338902148,
+    "intersection": 0.3054892601431981,
+    "cold_ever_only": 0.02386634844868735,
+    "random_terminal_only": 0.01909307875894988,
+    "union": 0.34844868735083534,
+    "neither": 0.6515513126491647,
+    "cold_initial": 0.29594272076372313,
+    "cold_final": 0.3054892601431981,
+    "initial_correct_final_wrong": 0.01909307875894988,
+    "initial_wrong_final_correct": 0.028639618138424822
+  },
+  "distinct_query_ids": {
+    "cold_ever_only": [
+      {
+        "task": "0607ce86",
+        "test_idx": 0
+      },
+      {
+        "task": "1a2e2828",
+        "test_idx": 0
+      },
+      {
+        "task": "256b0a75",
+        "test_idx": 0
+      },
+      {
+        "task": "3490cc26",
+        "test_idx": 0
+      },
+      {
+        "task": "60c09cac",
+        "test_idx": 0
+      },
+      {
+        "task": "8719f442",
+        "test_idx": 0
+      },
+      {
+        "task": "a04b2602",
+        "test_idx": 0
+      },
+      {
+        "task": "bcb3040b",
+        "test_idx": 0
+      },
+      {
+        "task": "d47aa2ff",
+        "test_idx": 0
+      },
+      {
+        "task": "e760a62e",
+        "test_idx": 0
+      }
+    ],
+    "random_terminal_only": [
+      {
+        "task": "0becf7df",
+        "test_idx": 0
+      },
+      {
+        "task": "4e469f39",
+        "test_idx": 0
+      },
+      {
+        "task": "67c52801",
+        "test_idx": 0
+      },
+      {
+        "task": "896d5239",
+        "test_idx": 0
+      },
+      {
+        "task": "a680ac02",
+        "test_idx": 0
+      },
+      {
+        "task": "e7b06bea",
+        "test_idx": 0
+      },
+      {
+        "task": "f0afb749",
+        "test_idx": 0
+      },
+      {
+        "task": "f83cb3f6",
+        "test_idx": 0
+      }
+    ]
+  },
+  "identities_verified": [
+    "cold_final equals intersection",
+    "cold_ever_only equals cold_ever minus cold_final",
+    "set union inclusion-exclusion",
+    "four-way partition sums to N"
+  ],
+  "cold_protocol": {
+    "model": "trm_arc1",
+    "mode": "cold",
+    "set": "all",
+    "D": 16,
+    "k": 8,
+    "init": "fixed",
+    "std": 1.0,
+    "dtype": "fp32",
+    "device": "mps",
+    "seed": 20260905,
+    "subset_seed": 20260908,
+    "H_cycles": 3,
+    "L_cycles": 4,
+    "n_tasks": 400,
+    "n": 419,
+    "tasks": "all",
+    "wall_s": 862.9
+  },
+  "draw_protocol": {
+    "model": "trm_arc1",
+    "mode": "draws",
+    "set": "all",
+    "D": 16,
+    "k": 8,
+    "init": "fixed",
+    "std": 1.0,
+    "dtype": "fp32",
+    "device": "mps",
+    "seed": 20260905,
+    "subset_seed": 20260908,
+    "H_cycles": 3,
+    "L_cycles": 4,
+    "n_tasks": 400,
+    "n": 419,
+    "tasks": "all",
+    "pid_zero": false,
+    "n_rows": null,
+    "row_keys": null,
+    "wall_s": 4067.2
+  },
+  "uncertainty": "Exact counts on this finite recorded population. No population generalization, paired significance or training-seed robustness is claimed; existing task-clustered intervals remain in comprehensive_readout_20260919/arc_readouts.json.",
+  "limits": [
+    "Union is not deployed accuracy: selecting the correct candidate requires unavailable oracle labels.",
+    "Union is not an equal-compute comparison or a tested stopping policy.",
+    "Random starts store final outcomes only; union does not include all intermediate outputs of those restarts.",
+    "Observed noncoverage does not establish asymptotic unreachability or absent correct fixed points.",
+    "Native retention and restart protocols differ in schedule and initialization; their association is operational."
+  ],
+  "source_manifest": [
+    {
+      "path": "runs/field_ckpts/harness/arc_out/cold_all_fp32/rows.jsonl",
+      "bytes": 927403,
+      "sha256": "4ddfe41f32d1475e984646cf1a5d1d4bc4bfca56957141db47380e801a7fe3ff"
+    },
+    {
+      "path": "runs/field_ckpts/harness/arc_out/draws_all_fp32_k8/rows.jsonl",
+      "bytes": 750216,
+      "sha256": "bffafefa7bc9f241ec4974a5b0c8249bf74bba3a72414fe08127f0ed8607b903"
+    },
+    {
+      "path": "runs/field_ckpts/harness/arc_out/cold_all_fp32/summary.json",
+      "bytes": 1599,
+      "sha256": "544702de2a30168b49c6f1a7c1607a72b93b4f35d3e7ad9f844fc7df378329cd"
+    },
+    {
+      "path": "runs/field_ckpts/harness/arc_out/draws_all_fp32_k8/summary.json",
+      "bytes": 1504,
+      "sha256": "3ece01c15ae1c8f61eb3a91099a10cfef32c658e00fad43a2deb243f1f7ebd41"
+    },
+    {
+      "path": "runs/field_ckpts/harness/field_models_arc.py",
+      "bytes": 16433,
+      "sha256": "7a8f4dc4f6d52ed574fd84bde711a57057cffdb57c6e55a4fc25410cbf4ab02a"
+    },
+    {
+      "path": "runs/field_ckpts/harness/run_field_arc.py",
+      "bytes": 16525,
+      "sha256": "59de1448c34d553d897c69482a64bca214b99c2d807e206de6a24b872c94ebde"
+    },
+    {
+      "path": "tools/arc_suite.py",
+      "bytes": 14585,
+      "sha256": "e018b03bed54d4636a889931a0d816cad469ecfdc674c236d72e467d43012991"
+    },
+    {
+      "path": "tools/probe_e1e3.py",
+      "bytes": 11513,
+      "sha256": "312fde71a6ddf3c066a6b34524b424014174011c993210fc29bd62568ff906b2"
+    },
+    {
+      "path": "tools/filler_full.sh",
+      "bytes": 11891,
+      "sha256": "fd6382b3a97a3a2bab680c4d5b9cd84c91ddf793e8e5c8b22ebbdbe907b5c768"
+    },
+    {
+      "path": "tools/valhard.json",
+      "bytes": 2640,
+      "sha256": "6c78d463b6eb54630573355ab083510687f042255a4b422d68975cd2f72ed2b5"
+    },
+    {
+      "path": "runs/analysis/paper_finalization_20260920/arc_time_start_overlap.py",
+      "bytes": 6754,
+      "sha256": "22a8f022f369cddcf82b75dd542032af41006ff0c38bffd35d62b683b57a1b52"
+    }
+  ]
+}

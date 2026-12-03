@@ -1,0 +1,2924 @@
+[
+  {
+    "path": "src/qhrrn2/__init__.py",
+    "source": "src/qhrrn2/__init__.py",
+    "source_sha256": "c9e6b059a7c694308cb3a6add8f7c76f6bd459cc08323ad7769af49dc057c29b",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "src/qhrrn2/cell.py",
+    "source": "src/qhrrn2/cell.py",
+    "source_sha256": "115b189aab6f91738b92f50ae793bccde9f087ee8ab6eeae3522bcc1477ae259",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "src/qhrrn2/config.py",
+    "source": "src/qhrrn2/config.py",
+    "source_sha256": "f675d1b98200a53c112acf1ea3368845b10ecf8fde61db43ae70d889006c5ade",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "src/qhrrn2/dec_cell.py",
+    "source": "src/qhrrn2/dec_cell.py",
+    "source_sha256": "588411fa30f66fc4725f8b200f3f921f1fc4192e8844855c292a880da91351bb",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "src/qhrrn2/decarc_cell.py",
+    "source": "src/qhrrn2/decarc_cell.py",
+    "source_sha256": "5050ce2f1d511116836fa693d86a0dbd76cee9e97b521b3f907fb4f86e5e2cc4",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "src/qhrrn2/episodic.py",
+    "source": "src/qhrrn2/episodic.py",
+    "source_sha256": "84360ca67717f11e6186c613555a94f70bde43297f70d08a2ee7f4c57912b4d5",
+    "transformation": "remove historical prose; add safe NPZ checkpoint loader dispatch"
+  },
+  {
+    "path": "src/qhrrn2/grid.py",
+    "source": "src/qhrrn2/grid.py",
+    "source_sha256": "e8e316f3c3b695bcd2d1d3b2a0045aed4fec096064894d4cff4d8715817724bf",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "src/qhrrn2/model.py",
+    "source": "src/qhrrn2/model.py",
+    "source_sha256": "4db06a50070919c1ee26a5b884c3a3a1a9f6c7899234d1b3fa1b394f8d791d56",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "src/qhrrn2/objective.py",
+    "source": "src/qhrrn2/objective.py",
+    "source_sha256": "f97faa596f28e0a70f2606ae0683b100e385ce00405239769135cc0ba12f7146",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "src/qhrrn2/objects.py",
+    "source": "src/qhrrn2/objects.py",
+    "source_sha256": "b01d97d1dbe511b82bb27908cdc428645721b14e45569d33b590c0e4d75ae9d6",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "src/qhrrn2/sudoku.py",
+    "source": "src/qhrrn2/sudoku.py",
+    "source_sha256": "af295e14373fdb2b3bad23638d6e3e26793014092d94a96f31f45e9f75b701ef",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "src/qhrrn2/sudoku_extreme.py",
+    "source": "src/qhrrn2/sudoku_extreme.py",
+    "source_sha256": "1a970900ca528f5a542a9c957e65870f0fa26c2322fbedcb71e33727dbc5483f",
+    "transformation": "remove historical prose; replace metadata eval with ast.literal_eval"
+  },
+  {
+    "path": "src/qhrrn2/train.py",
+    "source": "src/qhrrn2/train.py",
+    "source_sha256": "7655cf305db1550103dac54d84c1e1365f19e2ae1f1fe92d40792fffbb7a9e66",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "src/qhrrn2/trm_cell.py",
+    "source": "src/qhrrn2/trm_cell.py",
+    "source_sha256": "443c4ca4ad81c3ba2fc1bce1e1625e7d058df80bfe7ade81067a0bfff5a2434c",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "tools/eval_sudoku_extreme.py",
+    "source": "tools/eval_sudoku_extreme.py",
+    "source_sha256": "b2d25b01e922f6c844ed85fa755f8052e4c3e4b88b0679493e5b413b2e6c789e",
+    "transformation": "numerical evaluation preserved; remove historical prose; add runtime metadata to new summaries"
+  },
+  {
+    "path": "tools/select_ckpt.py",
+    "source": "tools/select_ckpt.py",
+    "source_sha256": "202ef7e8319b6d832a56455f6de1db3420d47e43089b6aeeb1e99d686c6fad44",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "tools/prep_sudoku_extreme.py",
+    "source": "tools/prep_sudoku_extreme.py",
+    "source_sha256": "9cfefb9d32132fc35b50347d23c47c2c527b34486d3eb89a8ff030e0493dc14c",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "tools/sx_extend_monitor.py",
+    "source": "tools/sx_extend_monitor.py",
+    "source_sha256": "ac106022f1d6bbf5e7506a9eba7746e819c14f92dceb9db96c0cb87df657389f",
+    "transformation": "remove historical prose; replace metadata eval with ast.literal_eval"
+  },
+  {
+    "path": "tools/_training.py",
+    "source": "tools/pretrain.py",
+    "source_sha256": "390646db9b3ca16fbf78aac3e40548c8c76d8f910d313818997574c91fa1a1b5",
+    "transformation": "extract four Sudoku training functions; eliminate unreachable ARC branch and post-return monitor code; remove historical prose"
+  },
+  {
+    "path": "checkpoints/attention_128.npz",
+    "source": "runs/analysis/paper_update_20260920/new_runs/selected_checkpoints/SA128_ckpt_042000.pkl",
+    "source_sha256": "a7dde91c3e190c71c52c6da29fedda64e5cf4b7985b2e25ba7e2926030bfae85",
+    "transformation": "EMA state only; exact array values; safe NPZ and JSON tree; no optimizer or private metadata"
+  },
+  {
+    "path": "configs/attention_128.json",
+    "source": "runs/_saext_pull/stage/runs/pretrainchamp_SA128/config.json",
+    "source_sha256": "7622f364e2d79023a2d409cbc139fd0bb4258e0fb65c7f6fad0e5598d8c0dbe6",
+    "transformation": "model configuration plus relevant training and selection settings"
+  },
+  {
+    "path": "checkpoints/attention_192.npz",
+    "source": "runs/analysis/paper_update_20260920/new_runs/selected_checkpoints/SA192_ckpt_040000.pkl",
+    "source_sha256": "01b1f6c2de358dbabdf48aab4f27447d17bfbe335576db1748ccb0882b8dd2cd",
+    "transformation": "EMA state only; exact array values; safe NPZ and JSON tree; no optimizer or private metadata"
+  },
+  {
+    "path": "configs/attention_192.json",
+    "source": "runs/_saext_pull/stage/runs/pretrainchamp_SA192/config.json",
+    "source_sha256": "e06e629c8408ffc582e76814f4697bfc0cd57db9d13b453945485269838d5c1d",
+    "transformation": "model configuration plus relevant training and selection settings"
+  },
+  {
+    "path": "checkpoints/attention_256.npz",
+    "source": "runs/analysis/paper_update_20260920/new_runs/selected_checkpoints/SA256_ckpt_046000.pkl",
+    "source_sha256": "c3baf2be076a61d52c9f6a97aec997c0b1b8184c512db0e21b7fbc196ffebe62",
+    "transformation": "EMA state only; exact array values; safe NPZ and JSON tree; no optimizer or private metadata"
+  },
+  {
+    "path": "configs/attention_256.json",
+    "source": "runs/_saext_pull/stage/runs/pretrainchamp_SA256/config.json",
+    "source_sha256": "e3d8556d8e98e1b9a6768535417416f9550d012a8b81d0558bf190aaf02b1f96",
+    "transformation": "model configuration plus relevant training and selection settings"
+  },
+  {
+    "path": "checkpoints/mlp_192_seed0.npz",
+    "source": "runs/pretrainchamp_C5/ckpt_046000.pkl",
+    "source_sha256": "87802c9f7ce8ee655e61a0917096a43a9fe1504d491b44acd5a6193682a9843e",
+    "transformation": "EMA state only; exact array values; safe NPZ and JSON tree; no optimizer or private metadata"
+  },
+  {
+    "path": "configs/mlp_192_seed0.json",
+    "source": "runs/pretrainchamp_C5/config.json",
+    "source_sha256": "a86ddf3b59ce127ad6490e4ee105b0bb4afaa883b8970574179c58323021743c",
+    "transformation": "model configuration plus relevant training and selection settings"
+  },
+  {
+    "path": "checkpoints/mlp_192_seed1.npz",
+    "source": "runs/_paperfinal_pull/x/runs/pretrainchamp_C7/ckpt_046000.pkl",
+    "source_sha256": "2863a28c3dc9dd85a8b3b68a124a0aec885044aca436b58422480842cba2b901",
+    "transformation": "EMA state only; exact array values; safe NPZ and JSON tree; no optimizer or private metadata"
+  },
+  {
+    "path": "configs/mlp_192_seed1.json",
+    "source": "runs/_paperfinal_pull/x/runs/pretrainchamp_C7/config.json",
+    "source_sha256": "47c2e1a9e18e01d703822d9cfccef7eb4c3008bb35c966e728ebb1ea55daa8d4",
+    "transformation": "model configuration plus relevant training and selection settings"
+  },
+  {
+    "path": "checkpoints/mlp_192_seed2.npz",
+    "source": "runs/_c8x_pull/x/runs/pretrainchamp_C8/ckpt_046000.pkl",
+    "source_sha256": "84ea67e49e44d0f2bf7946545a1bc65facce41870ad2c9a42326832ac7976a8c",
+    "transformation": "EMA state only; exact array values; safe NPZ and JSON tree; no optimizer or private metadata"
+  },
+  {
+    "path": "configs/mlp_192_seed2.json",
+    "source": "runs/_c8x_pull/x/runs/pretrainchamp_C8/config.json",
+    "source_sha256": "17fe66334464b60f6906dbfc4fdc16cdf7ca2708715d6a8437964d4031a2b854",
+    "transformation": "model configuration plus relevant training and selection settings"
+  },
+  {
+    "path": "evidence/benchmark/attention_128_d16.npz",
+    "source": "runs/_saext_pull/stage/runs/sxeval_pchampSA128/full_vsel_t16/records_all.npz",
+    "source_sha256": "e9a07bd5716d8bcce6dfd86dfc32f1f8cfa8ba3544a621342c1898489eeec382",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/benchmark/attention_128_d64.npz",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA128_full_t64/records_all.npz",
+    "source_sha256": "6a14c11ce8f76d6295c3f9bedefce6a59ea969defa1ba4c71c008332fff18af7",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/depth/attention_128_d128.npz",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA128_sub50000_t128/records_all.npz",
+    "source_sha256": "297980acf99c0ba1a1972b24364ad44531d5fa90db2006c4bf5d774f1f701a1d",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/depth/attention_128_d256.npz",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA128_sub50000_t256/records_all.npz",
+    "source_sha256": "99706d2cae4176a506ace10878a650a9101920d12901bf24b8870d22ddd22519",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/selection/attention_128_k128.npz",
+    "source": "runs/_saext_pull/stage/runs/filler_sxscan128_pchampSA128/records_all.npz",
+    "source_sha256": "28e178534429f77d1383d4989276115e1921c28b676e1a653899f36a683a6289",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/benchmark/attention_192_d16.npz",
+    "source": "runs/_saext_pull/stage/runs/sxeval_pchampSA192/full_vsel_t16/records_all.npz",
+    "source_sha256": "3bd0564215753a5b4b415cf7f9e5b489634747b0ee9aa899043c6f8b4147cf25",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/benchmark/attention_192_d64.npz",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA192_full_t64/records_all.npz",
+    "source_sha256": "5b949fb8d75ed42d6ea62cc2e526561949094fa2ae5d6340ef5a1fb319005dea",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/depth/attention_192_d128.npz",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA192_sub50000_t128/records_all.npz",
+    "source_sha256": "e6322bee997fa276ce3c792a49b681fe5df1e7d91539c261bee85837fd402312",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/depth/attention_192_d256.npz",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA192_sub50000_t256/records_all.npz",
+    "source_sha256": "9bd528b03bf731913ba8a160657c75f3159dc5fd586c644b87f067a0ce6ec6a4",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/selection/attention_192_k128.npz",
+    "source": "runs/_saext_pull/stage/runs/filler_sxscan128_pchampSA192/records_all.npz",
+    "source_sha256": "dd177438b9dd8bb5b1622cac62d5914ef5a41e65965b383c4c457d0718feade2",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/benchmark/attention_256_d16.npz",
+    "source": "runs/_saext_pull/stage/runs/sxeval_pchampSA256/full_vsel_t16/records_all.npz",
+    "source_sha256": "b8874a0fc27c1003ac55c936d3a997252956735a0d9da18b654343d5dd11b61d",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/benchmark/attention_256_d64.npz",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA256_full_t64/records_all.npz",
+    "source_sha256": "a82bab1eb12f3639bb754d4167a37fc62c689d039b05f0e21302b887aefc7252",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/depth/attention_256_d128.npz",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA256_sub50000_t128/records_all.npz",
+    "source_sha256": "ecc9ffa1c3fa4cb8a9a86229854a7e0adc4463839f9db5cbde04ab3e2fab98cd",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/depth/attention_256_d256.npz",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA256_sub50000_t256/records_all.npz",
+    "source_sha256": "cee6265847635ddf7c2b653c6c7109df386965e2de2363b9151496bc26fda9ab",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/selection/attention_256_k128.npz",
+    "source": "runs/_saext_pull/stage/runs/filler_sxscan128_pchampSA256/records_all.npz",
+    "source_sha256": "552e5162d06741b1b69d0c29572e67b08f52373d494ff6e90ec163a33423a513",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/benchmark/mlp_192_seed0_d16.npz",
+    "source": "runs/_paperfinal_pull/stage/sxeval_pchampC5/full_vsel_t16/records_all.npz",
+    "source_sha256": "9d60b6e31a8515aebcbefded1c4cf33be700f173e6cc97b30273760a251e9117",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/benchmark/mlp_192_seed0_d64.npz",
+    "source": "runs/_paperfinal_pull/stage/filler_sxeval_pchampC5_full_t64/records_all.npz",
+    "source_sha256": "0776036303ab542aac47aa0742dab92c3fbea2ae3a34c1583b3275d787662637",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/benchmark/mlp_192_seed1_d16.npz",
+    "source": "runs/_paperfinal_pull/stage/sxeval_pchampC7/full_vsel_t16/records_all.npz",
+    "source_sha256": "5c703fba2815521206def761184226f094df52eac26600cefb498fd268124bc2",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/benchmark/mlp_192_seed1_d64.npz",
+    "source": "runs/_paperfinal_pull/stage/filler_sxeval_pchampC7_full_t64/records_all.npz",
+    "source_sha256": "e8559f0ef5f656b5f08d07a02823991fdf87b53ae46a2ec093dcb6afdb6e4f7f",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/benchmark/mlp_192_seed2_d16.npz",
+    "source": "runs/_c8x_pull/x/runs/sxeval_pchampC8/full_vsel_t16/records_all.npz",
+    "source_sha256": "297853f75a5f94bba2271e478ab1759dfa889927164257474ac17b295d08e0c8",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/benchmark/mlp_192_seed2_d64.npz",
+    "source": "runs/_c8x_pull/x/runs/filler_sxeval_pchampC8_full_t64/records_all.npz",
+    "source_sha256": "1c8a1c146d324111a5f38277d8dece82d1bf4fe3c692c78e984a8b6b7c7a097f",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/selection/trm_baseline.npz",
+    "source": "runs/sxscan_psportC1X0/records_all.npz",
+    "source_sha256": "26d8141a2fa920e7a83a04a5b015f33547dff641ecd8ea69183ccb487f3c4472",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/selection/trm_baseline_seed1.npz",
+    "source": "runs/sxscan_pfinalAA0/records_all.npz",
+    "source_sha256": "e00845fd3b4ffcbc772d2c501cb155aad64babf3ae485c78ff298b595e081f69",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/selection/trm_anchors.npz",
+    "source": "runs/sxscan_pfinalAA1/records_all.npz",
+    "source_sha256": "4be344c9bcdd9098aac192b222416adf69bc46ab1c76bc60da25c29d38445de2",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/selection/trm_random_init.npz",
+    "source": "runs/sxscan_pfinalAA2/records_all.npz",
+    "source_sha256": "1fa3adf890436047c164a36822126ccb0238f27940d843823ab112a47da8d8f5",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/selection/attention_256_30k_reference.npz",
+    "source": "runs/_sablate_pull/stage/runs/sxscan_pchampSA256/records_all.npz",
+    "source_sha256": "f724741d187c141a548ae3121e4ff009c89f14571f5d19d0ffbe82561edbd94a",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/selection/attention_256_30k_no_random_init_or_anchors.npz",
+    "source": "runs/_sablate_pull/stage/runs/sxscan_pchampSA256S/records_all.npz",
+    "source_sha256": "adf4fd44673b2c730ea985a8227c9a2d55824591627040345f0565810dd12130",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/selection/attention_256_30k_batch_lr.npz",
+    "source": "runs/_sablate_pull/stage/runs/sxscan_pchampSA256L/records_all.npz",
+    "source_sha256": "8372a003fdf4941f1dad3135dba1221563139d18a88916f421b387186b993d08",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/selection/attention_256_30k_optimizer.npz",
+    "source": "runs/_sablate_pull/stage/runs/sxscan_pchampSA256O/records_all.npz",
+    "source_sha256": "6c14ee481ce1fddaa5b384871646a46083aaa312436fea51747c0874bfb3ef20",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/initialization/s002000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s002000.npz",
+    "source_sha256": "e2397e0edd69cb4a0a7c6ae1756535a329bf274e34eb03163a3f86ba0fabf031",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s006000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s006000.npz",
+    "source_sha256": "e05d7d0f7ceef2906b527313c46b726821dac8ef4cb2963c9e57f380d77ec0dc",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s010000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s010000.npz",
+    "source_sha256": "4fa76b339951c7982e921c2fa5ee95b6f5d64b72ef994aefe77d8cc5a4290272",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s014000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s014000.npz",
+    "source_sha256": "81b461d0898e1f3445ce9aa0aed4bc6a4220d5b256289d623f49dfafdce8e752",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s018000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s018000.npz",
+    "source_sha256": "c5b6ca6423290579cdd85b97f35a8845743f006280a80c42ae7c00bafbfddb8c",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s022000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s022000.npz",
+    "source_sha256": "a815465050318905d96a2df24b6f01f3a547deae78b2d9f608926d9aa69d8294",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s026000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s026000.npz",
+    "source_sha256": "9e7a2b4e0a61425cd80a6d9bf99c1854fad76b98679002a1e541e9e9af137645",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s030000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s030000.npz",
+    "source_sha256": "7cf57756f09797b287b92849f4b102b0bd98e1e1347cbb04a2aabb56c2e8e542",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s034000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s034000.npz",
+    "source_sha256": "decdb32c3e8e7fc84306671c8b48121f91bf0a21783d0fbe0696e82a29847c3c",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s038000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s038000.npz",
+    "source_sha256": "0792dce27cf672a27885010daad7a94f04025cc36261cefb75f4a777df923494",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s042000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s042000.npz",
+    "source_sha256": "f4254c7915e4a9c2f3e09b917230686b881151c1103b17374d9d21a903557f40",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s046000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s046000.npz",
+    "source_sha256": "4b8eb972fb24c91388a9326a0365d3e463568db82e1733aa7a2f0845fe4be974",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s050000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s050000.npz",
+    "source_sha256": "3c618c12af05d14c61f7d0f9d0e04fed1b71b511dc88bb7cd3d36d0c9252fc33",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s054000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s054000.npz",
+    "source_sha256": "f20cf5761bc1d6191ddecef57b52f1a4369e82d4f2b55c6db2fb25301f49aacd",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s058000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s058000.npz",
+    "source_sha256": "fb0865701210df59e05fc8fbd9fed5b8862b973e0ab48c80a59c0ee206d2fb79",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s062000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s062000.npz",
+    "source_sha256": "12eba752db1dbebfb8ede8e482ff09b52090a561db0989fb93e3b5fcd5b0cf5a",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s066000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s066000.npz",
+    "source_sha256": "d1ccad580860a8757f0063ccd1814a86955ff060d6f70398d5410c0eb1df472d",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s070000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s070000.npz",
+    "source_sha256": "c144ea99365042b18ebc00b6601bb6d41695d77cf20f86e8dda9e5b2a777c43d",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s074000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s074000.npz",
+    "source_sha256": "c5b9f57c8fadea19c8b98b5b2543d0834b685053292e65d4a7eb219c46e45714",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s078000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s078000.npz",
+    "source_sha256": "257ed65500b0f699d0c3e6c9d955eb06f79a54e1f617028e986bfa9536766a53",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s082000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s082000.npz",
+    "source_sha256": "d6e02fb203f57d4bf9efd0c17f4305281c330a8d8ea44cc6db52ba151f9093b4",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s086000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s086000.npz",
+    "source_sha256": "b8c84f6d1b294ff37c19feb7d83406a48d3f8de4d85c52d0ec8cf34e14fcd4f6",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s090000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s090000.npz",
+    "source_sha256": "f590a48b02389fe59e4e75ae099ec92598ca332061b963f0be095cd070cb7e90",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s094000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s094000.npz",
+    "source_sha256": "8e2b387b81284ba6a0418c06f05003ddeb645a42df2ed4d548bba245d38fc5db",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s098000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s098000.npz",
+    "source_sha256": "865cd9706458e69a868b61e8afa4896cf5277f17159e83b0b821745e7b659be2",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s102000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s102000.npz",
+    "source_sha256": "c5a77bac4f0c8be53abe2fe52e30a80db54e91adba8f7359d52b527e955df7ff",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s106000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s106000.npz",
+    "source_sha256": "d1f613f1848d82947b4d42ee5668b72c0b84e185807e4a733e51ed91c22444ff",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s110000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s110000.npz",
+    "source_sha256": "f033cc3769f0635833c49fb0793b9f148b33f0e958dc61dd906b755d4d6a7448",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s114000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s114000.npz",
+    "source_sha256": "1deaa6be72a7856f2a0d42728611ce8b968a2e3fe7a7a56f132d1082de379f1f",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s118000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s118000.npz",
+    "source_sha256": "a7ffbf28a34f7b581a1826df3daa3b46b2c48ad2faf5b32dc364d9fddb16b6ae",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s122000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s122000.npz",
+    "source_sha256": "463329487db7f00b8b157d55e60e4bc24e57efd770a02489530fdb5535032b95",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s126000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s126000.npz",
+    "source_sha256": "e1c63ed126c2a0466f281b62d067c87d4d7f40b78871ea943ad2ee5928edcd28",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s130000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s130000.npz",
+    "source_sha256": "a0594ad0baceb17ac75c96798c3cd351650d13c99642d6a302d8a4566d96e0e4",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s134000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s134000.npz",
+    "source_sha256": "57808ef0976c8a4e9dec5bfe5d94d3cbb588ad6a00134b63e5db21d227fcdc01",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s138000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s138000.npz",
+    "source_sha256": "db793e33d3dc03d134111e3db6363a96b80e84eac09ac857d3d0134588e46fd8",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s142000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s142000.npz",
+    "source_sha256": "7fb917a052cb4fe32fa6ea889431e702090bc14074d45967891f7e5b82ed43bf",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s146000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s146000.npz",
+    "source_sha256": "78a84013370ddc6424ad293c789d58fa7e7c83994bf61e5de03b20433c8cd5ce",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/initialization/s150000.npz",
+    "source": "runs/analysis/c5l_lens_20260915/dyn/s150000.npz",
+    "source_sha256": "7cd99f69e502deda53d20f7f77c26dbe2effdb9577b2103589f4a11ef7e17c79",
+    "transformation": "numerical arrays unchanged; source checkpoint path made relative"
+  },
+  {
+    "path": "evidence/interventions/matched_repair.npz",
+    "source": "runs/analysis/coupling_matched_error_20260920/cross_model_repair/paired_rows.npz",
+    "source_sha256": "0432ad0afaa1fa9d3cc7974a847f9553538ed03de741c4498923fb3a540054d5",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/interventions/coupling_mlp.npz",
+    "source": "runs/analysis/coupling_matched_error_20260920/coupling/per_puzzle.npz",
+    "source_sha256": "a129d66879ff437cf55f40de6277ce19913a228e2468ab07573ac81ce4e8b001",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/interventions/coupling_extension.npz",
+    "source": "runs/analysis/coupling_matched_error_20260920/cross_model_coupling/extension_per_puzzle.npz",
+    "source_sha256": "d2739b8a1ddd0c499893c1a084ee0828218c8b852912cf4a80d6677d8728638a",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/interventions/corpus_statistics.npz",
+    "source": "runs/analysis/coupling_matched_error_20260920/cross_model_corpus/per_puzzle.npz",
+    "source_sha256": "2072d2a4c65f1fdaeac98c8f70270138c3101a589c4c69581465ef8252de0e2c",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/state_reset/C5.npz",
+    "source": "runs/analysis/fast_slow_20260919/C5.npz",
+    "source_sha256": "0efa4988c70b857fa4238c0f016822164c91f802e69f48d212d5a10d86a96a65",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/state_reset/C0.npz",
+    "source": "runs/analysis/fast_slow_20260919/C0.npz",
+    "source_sha256": "58920849286bc9501705d312697ad58247d183a93bfa3f58bdef9415afd334ec",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/state_reset/X0.npz",
+    "source": "runs/analysis/fast_slow_20260919/X0.npz",
+    "source_sha256": "ab49e792f2a79b020aa6fb84dc959ae286461e408566662465bb81fc6c3b5b74",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/state_reset/EQR.npz",
+    "source": "runs/analysis/fast_slow_20260919/EQR.npz",
+    "source_sha256": "7ae7372be30491a95c5fb196d54a0488bd0fcc0df6e9cb9267a83c0006e8093a",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/trajectories/A_ablate__SA256L.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_ablate__SA256L.npz",
+    "source_sha256": "85aed0ee6e1bca5cf381090b24114e39ad1eecff2c8aa1084784c424d28c430a",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_ablate__SA256O.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_ablate__SA256O.npz",
+    "source_sha256": "e1abd9c219b1a477d02f376739bd158444645d2f61dc088e27768004d50f3555",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_ablate__SA256S.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_ablate__SA256S.npz",
+    "source_sha256": "7ee1e5cb01c365949f1e65ada1433e2084698dead23e18354582456f0ed1538c",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C0_at_10k-ign.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C0_at_10k-ign.npz",
+    "source_sha256": "bb3275b9b8d2469127aec9911e39bb9417952fb2e503cd64c6b5de62e805370e",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C0_at_16k-vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C0_at_16k-vsel.npz",
+    "source_sha256": "9ca552776493a4deae781e47d2d7fb6062f7ef9e753eeaf7ef9626f147ccfeda",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C0_at_2k-ign.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C0_at_2k-ign.npz",
+    "source_sha256": "84f837e150aeeff533abcde28c5c360dcc0f5942c810c8965c40e0f0f1d184a2",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C0_at_30k-final.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C0_at_30k-final.npz",
+    "source_sha256": "2377f4b649598144eb70ad615899a5fc9c5a6abeed63c4838368772c15ead14e",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C0_at_4k-ign.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C0_at_4k-ign.npz",
+    "source_sha256": "ed56cabd2ca15ef77b60a00e48b9f6deaaab0efe2b11e25a37809fa8c9db770d",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C0_at_6k-ign.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C0_at_6k-ign.npz",
+    "source_sha256": "abe2b9a2331dd92aff585457864a1c0eebce7e4aeb7c7db5d96105bdc9d5753c",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C0_at_8k-ign.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C0_at_8k-ign.npz",
+    "source_sha256": "7f21b8a9f16614758c003b3740fa31a579e8957a6d96d78f67c7250a69227742",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C1_at_28k-vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C1_at_28k-vsel.npz",
+    "source_sha256": "3ffd2deb34d45191a51cedda59e5da0df83e194bb2429dacd2d0c43f4dd20148",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C1_at_50k-final.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C1_at_50k-final.npz",
+    "source_sha256": "3e12b9c4cfce66ee6c73d672b76107952e16ba922e53de6da1b274ce22c6606d",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C2_at_24k-vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C2_at_24k-vsel.npz",
+    "source_sha256": "05b6aacfb919709b83bd9ffbe5c921847e6385e3bafd5c577816f6b65cb3d9d1",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C3_at_18k-vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C3_at_18k-vsel.npz",
+    "source_sha256": "a69776e770694e59199ad0936c94955bcdf701d1257fa78ebdb006166ac8acee",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C3_at_50k-final.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C3_at_50k-final.npz",
+    "source_sha256": "1b12057d380ac611a5aff231c0de7eb7b35c3170cb5b8103ffff0a83b21696df",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C4_at_20k-vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C4_at_20k-vsel.npz",
+    "source_sha256": "5e15933fda5736f66d6ab6d87841ca52d137b716f2068f91a52cb03b97a5185a",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C5_at_10k-traj.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C5_at_10k-traj.npz",
+    "source_sha256": "3bf8843bfd9586c640eda3c394d347eeecbf6ecd4764b876c1a24d743f54c678",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C5_at_14k-traj.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C5_at_14k-traj.npz",
+    "source_sha256": "d889185a28dcfd0c21f96831f88313d165be4b9187f49217f304e399efb2a1f0",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C5_at_20k-excursion.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C5_at_20k-excursion.npz",
+    "source_sha256": "72bc197df8dafdcbf6a16124d898daaaa7e8ac1e74de9ddfad7691bd32ba80eb",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C5_at_30k-traj.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C5_at_30k-traj.npz",
+    "source_sha256": "5da5dfd2e39b46a90dc34c04c4deeb4608748e73093852136dbbbfe2f2911407",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C5_at_40k-traj.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C5_at_40k-traj.npz",
+    "source_sha256": "ddc270ef1e39c1ebb5c6d7030f99ba8ca6e134ce8df8cfba407c9e9b7cbe34f6",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C5_at_46k-vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C5_at_46k-vsel.npz",
+    "source_sha256": "d7d59f140c1af5872250867703e83cf894834ca2deb255a72927d014ef2226f3",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C5_at_50k-final.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C5_at_50k-final.npz",
+    "source_sha256": "03b8abf32c6badd94a349c39a2233ccd63fc81465f1bab08e5aa0ae55a0f4180",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C6_at_28k-vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C6_at_28k-vsel.npz",
+    "source_sha256": "5bcba6bd7682933d00ada767b159b57a746dc312dec744ac73a1190e632c0d48",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C7_at_46k-vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C7_at_46k-vsel.npz",
+    "source_sha256": "c6af9c198ac5165b93178ad5a9c555bfcb2fe802e323c45a25a96bbebda29c5a",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_champ__C8_at_46k-vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_champ__C8_at_46k-vsel.npz",
+    "source_sha256": "bcdcbea7165fe68ba6d2850b1efc8faaf994b58887ddc7faf6a395bfac31e3f6",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_finalA__A1_at_vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_finalA__A1_at_vsel.npz",
+    "source_sha256": "2b1e468a7c89b34217fca94e2444edd6b16948e29539559619ebbbb82039cd62",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_finalA__A2_at_vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_finalA__A2_at_vsel.npz",
+    "source_sha256": "1625129c62b5e5c70e4ae29a695e54c9f1b7de6addeba06d0a41af6903cf6c83",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_finalA__A3_at_42k.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_finalA__A3_at_42k.npz",
+    "source_sha256": "dbfbaf7564ee1f21e32a6a9f809ec5c7def83254e3e8c1a2f6e747dd9b596bd5",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_finalA__A4_at_vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_finalA__A4_at_vsel.npz",
+    "source_sha256": "d99e78001ac990d0490e9226048c3aba0b8299e1c654a9411aa4da265ee27a6f",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_finalA__A7_at_22k.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_finalA__A7_at_22k.npz",
+    "source_sha256": "b779946bb2751477c5fcc8be3d19baeb2ed620a703923efb7fd61750ed04ba54",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_frontier__cgar_at_released.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_frontier__cgar_at_released.npz",
+    "source_sha256": "60656620cfbd18aa80c4f58b5949e574a748598be06580f26033336e578ddcbc",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_frontier__eqr_at_released.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_frontier__eqr_at_released.npz",
+    "source_sha256": "97e6f7e37516f1b19686e0f7906890d81eb87ba754235589cae9741272bfeb9f",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_frontier__trmpub60k_at_released.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_frontier__trmpub60k_at_released.npz",
+    "source_sha256": "6277adb8cfc20944735a9b9ffc50ef702494a0f23ddf2cafaac2ae818faa949b",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_frontier__trmpub_at_released.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_frontier__trmpub_at_released.npz",
+    "source_sha256": "1b97b4ef47b2b870ccb8b7894f291cb7e1357103f127d7c57dda6666179524e3",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_ladder__SA128_at_30k.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_ladder__SA128_at_30k.npz",
+    "source_sha256": "43cc8fa00323a50907e44bd45b9f3d43dcac923df83d3707e53a67654bd2fcee",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_ladder__SA192_at_30k.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_ladder__SA192_at_30k.npz",
+    "source_sha256": "67540bfbf93b8d2a3a16a5c8f5bed931eb837a94a9a2dced0b429d601a4ce37d",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_ladder__SA256_at_28k.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_ladder__SA256_at_28k.npz",
+    "source_sha256": "dcb4832af423eed185c8a8733d5f9224d8ca670e9a6fdcb1eee74e5471484662",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_ladder__W128_at_30k.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_ladder__W128_at_30k.npz",
+    "source_sha256": "3b70de510f5db49f640c949963a0744b479fb364df47b1191ac8245be24a8ff3",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_ladder__W256_at_18k.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_ladder__W256_at_18k.npz",
+    "source_sha256": "312aa45e032498caaf7594688a48d5766618e7d5e63bf9922689cfa549c249dd",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sport2__S5_at_final.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sport2__S5_at_final.npz",
+    "source_sha256": "efb5a87f6b3a74598a67d7b1c3fc521af80e5c49f81e865aa2a2383a0546a493",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sport3a__A2_at_final.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sport3a__A2_at_final.npz",
+    "source_sha256": "88c640df26f32a6b9a148c7664b370789b3309873f4085a66a3a1ae47980774d",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sport3a__A3_at_final.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sport3a__A3_at_final.npz",
+    "source_sha256": "82021c51de7e81c5999f21d53420aa6626ce4b71f919d3e5410aff8a90269846",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sport3a__A7_at_final.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sport3a__A7_at_final.npz",
+    "source_sha256": "b68b39f8e65a773e95fbe2351dfd3d6fe5636aae44d16fe91adbff5761006509",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportB__B2_at_final.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportB__B2_at_final.npz",
+    "source_sha256": "be5e9a966375388959084ec03e59445f587264377bddfaabc59876a9bf092a54",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportBr2__C3_at_final.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportBr2__C3_at_final.npz",
+    "source_sha256": "04a84ac4c7bae2aeccaaddef63e057fbd5c284542f2934402c550aecb9bf9a39",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportBr2b__C3X_at_final.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportBr2b__C3X_at_final.npz",
+    "source_sha256": "976a4c63ee0d9a7060cddcf1032a3dac51a2c22e7de8a2926ea63aa37f1e8c47",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportBr2b__D3_at_vb.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportBr2b__D3_at_vb.npz",
+    "source_sha256": "c23a2e408bdceeda41a4cc5afc8f4cbee1ed4279be5af1f7c937ec960126f7ba",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportBr2b__D4_at_final.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportBr2b__D4_at_final.npz",
+    "source_sha256": "2079009ddd68dd3b1206398cdd4dc3a8b57d37ff5f6fa196dadc4ddbd79d257b",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportC0__P1_at_final.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportC0__P1_at_final.npz",
+    "source_sha256": "9d7eb33527273251417c6f0a0825a341c48d8017880f2a94cb03539f5de1b6ae",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportC0__P3s1_at_final.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportC0__P3s1_at_final.npz",
+    "source_sha256": "4f4d5feddd8be1a1ad64680d0e0ac8d2f9f98feed92803f14fb5432e99905501",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportC1__B0_at_A20k.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportC1__B0_at_A20k.npz",
+    "source_sha256": "c0a7ab1c8d8d415a64bc330be7607b4a3a888f97b3a83194648fde06c4ee703f",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportC1__R0_at_vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportC1__R0_at_vsel.npz",
+    "source_sha256": "90746129a0a8eaa1003fbf22e05660bf16623a8e2961db5da037a1f9042a5cbc",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportC2__R1_at_vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportC2__R1_at_vsel.npz",
+    "source_sha256": "9498564d6e03e1f72e1b0e0ff22c3224a76a5c0441c89665c1b369852ab02477",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportC2__R2_at_vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportC2__R2_at_vsel.npz",
+    "source_sha256": "ee6d5beb7c10267f26099741e64489f8e6b6dd130ffc3ae4b7b6c487c01ba3a1",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportC2__R3_at_vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportC2__R3_at_vsel.npz",
+    "source_sha256": "15192a15998f52461b3820647cfe5e3fb0faf178bee53417fae31fc01610c20f",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportC2__R4_at_vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportC2__R4_at_vsel.npz",
+    "source_sha256": "a1ba6b083e92d0b2e1edd64c9dd53839e4ef0314714a17369048eb081dd99db1",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportC2__W0_at_vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportC2__W0_at_vsel.npz",
+    "source_sha256": "d6942d396f3f3564ee8a6be79458c2ee825929243123337ed8c38eee0b968c80",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportC2__X1_at_vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportC2__X1_at_vsel.npz",
+    "source_sha256": "b0eadd3e338fc3ee68e51144afcf1f6e873551197a0ada446688257c6dc1bf98",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_sportC2__X2_at_vsel.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_sportC2__X2_at_vsel.npz",
+    "source_sha256": "57908665a4f53bc4449dbcc1438f36a71641eaad6d4f1c759c91179d1beb4076",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/A_x5long__X5_at_660k.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/A_x5long__X5_at_660k.npz",
+    "source_sha256": "9d08d30261f7360fbf1bbc6acf2087781ece547fd47bd66fe10a0b13c119b9ee",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/B_C0.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/B_C0.npz",
+    "source_sha256": "5043ab950a24b9790ce1f3a394396c78bf02594bdc9a12c1644ad8d63696d201",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/B_C5.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/B_C5.npz",
+    "source_sha256": "e1c0e652df18f56f9b7e6929e927848105122a51e79cd6d775b3de6507f4ef1d",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/B_C7.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/B_C7.npz",
+    "source_sha256": "1f626f9757a5991a45fedd6ec12dccfa920401552050ff19383c7ae8eb00bf03",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/B_C8.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/B_C8.npz",
+    "source_sha256": "dbf7ba8c6c450d3f1a3bb69da5c633d7a305f5cb599fa06f7304b795cf169cad",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/B_CGAR.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/B_CGAR.npz",
+    "source_sha256": "9b36136bccca1d73f55444236c854711bb2deaf73855c290589591106142a4ff",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/B_EQR.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/B_EQR.npz",
+    "source_sha256": "763e8c74e58a48dd81d046716baefd1c565664c5598e356a3bb42d19e2a02c7a",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/B_SA256.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/B_SA256.npz",
+    "source_sha256": "f3cc80dffebd7b72decfc59f984ff257982baa198486d5f96fcdb98d04202871",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/B_TRMPUB.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/B_TRMPUB.npz",
+    "source_sha256": "b5ec5a0ce7d7b7fada064f161ddad03be94b43241e171a63b8d53ca1fe767470",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/B_X0.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/B_X0.npz",
+    "source_sha256": "6c04aa1fbbb4e2ed881f396b9fc9e6408e68d2febfe005a92ba6c74a2c292de9",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/C_C0.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/C_C0.npz",
+    "source_sha256": "17657985073ef0ebaf0b3e0143ea71678fb20b186cf122cf2f8471b7c85aaa51",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/C_C5.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/C_C5.npz",
+    "source_sha256": "339e4c0e2331b158b78a60756a7563126d7e41854f07ca88c8e1906b24cd33e4",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/C_EQR.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/C_EQR.npz",
+    "source_sha256": "f9fee1e5e7e5a1ed125c0b639f89b835fc9c6edca5c8475dbec8933f73b5df65",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/C_SA256.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/C_SA256.npz",
+    "source_sha256": "8cac87066166017aa819c94358735846b471103c07838037755330582c974f9e",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/trajectories/C_X0.npz",
+    "source": "runs/analysis/corpus_normalized_20260919/C_X0.npz",
+    "source_sha256": "6f9ff7d012e7400f09aa658788c51d78f3abd42c3e04b2bd8aa7208423c1d553",
+    "transformation": "decoded trajectories unchanged; omit logits and machine/run paths; per-case probability statistics supplied separately"
+  },
+  {
+    "path": "evidence/probabilities/attention_128_selected.npz",
+    "source": "runs/analysis/paper_update_20260920/corpus/selected_stablemax/SA128_selected.npz",
+    "source_sha256": "47d227dc9cb50d35b2f554f44c6287d33fdcd5b46148cb22e29bbef2fbe460a5",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/probabilities/attention_192_selected.npz",
+    "source": "runs/analysis/paper_update_20260920/corpus/selected_stablemax/SA192_selected.npz",
+    "source_sha256": "8b5d215bd37988f1b784c6db06fc9f1e857073c8d3f34f2ce3c968c07ec363d7",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/probabilities/attention_256_selected.npz",
+    "source": "runs/analysis/paper_update_20260920/corpus/selected_stablemax/SA256_selected.npz",
+    "source_sha256": "574c7e74db762c5ba4739e0ba38014eb6cdd7cd26c965b2b30357c8e7f6a529f",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/arc/cold.jsonl",
+    "source": "runs/field_ckpts/harness/arc_out/cold_all_fp32/rows.jsonl",
+    "source_sha256": "4ddfe41f32d1475e984646cf1a5d1d4bc4bfca56957141db47380e801a7fe3ff",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/arc/restarts.jsonl",
+    "source": "runs/field_ckpts/harness/arc_out/draws_all_fp32_k8/rows.jsonl",
+    "source_sha256": "bffafefa7bc9f241ec4974a5b0c8249bf74bba3a72414fe08127f0ed8607b903",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/arc/demonstrations_and_transfer.jsonl",
+    "source": "runs/field_ckpts/harness/arc_out/retain_all_fp32/rows.jsonl",
+    "source_sha256": "b8a975c99e88aaa1c6f5df9b4492ee538ddc58259d7b95092c32e8f350448151",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/summaries/trajectories.json",
+    "source": "runs/analysis/comprehensive_readout_20260919/trajectories.json",
+    "source_sha256": "1ba2eac3e23300577709998817f570c8c1e600dfb46307566201d3f8cc1004eb",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/summaries/recipe_selection.json",
+    "source": "runs/analysis/comprehensive_readout_20260919/recipe_selection.json",
+    "source_sha256": "c7a9390d10349ac549c2caaed1487f5c98a49246d6978a78368654ef22cd4d82",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/summaries/matched_repair.json",
+    "source": "runs/analysis/coupling_matched_error_20260920/cross_model_repair/results.json",
+    "source_sha256": "916d1e115ff766c73ae3b269ae83e73fba59a9c503ff9bbaaad831f306ec7170",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/summaries/coupling.json",
+    "source": "runs/analysis/coupling_matched_error_20260920/coupling/results.json",
+    "source_sha256": "7299d8e3edf3cab26b01b21dd3ccdffd371817e4901adb50ae25bbd22f7c0465",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/summaries/coupling_extension.json",
+    "source": "runs/analysis/coupling_matched_error_20260920/cross_model_coupling/extension_results.json",
+    "source_sha256": "aa5eaac4e447f39690a728fe5e7546c13f9df14c0701612c7934bcd34ce8abeb",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/summaries/corpus.json",
+    "source": "runs/analysis/paper_update_20260920/corpus/recomputed.json",
+    "source_sha256": "c460f251b9bdca6c6104c6bea983c3a56c80b05a6217a27447c973108e931872",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/summaries/probability_fidelity.json",
+    "source": "runs/analysis/coupling_matched_error_20260920/cross_model_corpus/results.json",
+    "source_sha256": "15a1ab1edd51a3e3bb4fa8694f66da27073768935779fac6214b37ad0044eb7a",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/summaries/state_reset.json",
+    "source": "runs/analysis/paper_finalization_20260920/rg_reset_analysis.json",
+    "source_sha256": "eb83fef45964ef6d4ee0f81bb8f1ee75360740ee3a5e39667397a30dc8020aec",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/summaries/arc_time_start.json",
+    "source": "runs/analysis/paper_finalization_20260920/arc_time_start_overlap.json",
+    "source_sha256": "406c8340e6a44130c20188d3740c33ac53656f99cd5c03101ab204add024a6d2",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/summaries/compute.json",
+    "source": "runs/analysis/paper_update_20260920/dense_mac_analysis.json",
+    "source_sha256": "3d9dbce111bd417336e4b0bc0404bdac673fa6ea38fd6dfc05668fef4ce73288",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/smoke_inputs.npz",
+    "source": "data/sudoku_extreme/sudoku_extreme_seed0_mon512.npz",
+    "source_sha256": "0c78e6d10d97372800118cd36e5a44439160d56d5922481a8d467a71cc17b68f",
+    "transformation": "training and validation samples plus first eight test examples; main full-test dataset is acquired upstream"
+  },
+  {
+    "path": "third_party/TRM_MIT.txt",
+    "source": "runs/field_ckpts/src/TRM_official/LICENSE",
+    "source_sha256": "d0f3040c4aa4468bf36b4e19de1bf039bd0d691703966689487bf1b42b700e6a",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "third_party/EqR_APACHE_2.txt",
+    "source": "runs/field_ckpts/src/EqR/LICENSE",
+    "source_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "third_party/HRM_APACHE_2.txt",
+    "source": "runs/field_ckpts/src/HRM/LICENSE",
+    "source_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "tests/test_final.py",
+    "source": "tests/test_final.py",
+    "source_sha256": "d019528ba326d1814ff9af04805399a32e7ae870a7f974087aec78814e2d3876",
+    "transformation": "remove historical prose; import extracted training helper"
+  },
+  {
+    "path": "tests/test_sudoku_extreme.py",
+    "source": "tests/test_sudoku_extreme.py",
+    "source_sha256": "a9e6b0575209f7ab5e575b2006cf4a41f92389939cc0da667510fe2eb1e0e1fb",
+    "transformation": "comments and historical prose removed; executable AST preserved"
+  },
+  {
+    "path": "tests/test_eval_sync_identity.py",
+    "source": "tests/test_eval_sync_identity.py",
+    "source_sha256": "1f4d14c06503c34b13cb729f0a7817a3ef8a1f068736f0c8b071829dda2c468f",
+    "transformation": "remove historical prose; use included smoke data"
+  },
+  {
+    "path": "tests/test_eval_bank_resume.py",
+    "source": "tests/test_eval_bank_resume.py",
+    "source_sha256": "5ea383281109ca4820578eb75f8c0c33a1db6f8667fee951bb44da20a85c3e6a",
+    "transformation": "remove historical prose; use included checkpoint and smoke data; test RNG batching invariant and same-settings resume"
+  },
+  {
+    "path": "adapters/arc/field_models_arc.py",
+    "source": "runs/field_ckpts/harness/field_models_arc.py",
+    "source_sha256": "7a8f4dc4f6d52ed574fd84bde711a57057cffdb57c6e55a4fc25410cbf4ab02a",
+    "transformation": "copy native h3l4 adapter/runner; remove unrelated loaders; portable external asset paths and compact canonical data support"
+  },
+  {
+    "path": "adapters/arc/run.py",
+    "source": "runs/field_ckpts/harness/run_field_arc.py",
+    "source_sha256": "59de1448c34d553d897c69482a64bca214b99c2d807e206de6a24b872c94ebde",
+    "transformation": "copy native h3l4 adapter/runner; remove unrelated loaders; portable external asset paths and compact canonical data support"
+  },
+  {
+    "path": "adapters/arc/arc_shims/mps_patches.py",
+    "source": "runs/field_ckpts/harness/arc_shims/mps_patches.py",
+    "source_sha256": "337d0f4b391df99348f5566e867ca24e0c4b4b280408949dea7dc9d9da450a2d",
+    "transformation": "copy native h3l4 adapter/runner; remove unrelated loaders; portable external asset paths and compact canonical data support"
+  },
+  {
+    "path": "adapters/arc/arc_shims/argdantic.py",
+    "source": "runs/field_ckpts/harness/arc_shims/argdantic.py",
+    "source_sha256": "1eca1c41ceaa33efc98a572fb1ed97679c79099bc1515ad16118dc284f4cb963",
+    "transformation": "copy native h3l4 adapter/runner; remove unrelated loaders; portable external asset paths and compact canonical data support"
+  },
+  {
+    "path": "third_party/TRM_ARC_MODEL_CARD.md",
+    "source": "runs/field_ckpts/ckpts/trm_arc1/README.md",
+    "source_sha256": "4ae87c12940d53fbccfcb6a6eb75aaa1addf126768e063ec67256f3ce2b81f2d",
+    "transformation": "byte-identical copy"
+  },
+  {
+    "path": "evidence/arc/all__puzzle_identifiers.npy",
+    "source": "runs/field_ckpts/harness/arc_data/arc1concept-aug-1000/train/all__puzzle_identifiers.npy",
+    "source_sha256": "521c1211c4a3ccdf184daef3da5cc8e32d811396ccdf7f4f48a545f238da67ca",
+    "transformation": "byte-identical split membership metadata"
+  },
+  {
+    "path": "evidence/arc/all__puzzle_indices.npy",
+    "source": "runs/field_ckpts/harness/arc_data/arc1concept-aug-1000/train/all__puzzle_indices.npy",
+    "source_sha256": "e273fa3e77045f28fa8f338282d9f7fea7756c73c0887b48fa40910af7ce7a61",
+    "transformation": "byte-identical split membership metadata"
+  },
+  {
+    "path": "evidence/arc/cold_protocol.json",
+    "source": "runs/field_ckpts/harness/arc_out/cold_all_fp32/summary.json",
+    "source_sha256": "544702de2a30168b49c6f1a7c1607a72b93b4f35d3e7ad9f844fc7df378329cd",
+    "transformation": "evaluation protocol only"
+  },
+  {
+    "path": "evidence/arc/restarts_protocol.json",
+    "source": "runs/field_ckpts/harness/arc_out/draws_all_fp32_k8/summary.json",
+    "source_sha256": "3ece01c15ae1c8f61eb3a91099a10cfef32c658e00fad43a2deb243f1f7ebd41",
+    "transformation": "evaluation protocol only"
+  },
+  {
+    "path": "evidence/arc/demonstrations_and_transfer_protocol.json",
+    "source": "runs/field_ckpts/harness/arc_out/retain_all_fp32/summary.json",
+    "source_sha256": "2057a0368e7892eb0b94a497bdf9855da54d67267c739bf930ecd4f97f4f46e0",
+    "transformation": "evaluation protocol only"
+  },
+  {
+    "path": "evidence/arc/model_data",
+    "source": "runs/field_ckpts/harness/arc_data/arc1concept-aug-1000/test/all__inputs.npy",
+    "source_sha256": "fd1a7957c7a1b1d60b7bc91a1597eb94eceef38d957f809d976419116f1e4187",
+    "transformation": "extract first (identity) augmentation of each group, preserve original puzzle identifiers; compact indexing and metadata totals"
+  },
+  {
+    "path": "evidence/arc/model_data",
+    "source": "runs/field_ckpts/harness/arc_data/arc1concept-aug-1000/test/all__labels.npy",
+    "source_sha256": "1b75a48fb498b5a89310a616fe91cd1254fba1b5abb56670f3cd89f831a99284",
+    "transformation": "extract first (identity) augmentation of each group, preserve original puzzle identifiers; compact indexing and metadata totals"
+  },
+  {
+    "path": "evidence/arc/model_data",
+    "source": "runs/field_ckpts/harness/arc_data/arc1concept-aug-1000/test/all__puzzle_identifiers.npy",
+    "source_sha256": "2ab8c497e2ef57b6b138f5376158cee76bbf5191a3509b100af0e0cfed4db79e",
+    "transformation": "extract first (identity) augmentation of each group, preserve original puzzle identifiers; compact indexing and metadata totals"
+  },
+  {
+    "path": "evidence/arc/model_data",
+    "source": "runs/field_ckpts/harness/arc_data/arc1concept-aug-1000/test/all__puzzle_indices.npy",
+    "source_sha256": "f98137d883f5e0028864cbf4fe6dd32a055e5f800d0d8af52c6d527e0248686a",
+    "transformation": "extract first (identity) augmentation of each group, preserve original puzzle identifiers; compact indexing and metadata totals"
+  },
+  {
+    "path": "evidence/arc/model_data",
+    "source": "runs/field_ckpts/harness/arc_data/arc1concept-aug-1000/test/all__group_indices.npy",
+    "source_sha256": "3c1ddf87fedc9b6c371400edc01b4f9ba9969816c67748c6ca2a56b7dde435b9",
+    "transformation": "extract first (identity) augmentation of each group, preserve original puzzle identifiers; compact indexing and metadata totals"
+  },
+  {
+    "path": "evidence/arc/model_data",
+    "source": "runs/field_ckpts/harness/arc_data/arc1concept-aug-1000/identifiers.json",
+    "source_sha256": "9f42efad9afc8796ba45dafa973e19484bc7d9006a847eba632453ff397b1ac9",
+    "transformation": "extract first (identity) augmentation of each group, preserve original puzzle identifiers; compact indexing and metadata totals"
+  },
+  {
+    "path": "evidence/arc/model_data",
+    "source": "runs/field_ckpts/harness/arc_data/arc1concept-aug-1000/test_puzzles.json",
+    "source_sha256": "c959ae4206181d0ad244724847d42de08c436be54df1cbec9737acc53a2d4198",
+    "transformation": "extract first (identity) augmentation of each group, preserve original puzzle identifiers; compact indexing and metadata totals"
+  },
+  {
+    "path": "evidence/arc/model_data",
+    "source": "runs/field_ckpts/harness/arc_data/arc1concept-aug-1000/test/dataset.json",
+    "source_sha256": "a327206f50a9c83b035caf1c08481dc3a96f7f331dd32645f7eaaa147649fe7b",
+    "transformation": "extract first (identity) augmentation of each group, preserve original puzzle identifiers; compact indexing and metadata totals"
+  },
+  {
+    "path": "third_party/ARC_AGI_APACHE_2.txt",
+    "source": "data/ARC-AGI/LICENSE",
+    "source_sha256": "b3a161754ffc20840ccf92aec0fe464fbbcf42f14c22f78a3ec2e98fca3864ca",
+    "transformation": "verbatim"
+  },
+  {
+    "path": "evidence/benchmark/attention_128_d16.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/sxeval_pchampSA128/full_vsel_t16/summary_all.json",
+    "source_sha256": "586537af97319416e74aea9fbe782c013ac9c413e01f8bc8a30e6e126e7afb8d",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/benchmark/attention_128_d64.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA128_full_t64/summary_all.json",
+    "source_sha256": "92e122b813b3a0cdf691ef85a37b1bb9dd3ddae41d995c95b3944994a10b7bff",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/depth/attention_128_d128.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA128_sub50000_t128/summary_all.json",
+    "source_sha256": "fc7bbd1dffebb8ac7e70fcd1eb86b40424ee36f6052a4b9eed17cbfe6e360d74",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/depth/attention_128_d256.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA128_sub50000_t256/summary_all.json",
+    "source_sha256": "1ec571007376c4505d83afca8931ce07bd55e41fd21f0b7c1c3f060f75de17e5",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/selection/attention_128_k128.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/filler_sxscan128_pchampSA128/summary_all.json",
+    "source_sha256": "22eff4b2d8a28f4d1f887c839733e7e2508404e281ab838811aa0e233193bad7",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/benchmark/attention_192_d16.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/sxeval_pchampSA192/full_vsel_t16/summary_all.json",
+    "source_sha256": "43e8dc7380f3c17db905d0dc29db4144a6c423f0037c2d8f886f6a235f02d32b",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/benchmark/attention_192_d64.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA192_full_t64/summary_all.json",
+    "source_sha256": "00140a4f2937674c68cb2947400d8979b6684644a43caef88439ebc7b4b6e0ae",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/depth/attention_192_d128.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA192_sub50000_t128/summary_all.json",
+    "source_sha256": "fc4b72605c1362c8365e63f3606cdc9332750b11b9570df1ee02fca762318943",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/depth/attention_192_d256.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA192_sub50000_t256/summary_all.json",
+    "source_sha256": "53b852e8efc2805cda998ace3fa3fc288b23640233a99beaaf00655448dfb932",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/selection/attention_192_k128.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/filler_sxscan128_pchampSA192/summary_all.json",
+    "source_sha256": "a6a12b9f01907d4a80c5a62487a669728bd6db7b608aa660b363c1d2be2563ce",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/benchmark/attention_256_d16.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/sxeval_pchampSA256/full_vsel_t16/summary_all.json",
+    "source_sha256": "88880c39d60db319a8d32425e84c647b77090ceb05233a9f31e15c0c0964f422",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/benchmark/attention_256_d64.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA256_full_t64/summary_all.json",
+    "source_sha256": "3155de01eedf9987d612a8263887255240d159ad21cf1b60c2c2d0ec9ca17d0e",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/depth/attention_256_d128.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA256_sub50000_t128/summary_all.json",
+    "source_sha256": "57555f190d02ae27e3aa8959872a780eb78f5efe32cc134b78518f49d512d2dd",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/depth/attention_256_d256.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/filler_sxeval_pchampSA256_sub50000_t256/summary_all.json",
+    "source_sha256": "fb74a2c3d9b023a6b4cea7364a9e8e1ff0e27e9e817c221f40ab0b0f12793ab4",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/selection/attention_256_k128.protocol.json",
+    "source": "runs/_saext_pull/stage/runs/filler_sxscan128_pchampSA256/summary_all.json",
+    "source_sha256": "e5628079df53d68d4e37ee2c63c069705159648fb773e457e4a7ab1c70463fed",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/benchmark/mlp_192_seed0_d16.protocol.json",
+    "source": "runs/_paperfinal_pull/stage/sxeval_pchampC5/full_vsel_t16/summary_all.json",
+    "source_sha256": "3b2c62376c414bfc1572da16dfaea7dab6ec3c3035e21bb052fc81fc3734aef9",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/benchmark/mlp_192_seed0_d64.protocol.json",
+    "source": "runs/_paperfinal_pull/stage/filler_sxeval_pchampC5_full_t64/summary_all.json",
+    "source_sha256": "0461bd19f3a24467cb385508e13753dc6bfd8009d9413fb466fdc6f94739365e",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/benchmark/mlp_192_seed1_d16.protocol.json",
+    "source": "runs/_paperfinal_pull/stage/sxeval_pchampC7/full_vsel_t16/summary_all.json",
+    "source_sha256": "2912871e68f6ec6f2b133bab20d970b8e59ff41c3780ca03566368bc524fc680",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/benchmark/mlp_192_seed1_d64.protocol.json",
+    "source": "runs/_paperfinal_pull/stage/filler_sxeval_pchampC7_full_t64/summary_all.json",
+    "source_sha256": "71b2eaeed8748268fd06fc999761c80159369719dd8e19a4b55e0ecca267646f",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/benchmark/mlp_192_seed2_d16.protocol.json",
+    "source": "runs/_c8x_pull/x/runs/sxeval_pchampC8/full_vsel_t16/summary_all.json",
+    "source_sha256": "d2e100bd46b87e09f22e925df036e77000f2057e93378683ba2e1dbc6c3784d6",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/benchmark/mlp_192_seed2_d64.protocol.json",
+    "source": "runs/_c8x_pull/x/runs/filler_sxeval_pchampC8_full_t64/summary_all.json",
+    "source_sha256": "2e3c2236aed4302440ab267c0f54f9940c06824a6cd12093e34ff55f4e704b0e",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/selection/trm_baseline.protocol.json",
+    "source": "runs/sxscan_psportC1X0/summary_all.json",
+    "source_sha256": "79e5ee74d2e1c8087ce91b3be0930155c660357b45a121a6035f48492adff8f3",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/selection/trm_baseline_seed1.protocol.json",
+    "source": "runs/sxscan_pfinalAA0/summary_all.json",
+    "source_sha256": "b1df65fb2ef405295735eef3d1b69881b1108e57292a390a17a61d7f8da51962",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/selection/trm_anchors.protocol.json",
+    "source": "runs/sxscan_pfinalAA1/summary_all.json",
+    "source_sha256": "c8ad7f2cf7edba31e592a43e68b1e905386bf5f2d042912bbfe61316b16621d4",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/selection/trm_random_init.protocol.json",
+    "source": "runs/sxscan_pfinalAA2/summary_all.json",
+    "source_sha256": "e67e9adf93531696850c379a3a8e824daee530bd69529a9b7fb92fec02b7fccf",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/selection/attention_256_30k_reference.protocol.json",
+    "source": "runs/_sablate_pull/stage/runs/sxscan_pchampSA256/summary_all.json",
+    "source_sha256": "e1c1a5a5dd2c24272c4582f977d284d3837775136823a8866ab2a40983fe96be",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/selection/attention_256_30k_no_random_init_or_anchors.protocol.json",
+    "source": "runs/_sablate_pull/stage/runs/sxscan_pchampSA256S/summary_all.json",
+    "source_sha256": "f760f616561124aff0aa2a93331895c6bbc40b33ccc0891d3d3f98b461711c8d",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/selection/attention_256_30k_batch_lr.protocol.json",
+    "source": "runs/_sablate_pull/stage/runs/sxscan_pchampSA256L/summary_all.json",
+    "source_sha256": "aee3c5a6ccd0b949f5077fa2d6d5d5367d35226f3a5a1f1e541212eb0cd56f85",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/selection/attention_256_30k_optimizer.protocol.json",
+    "source": "runs/_sablate_pull/stage/runs/sxscan_pchampSA256O/summary_all.json",
+    "source_sha256": "abc6c2057991b2895abd692e64361255cf3991705c4da71a4a003435dd1a8c0d",
+    "transformation": "saved evaluator summary/protocol; make machine paths relative"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/protocol.json",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/protocol.json",
+    "source_sha256": "71311e4069a7c36d425f5d217bff0d70a3497911013d22db3c5d8b9fb9fa0bd1",
+    "transformation": "Replace the producer's absolute workspace prefix with archive:; preserve all scientific settings and source hashes."
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch000_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch000_draw0.npz",
+    "source_sha256": "b9bdebcbff7e09309a85e71d3aa4eae56ecf0b27acd57d129505d04d2c55e46d",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch008_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch008_draw0.npz",
+    "source_sha256": "064e537bbcff330e08e29451d32aea666cd841323cc5926ed99a30b58fdda45f",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch016_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch016_draw0.npz",
+    "source_sha256": "b13a9cf88189e031c518029e444c01283296db5d6e669d9269710a67d9bb1092",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch024_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch024_draw0.npz",
+    "source_sha256": "72fc46cda5d01596c0a8f268d327991bae4bf0b5c78140c54297970e110ee648",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch032_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch032_draw0.npz",
+    "source_sha256": "e58421a54217186bb5c5306974bc3f02579457e843da7c0089784aa871af92b0",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch040_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch040_draw0.npz",
+    "source_sha256": "e6eab82e8bf268c7d64c6b4d61554f000e65ab6b4971bed327a4b550e12bb95d",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch048_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch048_draw0.npz",
+    "source_sha256": "3fe74f5bcd647576a5cd274efc1f411b4ce757449b7921d75bb8464444047765",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch056_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch056_draw0.npz",
+    "source_sha256": "24a5c7eae12aeeae20bc67904fdf659c52c72e123f9ca20d019b1124cbfeb507",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch064_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch064_draw0.npz",
+    "source_sha256": "dd52d5e96b6516cef41ce5d7bfc04ddc207ee70d614f8331b57bb082fec53e3d",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch072_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch072_draw0.npz",
+    "source_sha256": "f9206a4b5d04ea0ded8b5ba73c3f02d07d57d934f4b4e3941b3219ad035e5724",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch080_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch080_draw0.npz",
+    "source_sha256": "effbafb85334e5f753dff762307683adedf0c65c08398ef159a0b7b690b58024",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch088_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch088_draw0.npz",
+    "source_sha256": "c87bc10c6e801b8144c34d2df195bd2b14e366bbd3c0b4a7330831db3e81db57",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch096_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch096_draw0.npz",
+    "source_sha256": "a712a1e5a767b8ec6faea38b4c88c2b6cfca26500665e002e877d9d58d0b38e7",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch104_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch104_draw0.npz",
+    "source_sha256": "dec5aa0e81987ee975bab3eb96c3c016add6dcddacd505095c8be0742a87647d",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch112_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch112_draw0.npz",
+    "source_sha256": "150e559b3c46684536a85714a57b7a886c3294d6564d6576853c52b326edcc92",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch120_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch120_draw0.npz",
+    "source_sha256": "9c605a68ff943f5db71d8a57a89df81541854fefdaf2cab85f0b54ca745898b7",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch128_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch128_draw0.npz",
+    "source_sha256": "deaa7e20aab549cd53c1ee3dce963ea01fc379bcc5b0a3f7066c0c42255d577e",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch136_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch136_draw0.npz",
+    "source_sha256": "9db969ff82aa8b345cf9be2ca9618218bab52a438491628ac68e7be9181d5044",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch144_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_demonstrations_batch144_draw0.npz",
+    "source_sha256": "cd5a5f3ce36ada22bedf14d3c2177a0050438009ce2b5a3d9522fee3eaf5afe5",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch000_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch000_draw0.npz",
+    "source_sha256": "582713f5b7ca444d2db46d96ce67ebe0f2eebb9379061913880193c16c1283a7",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch008_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch008_draw0.npz",
+    "source_sha256": "a91ace11250780f7533d742e8fdf2ccb19a7201a4b45700b116ad96d3caf56bd",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch016_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch016_draw0.npz",
+    "source_sha256": "3d0f1b298ae2b7ed330e1f67fd53be7234357af87f5504121cb75ece4418d796",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch024_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch024_draw0.npz",
+    "source_sha256": "385f54d402b403fc427cca89a9760ae85c73e4dff8bf1171c994b0da240334be",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch032_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch032_draw0.npz",
+    "source_sha256": "6db04d133b398ceae8bbb37b9b895a34a45794a522cffc50e4183b575b53f68e",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch040_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch040_draw0.npz",
+    "source_sha256": "a3ad03e7fbbaaae72262715fc0590062abf64e75a9238257858b39ecabd0468b",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch048_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch048_draw0.npz",
+    "source_sha256": "211f4f2ca3e61b21685c57893996ac9187419bb8000a4616bab287b4fc772d6a",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch056_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch056_draw0.npz",
+    "source_sha256": "91d31098df484fce164b7126cd22d743e5338935fde064c65f5fdc674a4f9bcf",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch064_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch064_draw0.npz",
+    "source_sha256": "9b3670ee580fa312907674c6a7efc5a81222606464a96b88326e4a9c0bbe7a40",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch072_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch072_draw0.npz",
+    "source_sha256": "517726857c1452491730b6ce0d2e63f95e7bd5b4f028932a0a1b2b29c8a2fb5d",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch080_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch080_draw0.npz",
+    "source_sha256": "27763c3796cd78d6995d6eda5ebd29d3d6853a85d8c0b275c683ed2facf49ed3",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch088_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch088_draw0.npz",
+    "source_sha256": "960047e63e3568116a4831799ac6dbcb7e969b75367e5e70c921c4848422a1a4",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch096_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch096_draw0.npz",
+    "source_sha256": "d2145512026484be0f30cc01f985e40313aa4ee10b1bcc92bee8caa62b06e6d0",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch104_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch104_draw0.npz",
+    "source_sha256": "83c63f51ffef5b5d54631a4e5e4233e1f0c4fa93acf0437ef1e7875217d39d2b",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch112_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch112_draw0.npz",
+    "source_sha256": "dc0988ca2f4fcb26637131b3fe8b5ad418b2e73dbf0c2094fa76db02266a986d",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch120_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch120_draw0.npz",
+    "source_sha256": "b3e42b8659dad56d7a7b791aa871f441bd985beb3a7909457dbf6be7ad520e41",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch128_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch128_draw0.npz",
+    "source_sha256": "5a9f6e7e4d386ad028803ff3f756a784a417438996dbfc8ab097060024106f2e",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch136_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch136_draw0.npz",
+    "source_sha256": "2644d7c15f498d19b0bb81dd1a5e45a1d65f61fe8847ef6cac6b922c08b217d3",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch144_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_deranged_ids_demonstrations_batch144_draw0.npz",
+    "source_sha256": "fe2ed34fee6d9eca7dd422f8ef5f045f23d544320e1852d6e9a52fd6871670d6",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch000_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch000_draw0.npz",
+    "source_sha256": "20634cdd58a802720de0d3bed1f5142a05822d93c5cf64fa1b1216b66f0bda74",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch000_draw1.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch000_draw1.npz",
+    "source_sha256": "208993a045c9d63d12e2d537bc16b41acd76178a26c7c60a13db23add7919736",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch000_draw2.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch000_draw2.npz",
+    "source_sha256": "4b3cc909040d9effd541d53fe029a9315d5643c8962988ff075ce6ffe3963cc6",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch000_draw3.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch000_draw3.npz",
+    "source_sha256": "97e57780f018632e3b6c44659d7175261bb61123fdd244ff0d5791428b315931",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch008_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch008_draw0.npz",
+    "source_sha256": "d7c6488e1306160abbf5a2930665926b7ae4f46059949d9129ba6d9ea439a1a0",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch008_draw1.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch008_draw1.npz",
+    "source_sha256": "d80cb24da59600e6883cc860cc4c2923e67d1484b73ec6f27a546009bc439241",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch008_draw2.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch008_draw2.npz",
+    "source_sha256": "853820ffdacb8f610cb371a749213ec48c01dda31bc7a7cbff7c503ad7ba4bef",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch008_draw3.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch008_draw3.npz",
+    "source_sha256": "14d845c85617a408456737e76feee908b22695cb754790c35ed18d018ca8fbc1",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch016_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch016_draw0.npz",
+    "source_sha256": "3aa99eb50796c181ae1b7cebc4b12943ed05504b5b8fb574fdecb6af1a3c4477",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch016_draw1.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch016_draw1.npz",
+    "source_sha256": "168ecf54ef97614048f8bc6d873e227e7e5a626b666a7f04b3cceb0ce1f18702",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch016_draw2.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch016_draw2.npz",
+    "source_sha256": "d80a2010964ba3c81314bbd9226f33049c54e0fb55535d5092f287be5a47b437",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch016_draw3.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch016_draw3.npz",
+    "source_sha256": "10d18e9c06870c50e6f6d6b18d058bee247b35269c84805d32eaf4fb7c05e9e5",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch024_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch024_draw0.npz",
+    "source_sha256": "62292386fdf91b4c7d4e0d6bd6c2400004b30c8ae07b19ee60dbe7c72bc4f89c",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch024_draw1.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch024_draw1.npz",
+    "source_sha256": "a67ceeee04df557a529dc9fb7dca22c39ed8773dd05147d17a0f69c094db0046",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch024_draw2.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch024_draw2.npz",
+    "source_sha256": "103e86012648ca6baef1fa6ed3642ce8ab8c738cd2796bdd9e68a678a601c206",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch024_draw3.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch024_draw3.npz",
+    "source_sha256": "94ff282c31d8e588b94409877f152e6a87262de9408bf39c22e8d88a61f0e804",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch032_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch032_draw0.npz",
+    "source_sha256": "db472ab928ee06094aad1eb9ba3f4d6c25d583642508feaf60067a874fe90afc",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch032_draw1.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch032_draw1.npz",
+    "source_sha256": "23b226454a1787b9c4397f663a320da6b6bc4e57100f5c616a0aeb793c1d6fdf",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch032_draw2.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch032_draw2.npz",
+    "source_sha256": "30d9522a15198cd6d98b1c3ab289089f1c4a52f965252446b4d39ec12dd016d8",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/release_margin001_queries_batch032_draw3.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/release_margin001_queries_batch032_draw3.npz",
+    "source_sha256": "72de42c4cb5eb68a0f364d92c2cc547e998127087eb1d01595b55c6dc2bed7e4",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/rows.jsonl",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/rows.jsonl",
+    "source_sha256": "4418510ce909af3e08b288e751ec616a946e0c6c5564b06351abac088ea73a03",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/runner.py",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/runner.py",
+    "source_sha256": "a7b0153ea114c276a4c6a81f665611806c41a0bb46c307f7a0dec2967f955a91",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/solver_margin_zero.py",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/solver_margin_zero.py",
+    "source_sha256": "4ceba137e6da5badabe161573b3fc8b9055681ccd83cc82aa6beebaed9bc2088",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch000_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch000_draw0.npz",
+    "source_sha256": "1cdb4bd753bc766ca6717797a6b6b2f5bc6324ad40defb8770b1a6d51562cb79",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch008_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch008_draw0.npz",
+    "source_sha256": "a2b4e46c8fedb6b90bb85a0ccc6298addf221a2cb794d8d65aa0826630d78dc3",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch016_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch016_draw0.npz",
+    "source_sha256": "feff28d95e612c3ad6757ff1506fa7775f0d744776ada1ec353131d5b496635d",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch024_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch024_draw0.npz",
+    "source_sha256": "019f3c2a84ccffffdc0808752131710b2cf1b6013d48248b244d245585b0e126",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch032_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch032_draw0.npz",
+    "source_sha256": "272b931979c1dd88d58b1112fe39419f856b52923935ca844f31cb765bca6d01",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch040_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch040_draw0.npz",
+    "source_sha256": "6e5b327007e116fcf43bef362a7100927dcfcd23a2b2a87bf4cfe3264b1151d9",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch048_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch048_draw0.npz",
+    "source_sha256": "2763ec9cf4a341cdeddf58b8f68f5c67338af1de5c14a2cc5e97de91ae6e50fd",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch056_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch056_draw0.npz",
+    "source_sha256": "ff63efb61d3341038b647721273ad2fbced75e20612f4026ade2248435d0533a",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch064_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch064_draw0.npz",
+    "source_sha256": "bafb31a7098d097d4b17f5ffb1cd7edbc46bff38c8adc79486fe07f5545bfdb0",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch072_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch072_draw0.npz",
+    "source_sha256": "2cd5aa30283073915d7469a590d10053d1d176bcc6ed66c840ee3c4c7dbdbaa6",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch080_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch080_draw0.npz",
+    "source_sha256": "4df80f83510665cbf5c17c25f5609fc2933fa75ca91096c3c033115c28c31a45",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch088_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch088_draw0.npz",
+    "source_sha256": "b33ffc9b4ffd0e8e03f78d288af00de8171c231554e51487eba7ba69de3d2b1d",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch096_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch096_draw0.npz",
+    "source_sha256": "3e3edfcd0e8f4bc077ea67b6f1dbbed29f08c58b1596b011ba921b01388cfbf3",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch104_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch104_draw0.npz",
+    "source_sha256": "4260fea54e16c1ec77c496781c0d3069003d4b96d75cf6cfd66455189dc4782d",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch112_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch112_draw0.npz",
+    "source_sha256": "13d80a28795c6524149506e1ade49811989fa006af50dc2d98b945982e5eab32",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch120_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch120_draw0.npz",
+    "source_sha256": "ab3cf2d9c2b6795e0106f7fe4fa456e5650705c73c2016f9402031129ddd42a9",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch128_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch128_draw0.npz",
+    "source_sha256": "7270a06004f238291443623602986053ae1f86cdfb63297f1b615e60258c6fcb",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch136_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch136_draw0.npz",
+    "source_sha256": "3d5f1094719de94a3378ba89df16cc66f5764eb7346debcbb702a3ab7d986b61",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch144_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_demonstrations_batch144_draw0.npz",
+    "source_sha256": "f4953ac3b64196ac79c160763881d0987607c63c17d5725de0635117465d4ed2",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch000_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch000_draw0.npz",
+    "source_sha256": "5277cd272d540c85937ba4ebea4d7df4ae01c856f2ea88b34c600342d57fd98f",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch000_draw1.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch000_draw1.npz",
+    "source_sha256": "40e40b5b422c2877bb78c90232293020a1dea101637ba9084b41d1793aa8c795",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch000_draw2.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch000_draw2.npz",
+    "source_sha256": "18ccfa11b54dce67cd32397920c475acba870313c79346ec05d4d2246dfab485",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch000_draw3.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch000_draw3.npz",
+    "source_sha256": "846199cd4af049e842a27f7915948edb8bd648bf86284a7f9fc3399ee28a6a9b",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch008_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch008_draw0.npz",
+    "source_sha256": "45d202fcc35d1536147adcf78b118106fbe00267ee52be07f5e09751be067355",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch008_draw1.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch008_draw1.npz",
+    "source_sha256": "7e9c39fd8ca4dc24dc2fb5d85f1223a0789457910bb51f6cd363d3cbb1993e86",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch008_draw2.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch008_draw2.npz",
+    "source_sha256": "e639704acebba731f68ed13be29678a2dd630dc833ff74a681c5da4941e37bcf",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch008_draw3.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch008_draw3.npz",
+    "source_sha256": "fda95f8b5a2c1e0e9bbe717ce9925c6f87229b8b6f3b1b9e30c884081d3557bf",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch016_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch016_draw0.npz",
+    "source_sha256": "c0eb2724904781cb5613bab152aa1b4951e5e6657791a086a901d3cd201b4fac",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch016_draw1.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch016_draw1.npz",
+    "source_sha256": "f8f7127247bde5f5f07f7951fde9c88c857336e51a7b47e12d1b17c6b2b61901",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch016_draw2.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch016_draw2.npz",
+    "source_sha256": "88cd8283552da11e44aa4e835e47f6fc2cc6c9819f2a3660d9fcfe6f57b60a8c",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch016_draw3.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch016_draw3.npz",
+    "source_sha256": "29d0db555505f83270e63e806540eeac7bf5db2159c357c2ee61c7976a5b8a02",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch024_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch024_draw0.npz",
+    "source_sha256": "a65c79f732a1316bad6190fdddb0ac1208807e6ae325b8e37bd6917f32894382",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch024_draw1.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch024_draw1.npz",
+    "source_sha256": "b1cc0cbd513186457cc43d6de4f2b385ef57d7e31e3bcfc1e4ee58f530ae8f62",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch024_draw2.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch024_draw2.npz",
+    "source_sha256": "912294b2508e677e1017c6920db52e5785278411a17fffcfbc1de8667362687a",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch024_draw3.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch024_draw3.npz",
+    "source_sha256": "1f748a92959bd5353c6f598be9edd11ddb2f8ab161e904eae25e64b61b3025f2",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch032_draw0.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch032_draw0.npz",
+    "source_sha256": "16306e2e7e7dfb928050bb6db76601c19eff6d2b70f87c66db717716346e7a2a",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch032_draw1.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch032_draw1.npz",
+    "source_sha256": "5de362a8c1a54fe446dd89fde44328433583e44215407c52960ca999e5015ead",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch032_draw2.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch032_draw2.npz",
+    "source_sha256": "4ef7d82925d168705635853f21c27e26b7f3ebed19bde5e9d958c8166837cdc3",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/strict_margin000_queries_batch032_draw3.npz",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/strict_margin000_queries_batch032_draw3.npz",
+    "source_sha256": "38058423b202f2f17be526d003bfca3d01cce488c7043383b5ea6a535a046e5f",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/summary.json",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/summary.json",
+    "source_sha256": "5fbde4ac378f373083fdfe4081ebd548dac05bbf0efa25f23fb0bcd46aa7bb33",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_followup_20260921/original_output_sha256.json",
+    "source": "paper/final draft/experiments/fprm_arc1_followup_20260921/output_sha256.json",
+    "source_sha256": "7680c61ed9ce80d6fe5f339559df18656b8d43e6923ba2ac5653a34a077d2577",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch000_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch000_draw00.npz",
+    "source_sha256": "5998e9ba0b1ee88d28623df424c147bf5bc897b60a679087ea023617fb487100",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch016_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch016_draw00.npz",
+    "source_sha256": "93517a23aa32630102ac1304f464946446e44249ff762575b002bac39df6cc89",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch032_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch032_draw00.npz",
+    "source_sha256": "d5090cb51b4a5983ccf44c98c338b079eb91324106359c5ac6be9edd61c9a8d9",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch048_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch048_draw00.npz",
+    "source_sha256": "3e763b6b511222908ec24b5a0354c2567f2860d1cd413687e860d1293a9ae56b",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch064_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch064_draw00.npz",
+    "source_sha256": "4da196fc15b6ad606f7e3edd8d073e0d3b3cfe2722779ac97be252f88ba54eeb",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch080_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch080_draw00.npz",
+    "source_sha256": "75784688dad43cfbf36fdbd494d9a24145118600e2147f722a69354946cc6acd",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch096_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch096_draw00.npz",
+    "source_sha256": "b152afdc5b4f614b91b8370fb90e1c58a2665d966ef1855a3eb5ee7129efd4dd",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch112_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch112_draw00.npz",
+    "source_sha256": "5bc505a35ce4965c00ef7525f4dbfd6d86aca40b9b191797ffc5c0d681a2c18f",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch128_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch128_draw00.npz",
+    "source_sha256": "913f86e4969602fa42dd34a366598f7c2c44d91f0fb53d43487c5a372951263e",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch144_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch144_draw00.npz",
+    "source_sha256": "50f0ae85bff34d8ffa25e247439bb93229f12ceb98a5c3b6cda91da2c16d3dc8",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch160_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch160_draw00.npz",
+    "source_sha256": "bd522a7589f6d8a60b0ddd420b8b877ccdd9c7cbd06d6ffb2fa9a1a052903752",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch176_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch176_draw00.npz",
+    "source_sha256": "86ee7dd48cc27b05ebee80265073b3e6fe4199d1c012645c8821ebb151258121",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch192_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch192_draw00.npz",
+    "source_sha256": "13247684120350237788303921e4ec785c9b57ac5aeb60993376193780430fb4",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch208_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch208_draw00.npz",
+    "source_sha256": "43c6aa4ed0e9de152616450c1d7c1e804949665f1f149a09b1d918c48f18d680",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch224_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch224_draw00.npz",
+    "source_sha256": "186b2761c41490c7c555519a50b07fb7c9c7ddf94e1a421ddfe08141811bea86",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch240_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch240_draw00.npz",
+    "source_sha256": "4f6832c3979b56c577921990a2b3e2c8a9fd6bf433aa220e61143b4ccc23fca8",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch256_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch256_draw00.npz",
+    "source_sha256": "637b10e718eb585f8d4ec4e04e70f2df3dc08009e22ab08c28e1968f90652722",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch272_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch272_draw00.npz",
+    "source_sha256": "637c6af84fbfca45adb94ad10c92dc4046163704c74cf6c4590452a09dce9370",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch288_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch288_draw00.npz",
+    "source_sha256": "cb461504b8d67f5b16fdcd07012e76f23598176d1839e735449eabdcf8b8f41b",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch304_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch304_draw00.npz",
+    "source_sha256": "75d4bba9338957dc12f3c429d99438c47e2f13a1c62f4962a78c1b7674c5bcba",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch320_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch320_draw00.npz",
+    "source_sha256": "e937d3bd6a31bb62d35f13f5b2548bb79b5ff35dafe8bba2a36648ac253075a6",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch336_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch336_draw00.npz",
+    "source_sha256": "79c7cee1bf80c472ed73448b477d331202cd1ee67124b262a8fd4911eeb8cccd",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch352_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch352_draw00.npz",
+    "source_sha256": "530199fee7aa26e40af5596cdb0a68833134a98d08938a7a2a7c87e11254498c",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch368_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch368_draw00.npz",
+    "source_sha256": "6548f6e35589d543ebb1493eb42c7fd7573f44821266db50c0ec48d5eaa548f0",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch384_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch384_draw00.npz",
+    "source_sha256": "09c223fa760efea0b013608e6d6802904bc64611d5319291fca154145ef53fc8",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch400_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch400_draw00.npz",
+    "source_sha256": "700f4c2050b7506ebf42f4c15bdcd340ce691df342e519157252cbe6491b947f",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/fixed_batch416_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/fixed_batch416_draw00.npz",
+    "source_sha256": "20d594ac15cb6351eb23c35bfc91b7bc00cd0148f82f02462ca5264468cca81c",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/protocol.json",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/protocol.json",
+    "source_sha256": "82e807e295bc1ab65722d3af74d10753b3c45c73de200f5a16235c9c440c9320",
+    "transformation": "Replace the producer's absolute workspace prefix with archive:; preserve all scientific settings and source hashes."
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch000_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch000_draw00.npz",
+    "source_sha256": "e59e63ccd6f19c294e2ae304674613f097b0c4df1d9f2bdb6658d42f23d502c9",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch000_draw01.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch000_draw01.npz",
+    "source_sha256": "3b2a79454ff1e68efcf5585be451d7892d6d6bb2dbfb686edb32d2d086e01406",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch000_draw02.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch000_draw02.npz",
+    "source_sha256": "2cd9be52bfe04a4d7a5b1787421386261b9018b63e7d302a5bd3fa681f8d5e66",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch000_draw03.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch000_draw03.npz",
+    "source_sha256": "dd2cc35a1f42593dbc6bc0f430d6848614a9db218c1a5089d1f7bc46395d2101",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch000_draw04.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch000_draw04.npz",
+    "source_sha256": "8bedbb272705d3e0f7ce661f61740a3d32b4963fc0ab8d91c83cf218279e44d4",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch000_draw05.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch000_draw05.npz",
+    "source_sha256": "5581bd541b3dd17c9690c5718190241858095a6e05c14848ef639ea16aa0dd1d",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch000_draw06.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch000_draw06.npz",
+    "source_sha256": "e227bb0817c626cb3b120b804f91e7d8f72cfbb4b09cf19afbca6f89145afc42",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch000_draw07.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch000_draw07.npz",
+    "source_sha256": "32f760b0c8fb728a7f1f02ed79ae8d46ca9d085b7fdaa8333e09ff4801ed1538",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch016_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch016_draw00.npz",
+    "source_sha256": "671abfe40b94b5c6756176195a6c2cdecf1bf1c8e4e973f7ae6114f66e4a74e4",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch016_draw01.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch016_draw01.npz",
+    "source_sha256": "28c068fabbfc5226dbe2e3041e650c2004e41de54d9f5d052f7e742e5f9b64eb",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch016_draw02.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch016_draw02.npz",
+    "source_sha256": "e1cef3e4e0003f74e7d0301908dee0fda7fc754cc4af5540764904bb42872093",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch016_draw03.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch016_draw03.npz",
+    "source_sha256": "65a8378897c3f6c82534028a8b05fee17ec53f0e63d381a46ac5ad2c999ad5f1",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch016_draw04.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch016_draw04.npz",
+    "source_sha256": "384d3f3e16f3f6a40ba27f5722e953dcd858c611b7021f825374d826d4c101cc",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch016_draw05.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch016_draw05.npz",
+    "source_sha256": "bad9882192719852d04b7ea9eab03811cd737859a202968c753d89a998ccfca2",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch016_draw06.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch016_draw06.npz",
+    "source_sha256": "31f98ff89e1c73e743822cb8ddcc462acf9525b897a7afff495f21cc594b16b7",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch016_draw07.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch016_draw07.npz",
+    "source_sha256": "a7f52c0a233d80c61486f039d8355232bd0007579d0c1fb9fcb51fee10d14876",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch032_draw00.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch032_draw00.npz",
+    "source_sha256": "a6c8e6bd7eef4d3704b88516d5fb9d35877863817895df2fbd8f3338638fd0e5",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch032_draw01.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch032_draw01.npz",
+    "source_sha256": "763d73ec68095ab83ecdd2ff1f1f5cdd326da5a8a6be8ff639371d176bdcf245",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch032_draw02.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch032_draw02.npz",
+    "source_sha256": "e78db91df0ed77a1e67e895f55d515db781da2191d2ea683128d0380b9d5da94",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch032_draw03.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch032_draw03.npz",
+    "source_sha256": "f012cf4f5406c45756cfb6ec2ff88e971a49a5418264ecb4afc2a2b679d6ef8e",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch032_draw04.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch032_draw04.npz",
+    "source_sha256": "dadba9edc862fdbdd2119d17c44742c6a9b1aeede5967309e2d6937384a38afe",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch032_draw05.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch032_draw05.npz",
+    "source_sha256": "0ebee1c0098cf537e5ca1e9cf3f8bcfebc1e44298cbffb5094a5da4a26e78640",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch032_draw06.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch032_draw06.npz",
+    "source_sha256": "ab84d6289c3cdb545a7fbbcd68f939c37c32db79eb61ecefbadcc963871a09e1",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/random_batch032_draw07.npz",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/random_batch032_draw07.npz",
+    "source_sha256": "29ddaecf6c23440e19cc177eb219bb12d4153224f3f2d28e580d64d35d60a572",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/rows.jsonl",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/rows.jsonl",
+    "source_sha256": "75ed6319aa86608469fa4382a728a79453ba6b5e2719d51479b1f8dbd64c832a",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/runner.py",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/runner.py",
+    "source_sha256": "666e37d6ec025791cd6ef271ba3a5f165eada070ba604060ce8bfce26bf6e53f",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/summary.json",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/summary.json",
+    "source_sha256": "61daca99f1a68751eea1a863ac65ad4253887e58aa24d67f15bff0e575ee4ede",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc1_depth64_20260921/original_output_sha256.json",
+    "source": "paper/final draft/experiments/trm_arc1_depth64_20260921/output_sha256.json",
+    "source_sha256": "2a006d1e10dc0c44f32e6aa9bd9467eab0dac2236833da8d05eba36bf23deaf5",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc_readout_retention_20260921/predictions.npz",
+    "source": "paper/final draft/experiments/trm_arc_readout_retention_20260921/predictions.npz",
+    "source_sha256": "c3407cbed92e53c69882b98d35866788827e256dad3f1130ee2b074f7bf77327",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc_readout_retention_20260921/protocol.json",
+    "source": "paper/final draft/experiments/trm_arc_readout_retention_20260921/protocol.json",
+    "source_sha256": "cf106a1042463d23e3bc7cd557642d5221ed6d668c2b8b1563eb20f04f7502d7",
+    "transformation": "Replace the producer's absolute workspace prefix with archive:; preserve all scientific settings and source hashes."
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc_readout_retention_20260921/rows.jsonl",
+    "source": "paper/final draft/experiments/trm_arc_readout_retention_20260921/rows.jsonl",
+    "source_sha256": "805492859556f9e9822c698d92c8e1e0507cc2b47787c25ca3a0d9ad8b432ab1",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc_readout_retention_20260921/summary.json",
+    "source": "paper/final draft/experiments/trm_arc_readout_retention_20260921/summary.json",
+    "source_sha256": "9ff632e623095d0f84950e2d345dae53a08abf9aa9124df0f726481adb4c957b",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/trm_arc_readout_retention_20260921/runner.py",
+    "source": "paper/tools/arc_readout_retention.py",
+    "source_sha256": "42a75874446e25fd58af70ff233c63db26eb5669a704153ce60808aaf7a8328d",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_pilot_20260921_v2/protocol.json",
+    "source": "paper/final draft/experiments/fprm_arc1_pilot_20260921_v2/protocol.json",
+    "source_sha256": "2a6a1464d9eb7f1444766acbf8447edea31258765105b6041e4e5f3e4b6466d0",
+    "transformation": "Replace the producer's absolute workspace prefix with archive:; preserve all scientific settings and source hashes."
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_pilot_20260921_v2/queries.jsonl",
+    "source": "paper/final draft/experiments/fprm_arc1_pilot_20260921_v2/queries.jsonl",
+    "source_sha256": "c7450e07295be85e2fcd19962c709d633428f75b4b0eea68db0189fc07332a6f",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_pilot_20260921_v2/demonstrations.jsonl",
+    "source": "paper/final draft/experiments/fprm_arc1_pilot_20260921_v2/demonstrations.jsonl",
+    "source_sha256": "3aa3b60bad110710f9876ba8de4fba7beaa442dc81d9d0f92e220f5f66efcdce",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/followups/fprm_arc1_pilot_20260921_v2/summary.json",
+    "source": "paper/final draft/experiments/fprm_arc1_pilot_20260921_v2/summary.json",
+    "source_sha256": "c12edc6122e7cd37a82b0c474239662f6b21d388cebc67e0a9cc7361d89d16d6",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/supporting/C53/config.json",
+    "source": "runs/pretrain13_C53/config.json",
+    "source_sha256": "a1e20231694dfbc9a7cd868584e0d50520e3420c6809b59132882c743338bda4",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/supporting/C53/results.jsonl",
+    "source": "runs/filler_arcsuite/p13C53_valhard/results.jsonl",
+    "source_sha256": "c4d727bb8ce3fb572303a6c4d87d4e974e84343e7f501f62b5ca703fb13ed938",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/supporting/Dri/config.json",
+    "source": "runs/pretrain13_Dri/config.json",
+    "source_sha256": "29e559009077a0bd53b33f54d7dc50be19edb8b2c4080f605bd53298ca051329",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/supporting/Dri/results.jsonl",
+    "source": "runs/filler_arcsuite/p13Dri_valhard/results.jsonl",
+    "source_sha256": "6718763b66893793a08f9d6dd56f7af8c11d89682b8ed74aace47cb27739c182",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/supporting/valhard.json",
+    "source": "tools/valhard.json",
+    "source_sha256": "6c78d463b6eb54630573355ab083510687f042255a4b422d68975cd2f72ed2b5",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/supporting/executors/arc_suite.py",
+    "source": "tools/arc_suite.py",
+    "source_sha256": "e018b03bed54d4636a889931a0d816cad469ecfdc674c236d72e467d43012991",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/supporting/executors/probe_e1e3.py",
+    "source": "tools/probe_e1e3.py",
+    "source_sha256": "312fde71a6ddf3c066a6b34524b424014174011c993210fc29bd62568ff906b2",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/reference/arc_followup_review.json",
+    "source": "paper/final draft/generated/arc_followup_review.json",
+    "source_sha256": "96f169aa92ef236bd3cf8f5a14ed34af1c322ab1083988426e588f715ec01b2c",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/reference/arc_boundary.json",
+    "source": "paper/final draft/generated/arc_boundary.json",
+    "source_sha256": "36cdca7fbcf3a496400bc93c6d2373d8ce7d11b07322ba0015c471d29dc7b993",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/fprm_release/README.md",
+    "source": "paper/final draft/experiments/fprm_arc1_assets/README.md",
+    "source_sha256": "221c34362f32315af7a810f3d4e21067da6b6e2084830af5e01871912a3886a0",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/fprm_release/all_config.yaml",
+    "source": "paper/final draft/experiments/fprm_arc1_assets/all_config.yaml",
+    "source_sha256": "93b7b90ecc5ce49d27375528724861fc818401e97748581a9bbb02142bcbd530",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/fprm_release/fp_trm_singlez.py",
+    "source": "paper/final draft/experiments/fprm_arc1_assets/fp_trm_singlez.py",
+    "source_sha256": "807dfe0f9522475cf974fbfb4290b724ecaa2cea65b3be6eeff3e18ce1237384",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/fprm_release/hub_manifest.json",
+    "source": "paper/final draft/experiments/fprm_arc1_assets/hub_manifest.json",
+    "source_sha256": "35e88f147456cc5e1ba15283a2166878466e04156e3a593bc322cf91355d2a51",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "tools/reproduce_arc_followups.py",
+    "source": "paper/tools/arc_followup_recount.py",
+    "source_sha256": "151c7991181561c189b0e126dafb1285e3dc86b4080b618c61414ff9483c0a3e",
+    "transformation": "Portable paths; release hash checks; independent NumPy crop; reference comparison; supporting readout recount added to boundary tool. Scientific follow-up calculations preserved."
+  },
+  {
+    "path": "tools/reproduce_arc_boundary.py",
+    "source": "paper/tools/arc_boundary_recount.py",
+    "source_sha256": "62980deeacc98efcb9a55c26bfcf475c32549c5406ebb5d54ea637a872dcb1d4",
+    "transformation": "Portable paths; release hash checks; independent NumPy crop; reference comparison; supporting readout recount added to boundary tool. Scientific follow-up calculations preserved."
+  },
+  {
+    "path": "adapters/arc/depth_extension.py",
+    "source": "paper/tools/arc_depth_extension.py",
+    "source_sha256": "666e37d6ec025791cd6ef271ba3a5f165eada070ba604060ce8bfce26bf6e53f",
+    "transformation": "Portable release data and external-asset paths; external paths accepted in provenance output; FPRM source/weight identity guards added; original mathematical operations, RNG, batching and default device preserved."
+  },
+  {
+    "path": "adapters/arc/fprm_followup.py",
+    "source": "paper/tools/fprm_arc_followup.py",
+    "source_sha256": "a7b0153ea114c276a4c6a81f665611806c41a0bb46c307f7a0dec2967f955a91",
+    "transformation": "Portable release data and external-asset paths; external paths accepted in provenance output; FPRM source/weight identity guards added; original mathematical operations, RNG, batching and default device preserved."
+  },
+  {
+    "path": "adapters/arc/readout_retention.py",
+    "source": "paper/tools/arc_readout_retention.py",
+    "source_sha256": "42a75874446e25fd58af70ff233c63db26eb5669a704153ce60808aaf7a8328d",
+    "transformation": "Portable release data and external-asset paths; external paths accepted in provenance output; FPRM source/weight identity guards added; original mathematical operations, RNG, batching and default device preserved."
+  },
+  {
+    "path": "tools/compute_comparison.py",
+    "source": "paper/tools/compute_comparison.py",
+    "source_sha256": "1065e8729874ed725ce12ae868ffdda03cfd37d8ddfa1c8710ef2acb75860052",
+    "transformation": "Portable paths and default output only; arithmetic and official shape execution unchanged"
+  },
+  {
+    "path": "evidence/compute/reference.json",
+    "source": "paper/final draft/generated/compute_comparison.json",
+    "source_sha256": "2d35b0fa12f41f1d37d52f118efc24b4b96e529a50c56450c8c966632df2a189",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/port_checks/trmpub.json",
+    "source": "runs/field_ckpts/ported/trmpub/port_check.json",
+    "source_sha256": "4cf6e31567ad980e940eeaa5746267658f4b5fe33e62c2c2ddbf0af520082239",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/port_checks/cgar.json",
+    "source": "runs/field_ckpts/ported/cgar/port_check.json",
+    "source_sha256": "df30683d406d141ce5f592a194793215af8c0b26ee6f4be431db21dee27416c8",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/port_checks/eqr.json",
+    "source": "runs/field_ckpts/ported/eqr/port_check.json",
+    "source_sha256": "f5a61e7c5bf29766777cec9b88bf1cecd9de22dddb316ac9ffbddb63bd9a3af2",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/port_checks/executors/verify_port.py",
+    "source": "runs/field_ckpts/harness/verify_port.py",
+    "source_sha256": "7af144a3f212c787b68e85fc13a7f676058b621d21e3bf3d192fa5c022fdd753",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/port_checks/executors/port_field_ckpt.py",
+    "source": "runs/field_ckpts/harness/port_field_ckpt.py",
+    "source_sha256": "f2dddf04abfb1943da9ea85cbece46d6e66f2bd59aa5bd26cb0d74ba826ed78f",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/port_checks/executors/field_models.py",
+    "source": "runs/field_ckpts/harness/field_models.py",
+    "source_sha256": "8cf66a25cd95ddf83905d2f349b9c6eaf0fa3c9a8f50e6419bb4b269067f6218",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/supporting/C53/summary.json",
+    "source": "runs/filler_arcsuite/p13C53_valhard/summary.json",
+    "source_sha256": "cd76f22e6d605eae38435049430839bf0337aac602d87b2e42127c75803e1ca9",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/arc/supporting/Dri/summary.json",
+    "source": "runs/filler_arcsuite/p13Dri_valhard/summary.json",
+    "source_sha256": "784e74c3b927fe81f587f5bae2b765d9dc24d68a9a2112f58b81fb039117cbe8",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/repair_context.npz",
+    "source": "data/sudoku_extreme/sudoku_extreme_seed0.npz",
+    "source_sha256": "0d241764fa2f31ff5a94995312e537275d2badf72da45f362dcda7327806a808",
+    "transformation": "Export named saved arrays; align all rows to the released 512 puzzle IDs; no neural inference"
+  },
+  {
+    "path": "evidence/hardening/repair_context.npz",
+    "source": "runs/analysis/repair_radius_20260917/C5_A.npz",
+    "source_sha256": "f469b7dfe665c6e45f9f7d34dc01080d2f85d59074e9f44c35b46adc8d56dcc8",
+    "transformation": "Export named saved arrays; align all rows to the released 512 puzzle IDs; no neural inference"
+  },
+  {
+    "path": "evidence/hardening/repair_context.npz",
+    "source": "runs/analysis/repair_radius_20260917/EQR_A.npz",
+    "source_sha256": "2687e7da9b23d7267d8c45a10f52395cf987f40c2fa729a999ebeadcacb549d0",
+    "transformation": "Export named saved arrays; align all rows to the released 512 puzzle IDs; no neural inference"
+  },
+  {
+    "path": "evidence/hardening/repair_context.npz",
+    "source": "runs/analysis/repair_radius_20260917/EQR_G.npz",
+    "source_sha256": "01f9eabf24e7a774245003c2f9ac265fc573e3e2c425528891cc82ef8414c2be",
+    "transformation": "Export named saved arrays; align all rows to the released 512 puzzle IDs; no neural inference"
+  },
+  {
+    "path": "evidence/hardening/historical/repair_executor.py",
+    "source": "tools/lens_repair_radius.py",
+    "source_sha256": "1201e77d228497fcb46360379a8c8028e2a5e9232e5f5c5888c62c6d7159d0e5",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/split_questions.npz",
+    "source": "data/sudoku_extreme/sudoku_extreme_seed0_mon512.npz",
+    "source_sha256": "0c78e6d10d97372800118cd36e5a44439160d56d5922481a8d467a71cc17b68f",
+    "transformation": "Export the three question arrays unchanged; val_q is the 512-row monitor; no answer arrays needed for equivalence search"
+  },
+  {
+    "path": "evidence/hardening/historical/symmetry_audit.py",
+    "source": "runs/external_audit_2026-09-19/sym_audit.py",
+    "source_sha256": "4d7fce818932c27c19c2d8455756b6da50e80272101285f71a0ec9efe7dff6da",
+    "transformation": "Historical source copy with absolute research-root prefix redacted; executable portable adaptation is tools/audit_split_symmetry.py"
+  },
+  {
+    "path": "evidence/hardening/comparisons/eqr_d64.npz",
+    "source": "runs/sxeval_pfrontiereqr/full_vsel_t64/records_all.npz",
+    "source_sha256": "4e2e5c516fccd9d379a8a22dda81c291c6bf9f17ee49ab0d2bb759179ece04b9",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/comparisons/eqr_d64.protocol.json",
+    "source": "runs/sxeval_pfrontiereqr/full_vsel_t64/summary_all.json",
+    "source_sha256": "dea67408fd7e49ffd73faab3d3908d38fe88febeeafcbe28134dc2136600a340",
+    "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+  },
+  {
+    "path": "evidence/hardening/comparisons/cgar_d64.npz",
+    "source": "runs/sxeval_pfrontiercgar/full_vsel_t64/records_all.npz",
+    "source_sha256": "5b4b8e5d7cd28c9c3c8418623435e8867346a0a347e73e778ee6a91f20595090",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/comparisons/cgar_d64.protocol.json",
+    "source": "runs/sxeval_pfrontiercgar/full_vsel_t64/summary_all.json",
+    "source_sha256": "79eca2eac0473d74847929ec6d06826d212a5891250a6ee9fa74ecc45b8eac5c",
+    "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+  },
+  {
+    "path": "evidence/hardening/comparisons/trmpub_d64.npz",
+    "source": "runs/sxeval_pfrontiertrmpub/full_vsel_t64/records_all.npz",
+    "source_sha256": "5baf2301195b6db78f8be1d5ad2a915507ec8f24df3f143cb7d2ba3d703205df",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/comparisons/trmpub_d64.protocol.json",
+    "source": "runs/sxeval_pfrontiertrmpub/full_vsel_t64/summary_all.json",
+    "source_sha256": "6062e6129d810accb9af407d2d9a3be0f7502da0a1f8290459b160b6a344e442",
+    "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+  },
+  {
+    "path": "evidence/hardening/comparisons/x5_d16.npz",
+    "source": "runs/_x5long_pull/x/runs/sxeval_pchampX5/full_vsel_t16/records_all.npz",
+    "source_sha256": "17a88ee7a00d7172182144df7efd1b663e8f776c0bd2524bc3fec4b12fd8e882",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/comparisons/x5_d16.protocol.json",
+    "source": "runs/_x5long_pull/x/runs/sxeval_pchampX5/full_vsel_t16/summary_all.json",
+    "source_sha256": "d26a9030aaa5bc0fedf3937a98940d00ea4ab607af14c1eaf262a9664edbdcee",
+    "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+  },
+  {
+    "path": "evidence/hardening/comparisons/x5_d64.npz",
+    "source": "runs/_x5long_pull/x/runs/sxeval_pchampX5/full_vsel_t64/records_all.npz",
+    "source_sha256": "c6c6cb7d09655db56e35abd6ac62784ebd2db298394f561e82f02ba611f846b7",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/comparisons/x5_d64.protocol.json",
+    "source": "runs/_x5long_pull/x/runs/sxeval_pchampX5/full_vsel_t64/summary_all.json",
+    "source_sha256": "999181bd4d97ff6f3d150c007f2e9a87875539e7441dd0d02749238836be59ae",
+    "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+  },
+  {
+    "path": "evidence/hardening/comparisons/x5_config.json",
+    "source": "runs/_x5long_pull/x_final/runs/pretrainchamp_X5/config.json",
+    "source_sha256": "1453dfab9b4b3a1405dd68406ad6e79df3df5962eac7af42a467fa967c1a1935",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/recipes/reference_d16.npz",
+    "source": "runs/_wladder_pull/x/runs/sxeval_pchampSA256/sub5k_vsel_t16/records_all.npz",
+    "source_sha256": "bfbfa89a9f75ce1216ca3df77d6d53849d71796492bc3caf96116d647b3350c4",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/recipes/reference_d16.protocol.json",
+    "source": "runs/_wladder_pull/x/runs/sxeval_pchampSA256/sub5k_vsel_t16/summary_all.json",
+    "source_sha256": "c3ff3e402422306091f73a35a7f4be0dc5b97f768239ee6c4ed406bc7a800d17",
+    "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+  },
+  {
+    "path": "evidence/hardening/recipes/reference_d64.npz",
+    "source": "runs/_wladder_pull/x/runs/sxeval_pchampSA256/sub5k_vsel_t64/records_all.npz",
+    "source_sha256": "d1f3cc702c496d4a30456dd3a22a996cb7abedc481c446f320d7ac55107b31d6",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/recipes/reference_d64.protocol.json",
+    "source": "runs/_wladder_pull/x/runs/sxeval_pchampSA256/sub5k_vsel_t64/summary_all.json",
+    "source_sha256": "c946d429d70de0eb6f6b685d171cf0f96a473a385eec8f04cd3dc0afc7ee1413",
+    "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+  },
+  {
+    "path": "evidence/hardening/recipes/no_damping_noise_d16.npz",
+    "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256L/sub5k_vsel_t16/records_all.npz",
+    "source_sha256": "73448d9ac7af2a6e15c5b40cb662259f97c145938444d9f028b7871ad37d7b68",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/recipes/no_damping_noise_d16.protocol.json",
+    "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256L/sub5k_vsel_t16/summary_all.json",
+    "source_sha256": "11f83a86a4dadad3c27261dd9e8ba77145a6d8a6a4e84f49ec2dbd6e346ac44b",
+    "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+  },
+  {
+    "path": "evidence/hardening/recipes/no_damping_noise_d64.npz",
+    "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256L/sub5k_vsel_t64/records_all.npz",
+    "source_sha256": "51d54bf56e12605de8b745990dcba50fd675131e6d387768575e7d3537619ac5",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/recipes/no_damping_noise_d64.protocol.json",
+    "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256L/sub5k_vsel_t64/summary_all.json",
+    "source_sha256": "4f817893de405230208601a6aa3d1b280f0e3cf5ad873fd11223f34f12e97ddf",
+    "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+  },
+  {
+    "path": "evidence/hardening/recipes/no_random_init_anchors_d16.npz",
+    "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256S/sub5k_vsel_t16/records_all.npz",
+    "source_sha256": "cae4e3502516ad1ff51b93ba00d2fc7f15679aa7dcf0a953af29be66172b7fac",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/recipes/no_random_init_anchors_d16.protocol.json",
+    "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256S/sub5k_vsel_t16/summary_all.json",
+    "source_sha256": "33f90f30e7ed0fa4b4d1b24bbcc971316d9484f5665bf979377e604130cef617",
+    "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+  },
+  {
+    "path": "evidence/hardening/recipes/no_random_init_anchors_d64.npz",
+    "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256S/sub5k_vsel_t64/records_all.npz",
+    "source_sha256": "36637c3fced226c793a4dc24ea1a01582e1adecdc3e87b3b4e218108feb1ae75",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/recipes/no_random_init_anchors_d64.protocol.json",
+    "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256S/sub5k_vsel_t64/summary_all.json",
+    "source_sha256": "3e963ada5ff1d400f2f8896354e9ea2705fed44f60eeeb72150b3d02b4da3736",
+    "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+  },
+  {
+    "path": "evidence/hardening/recipes/batch_lr_d16.npz",
+    "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256O/sub5k_vsel_t16/records_all.npz",
+    "source_sha256": "54b8126efd679d0c0d33c9a672bf4484faaa4babb312031fa88a3f1f94ce2e97",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/recipes/batch_lr_d16.protocol.json",
+    "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256O/sub5k_vsel_t16/summary_all.json",
+    "source_sha256": "55aed6be7760b0770cc376ab50c638d8bd76e9cf1ab6871d2d189a470c97ea3a",
+    "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+  },
+  {
+    "path": "evidence/hardening/recipes/batch_lr_d64.npz",
+    "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256O/sub5k_vsel_t64/records_all.npz",
+    "source_sha256": "861e8569145da7003e4dd34d83ebe4d990bccaa722bbcc802079a5ee0280e9f4",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "path": "evidence/hardening/recipes/batch_lr_d64.protocol.json",
+    "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256O/sub5k_vsel_t64/summary_all.json",
+    "source_sha256": "1d79f5d0427498663a4d94b0376a1ba11122a5054eabe47ae8f497f4626fac69",
+    "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+  },
+  {
+    "path": "evidence/hardening/comparisons/x5_training_times.json",
+    "source": "runs/_x5long_pull/x_final/runs/pretrainchamp_X5/metrics.jsonl",
+    "source_sha256": "33c5a30885db4255ab7e72bce4cd74217b03bbd53db66e50deed4df8010af3f7",
+    "transformation": "Export step and timestamp from ordinary training-loss rows; omit asynchronous steps_per_sec"
+  },
+  {
+    "path": "evidence/hardening/comparisons/mlp_seed1_training_times.json",
+    "source": "runs/_paperfinal_pull/x/runs/pretrainchamp_C7/metrics.jsonl",
+    "source_sha256": "d774083f83afe311ee7d69a415e6980aeb980c9182401a5ef99a622e0505f38b",
+    "transformation": "Export step and timestamp from ordinary training-loss rows; omit asynchronous steps_per_sec"
+  },
+  {
+    "path": "evidence/hardening/comparisons/mlp_seed2_training_times.json",
+    "source": "runs/_paperfinal_pull/x/runs/pretrainchamp_C8/metrics.jsonl",
+    "source_sha256": "012eafb68c8727295e9d3d82b4eead4ec92ef160cd721c55537dc5c2b80dc608",
+    "transformation": "Export step and timestamp from ordinary training-loss rows; omit asynchronous steps_per_sec"
+  },
+  {
+    "path": "evidence/hardening/historical/corrections.md",
+    "source": "Documentation/Report_2026-09-19_Adversarial_Writing_Audit.md",
+    "source_sha256": "b5e4833b7c5201bf1f71dbf9941fb31ffe095a2ad68606d3c531e8b5c2575a4d",
+    "transformation": "Exact excerpts F08, F09 and F17 only; other historical audit material omitted"
+  }
+]

@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.cache/
+.DS_Store
+.env
+.env.*
+data/
+outputs/
+external/
+dist/
+build/
+*.pkl
+# Included checkpoints and evidence are intentional, versioned NPZ files.
+# Downloaded release assets (scripts/download_artifacts.py)
+downloads/
+full_archive/
+checkpoints/*/

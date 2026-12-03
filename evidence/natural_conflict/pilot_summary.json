@@ -1,0 +1,57 @@
+{
+  "model": {
+    "key": "S1@44000",
+    "checkpoint_sha256": "45267905f1bd8ae246de403f3434c4408607a9fa09b4f03172a2e4cd8c63612f",
+    "step": 44000,
+    "single": false,
+    "dropout": 0.0,
+    "engine": "mf_engine v1 (2026-11-12)",
+    "backend": "cpu",
+    "jax": "0.10.2",
+    "batch": 64
+  },
+  "n": 64,
+  "exclusions": 864,
+  "raw_edges": 192,
+  "raw_puzzles": 30,
+  "matched_edges": 151,
+  "matched_puzzles": 29,
+  "opposing_edges": 10,
+  "opposing_puzzles": 8,
+  "threshold": 8,
+  "order": [
+    "neither",
+    "wrong_only",
+    "right_only",
+    "both"
+  ],
+  "table_fixed_by_gaussian": [
+    [
+      54,
+      7,
+      2,
+      1
+    ],
+    [
+      11,
+      42,
+      4,
+      1
+    ],
+    [
+      10,
+      6,
+      13,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "protocol_sha256": "9482193310cd60a4041050a039b0d0632545400eb74e63d1ea1004844cfa28cd",
+  "code_sha256": "c704ee40f2a3ae07c500fb15f5cd0976e05c4b36447fd31249dace7741f96af2",
+  "records_sha256": "a538f58113b32f433445733bd77f99f1a06f0921938efcb74708b577115bd545"
+}

@@ -1,0 +1,50 @@
+{
+  "n_screened": 512,
+  "n_raw": 247,
+  "n_match": 237,
+  "n_included": 37,
+  "gates": {
+    "current_flips": 0,
+    "max_score_shift": 6.108447863084621e-07,
+    "relative_norm_or_displacement": 1.5923639057021891e-15,
+    "native_endpoint_mismatch": 0,
+    "native_grid_mismatch": 0
+  },
+  "results": {
+    "D_intact": {
+      "estimate": 0.3783783783783784,
+      "ci": [
+        0.14864864864864866,
+        0.6081081081081081
+      ]
+    },
+    "D_conflict": {
+      "estimate": 0.14864864864864866,
+      "ci": [
+        0.013513513513513514,
+        0.2972972972972973
+      ]
+    },
+    "D_other": {
+      "estimate": 0.28378378378378377,
+      "ci": [
+        0.06756756756756757,
+        0.5135135135135135
+      ]
+    },
+    "D_other_minus_D_conflict": {
+      "estimate": 0.13513513513513514,
+      "ci": [
+        -0.06756756756756757,
+        0.32432432432432434
+      ]
+    }
+  },
+  "endpoint": "departure from initial duplicated digit",
+  "supports_pathway": false,
+  "hashes": {
+    "intervene.py": "ce264c6c73b2ebe9de35d22896d13b30730aee5e7dd25fbc37a8e5f5f9424693",
+    "intervention_records.npz": "0d0f29a0897406dc44b7087ddb7f460ef6f38661f9d2c90c93014ddd2a96b143",
+    "CONFIRMATION_PROTOCOL.md": "8506f175c319fa9a34aea78f9fb6dc8ee1d645152d29d5c992c727c6eecc13aa"
+  }
+}

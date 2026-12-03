@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "all_grids_have_verified_matched_counts": true,
+  "checked_rows": [
+    0,
+    1,
+    7,
+    19,
+    63,
+    127,
+    255,
+    511
+  ],
+  "max_relative_error": 4.137613540247409e-08,
+  "formula": "2 * width * wrong_count * ||role_match-role_other||^2",
+  "source_manifest_sha256": "0b44b42146c47e753c39e2127582ed4c73994f0f278ee9c2fad4cb53267d7cff"
+}

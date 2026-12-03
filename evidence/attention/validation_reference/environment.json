@@ -1,0 +1,14 @@
+{
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "packages": {
+    "jax": "0.10.2",
+    "jaxlib": "0.10.2",
+    "numpy": "2.5.1"
+  },
+  "backend": "cpu",
+  "inference_environment": {
+    "JAX_PLATFORMS": "cpu"
+  },
+  "scope": "implementation hashes frozen after the probe; no inference rerun",
+  "implementation_files": 21
+}

@@ -1,0 +1,53 @@
+{
+  "n": 40,
+  "baseline_correct": 12,
+  "archive_all_steps_exact_match": 40,
+  "branches": {
+    "untouched": {
+      "correct_by_step": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "all_steps_correct": 12,
+      "all_steps_correct_given_baseline_wrong": 0,
+      "terminal_correct_given_baseline_wrong": 0
+    },
+    "corrected_preserve_fast": {
+      "correct_by_step": [
+        13,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "all_steps_correct": 12,
+      "all_steps_correct_given_baseline_wrong": 0,
+      "terminal_correct_given_baseline_wrong": 0
+    },
+    "corrected_reset_fast": {
+      "correct_by_step": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "all_steps_correct": 12,
+      "all_steps_correct_given_baseline_wrong": 0,
+      "terminal_correct_given_baseline_wrong": 0
+    }
+  },
+  "wall_seconds": 81.20334315299988
+}

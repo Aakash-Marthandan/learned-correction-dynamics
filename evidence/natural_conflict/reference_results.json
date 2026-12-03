@@ -1,0 +1,137 @@
+{
+  "confirmation": {
+    "matched_edges": 1174,
+    "matched_puzzles": 237,
+    "opposing_edges": 64,
+    "opposing_puzzles": 37,
+    "raw_edges": 1503,
+    "raw_puzzles": 247,
+    "table_fixed_by_gaussian": [
+      [
+        364,
+        140,
+        35,
+        4
+      ],
+      [
+        175,
+        307,
+        28,
+        4
+      ],
+      [
+        21,
+        36,
+        40,
+        1
+      ],
+      [
+        1,
+        10,
+        4,
+        4
+      ]
+    ]
+  },
+  "contrasts_with_95_percent_intervals": {
+    "D_conflict": [
+      0.14864864864864866,
+      [
+        0.013513513513513514,
+        0.2972972972972973
+      ]
+    ],
+    "D_intact": [
+      0.3783783783783784,
+      [
+        0.14864864864864866,
+        0.6081081081081081
+      ]
+    ],
+    "D_other": [
+      0.28378378378378377,
+      [
+        0.06756756756756757,
+        0.5135135135135135
+      ]
+    ],
+    "D_other_minus_D_conflict": [
+      0.13513513513513514,
+      [
+        -0.06756756756756757,
+        0.32432432432432434
+      ]
+    ]
+  },
+  "first_selected_puzzle_in_screening_order": 85586,
+  "intact_attention_accounting": {
+    "directions": 74,
+    "donor_cell_changed": {
+      "full_transfer": 27,
+      "matched_random": 15
+    },
+    "mean_donor_aligned_score": {
+      "full_transfer": -0.04054054054054054,
+      "matched_random": -0.4189189189189189
+    },
+    "recipient_cell_changed": {
+      "full_transfer": 30,
+      "matched_random": 46
+    },
+    "signed_contrast": 0.3783783783783784,
+    "which_cell_changed": {
+      "both": {
+        "full_transfer": 1,
+        "matched_random": 5
+      },
+      "donor_cell_only": {
+        "full_transfer": 26,
+        "matched_random": 10
+      },
+      "neither": {
+        "full_transfer": 18,
+        "matched_random": 18
+      },
+      "recipient_cell_only": {
+        "full_transfer": 29,
+        "matched_random": 41
+      }
+    }
+  },
+  "pilot": {
+    "matched_edges": 151,
+    "matched_puzzles": 29,
+    "opposing_edges": 10,
+    "opposing_puzzles": 8,
+    "raw_edges": 192,
+    "raw_puzzles": 30,
+    "table_fixed_by_gaussian": [
+      [
+        54,
+        7,
+        2,
+        1
+      ],
+      [
+        11,
+        42,
+        4,
+        1
+      ],
+      [
+        10,
+        6,
+        13,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "selected_conflicts_with_shared_alternative_key": 14,
+  "selected_puzzles": 37
+}

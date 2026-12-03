@@ -1,0 +1,22 @@
+{
+  "evidence/model_identity/trm_random_starts.json": {
+    "source": "runs/pretrainfinalA_A2/config.json",
+    "source_sha256": "edb2b25fdc9eb3ed3b858fa0de9dc0f1567fbf9ba6267409833a496a8500e823",
+    "sha256": "edb2b25fdc9eb3ed3b858fa0de9dc0f1567fbf9ba6267409833a496a8500e823"
+  },
+  "evidence/model_identity/trm_baseline_seed1.json": {
+    "source": "runs/pretrainfinalA_A0/config.json",
+    "source_sha256": "4fd48ab8a4e22bc30064070d68920aa349af3ee71c6e8d8a96f37c5bf2b7b168",
+    "sha256": "4fd48ab8a4e22bc30064070d68920aa349af3ee71c6e8d8a96f37c5bf2b7b168"
+  },
+  "evidence/model_identity/trm_baseline_seed0.json": {
+    "source": "runs/pretrainsportC1_X0/config.json",
+    "source_sha256": "ef17c5335debd57f650e862f1dae4e1479eef82f8463e0f7d8a418273166ed02",
+    "sha256": "ef17c5335debd57f650e862f1dae4e1479eef82f8463e0f7d8a418273166ed02"
+  },
+  "evidence/model_identity/trm_anchors.json": {
+    "source": "runs/pretrainfinalA_A1/config.json",
+    "source_sha256": "2fb98d82961bdddaad2087efccb9a7ec1854dedc43b732692d038ec6fc3101c5",
+    "sha256": "2fb98d82961bdddaad2087efccb9a7ec1854dedc43b732692d038ec6fc3101c5"
+  }
+}

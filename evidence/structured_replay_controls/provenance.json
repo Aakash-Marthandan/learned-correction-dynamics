@@ -1,0 +1,669 @@
+{
+  "original_source_sha256": {
+    "runs/analysis/rebuttal_20260926b/inputs/p1c_sources.npz": "2362719970fe7bc2d3ed8dcb795458788f1dc8988bab63a13d659a9d278ffa5f",
+    "runs/analysis/rebuttal_20260926/inputs/p1_sources.npz": "dd9612fdb2f2503d79508a74a443920c94453d3b849ab08535ea29b0bea908a9",
+    "runs/analysis/attention_transfer_20260923/attention_128/repair/eqr/batch_0000.npz": "3be612e81f7fb953b61e6d7be2a63e78f13287d25c8cb616443aaa2e8901a2e5",
+    "runs/analysis/attention_transfer_20260923/attention_128/repair/eqr/batch_0128.npz": "67fcb455a1dde2c3dfc5c9a0a7bb623de9011e7ba7b1721e4fb2e6b23251f9ea",
+    "runs/analysis/attention_transfer_20260923/attention_128/repair/eqr/batch_0256.npz": "9a02cf95493feb4a71d394ef9ae2f981cc97b2ee99ea2254bc3372e9fed34da0",
+    "runs/analysis/attention_transfer_20260923/attention_128/repair/eqr/batch_0384.npz": "553d6ff0dc4f5a7dd76c4c402188701f098274d630ec3c07a2ffedc936232ba5",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_0/batch_0000.npz": "4aec73e10b9f0f61f6d61ca7409b65032f59acf7c9e524a00f8513c5e39bb1f8",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_0/batch_0128.npz": "4560f3bc46104207b445eeec45153a498dad15218e1585495edba301d7470462",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_0/batch_0256.npz": "dc42b8a9ef7f0b87193a2a28c8c42477563450dc51d2fe91dff23e3065eba074",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_0/batch_0384.npz": "8b24e8ae6d5a11809725432bddec3a87ce407237db27153327f91fe987ad5de2",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_1/batch_0000.npz": "7d01c9a2e2ef270a37002aa5e4ef88f27c9e0dcdeca0d42bf0aae8a37ef106c1",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_1/batch_0128.npz": "67c10aa1aa1695d50b9b43e16df0c03b8138e24bb7845d2ee942ac8f4dc3ab13",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_1/batch_0256.npz": "a3776223db7722015b67bc905709d1f23aca742f7bba7b74af5ef6e872e3888e",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_1/batch_0384.npz": "5ee1fc83c6bada90826099fb2f1cb0e2a7431851d95256f9c6d7244368d3696e",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_2/batch_0000.npz": "a51ae713926b8294bbcec47216e5cd0627eb126455129cf04ab406ef1ec58258",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_2/batch_0128.npz": "8bb50e2d43e415c360d0122e02f61fb758268032176c0172f74872cebda164c8",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_2/batch_0256.npz": "087e53ca6758f5cc0454dfdb9c8e1bddf76d30070acf39a1ed0fd108bd0b9477",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_2/batch_0384.npz": "ddc0354254d4b9dc9a11100b25eed769c2ca43ac14597257716b3b0095c3ab11",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_3/batch_0000.npz": "50774bd38f9b7fe5124138c88c5e0813abe115d2fc8ab1d77647aeb67587b04f",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_3/batch_0128.npz": "d42a0996e50ee5c355318a6fb1ebb3abe915066bdc54036554dd7615085c0b3c",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_3/batch_0256.npz": "7b3fa4389c38223f9609cf9609a147c6704747b0bfbc4328df83311d52caf178",
+    "runs/analysis/rebuttal_20260926b/attention_128/repair/consistent_random_3/batch_0384.npz": "28450b1e43b73ab7fcd2157f3c3f071dffb92b56960de297666e8bcb1685036c",
+    "runs/analysis/attention_transfer_20260923/attention_128/interventions/intact/batch_0000.npz": "ee0fdbec917c73c0f620f1cf7a02bb0c951098a35c97994cc00e54631397c99e",
+    "runs/analysis/attention_transfer_20260923/attention_128/interventions/intact/batch_0128.npz": "60fc4ad63653a8394f120de97611281c629eae1f9530c939f991c0d7976ea412",
+    "runs/analysis/rebuttal_20260926c/attention_128/state/messages_frozen/batch_0000.npz": "b02f66e64aea69a1d25d227a1570fd22190e594e26a101b2aca8e5921503bd08",
+    "runs/analysis/rebuttal_20260926c/attention_128/state/messages_frozen/batch_0064.npz": "aea29b48b2900af110901c3041176ff689487dde34786a2fd7535965864c57a6",
+    "runs/analysis/rebuttal_20260926c/attention_128/state/messages_frozen/batch_0128.npz": "06e00a18a5189180e62c1913846ba3e6f1f8e14b68a6d5f5895862d2b7041c13",
+    "runs/analysis/rebuttal_20260926c/attention_128/state/messages_frozen/batch_0192.npz": "62d77534510369c59f5e4e093d43691dd59d6ae0ee3fe2434498a86ba7415ee5",
+    "runs/analysis/rebuttal_20260926c/attention_128/state/messages_mean/batch_0000.npz": "c173f6d6a488300f119c8744a915b5c3f66d9560c96ca1819d5206df63677eba",
+    "runs/analysis/rebuttal_20260926c/attention_128/state/messages_mean/batch_0064.npz": "8a87b84d9e0b14dd5f4e6c94d98a88ebae4e303328239c1ce44939d4c3ef234b",
+    "runs/analysis/rebuttal_20260926c/attention_128/state/messages_mean/batch_0128.npz": "3751d86e49a12b4897bc1baf4e5ba10fa47bd9d9d9fb046872730b54c7983fd7",
+    "runs/analysis/rebuttal_20260926c/attention_128/state/messages_mean/batch_0192.npz": "97f9c27bc20f7460f015e28bbe9a087811a4d6f7ac923cf19bbac40e037182d5",
+    "runs/analysis/p2b_validation_20260926/attention_128/validation.json": "6746f259ba1af90cd41874dc0dba2ddec62dcd91724a1590e170ab2310a24b69",
+    "runs/analysis/attention_transfer_20260923/attention_192/repair/eqr/batch_0000.npz": "8d81febd3f60da144725a9c1d58e90e93cc1be797c9d0d32926fd2e6f522673e",
+    "runs/analysis/attention_transfer_20260923/attention_192/repair/eqr/batch_0128.npz": "3bc166911a9fcf3dee2751bcf3a08f5caaee70f839fd12f81d3dcfa953d08727",
+    "runs/analysis/attention_transfer_20260923/attention_192/repair/eqr/batch_0256.npz": "ddcd2ae6c171bdbda51be442d2254e5df16b040596ddb0d50f8a3662d722ea15",
+    "runs/analysis/attention_transfer_20260923/attention_192/repair/eqr/batch_0384.npz": "69f27fdcde838b2149d2523c1bcbd0f84e3d56d9659c7c2b0b6341a12fca2699",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_0/batch_0000.npz": "2df4e95f0bc4112bf7c1119d6a6a5332d1531f2e47a1afa1198de118bba61187",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_0/batch_0128.npz": "f578c42da0bd8809ac85e815fd9eaaa77f30d562a9c1e36003194b1463a3eec2",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_0/batch_0256.npz": "7dae9b84ee745b27aee6e9e73a464b1945b027a16f2436451c71bf6d49c0845f",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_0/batch_0384.npz": "35f314299e240617a35eb24258ef3ef045df6fa7b7b34e3816fc89aaac95ad15",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_1/batch_0000.npz": "e746ab4a20573f3cd9fae562d5f2f30cd8c192facd3fdc17dfc326ede62cfeb1",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_1/batch_0128.npz": "0e6eabbb1539b7ec4d040a851e2d14619d945370e5f4aae81fd70071c80135c2",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_1/batch_0256.npz": "d549dfc03cba99a0ac62cf441a99696d9e5ec7a846db33366789ae7c7dbe0310",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_1/batch_0384.npz": "502a8a36861b3f807c8d73772e878c3fe3fdf7408ed9cc696bb3f425a6a53e85",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_2/batch_0000.npz": "097c1a1b154954da1bdcc1e6f80d8a871230966e4516eba6b3309c1f61062114",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_2/batch_0128.npz": "d305174aa62f81685dc1b6382b75452b513dd533f496e4a91913294b736b6e84",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_2/batch_0256.npz": "aa3909c6e47551cc3d4437e1f8425bc4cdd5a3f86ca2dddbc7c19a9d3e340091",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_2/batch_0384.npz": "77b0a54c2d983b3d92bf071d4281a79e8f154deaf3e600c844fac892e8c5b4b9",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_3/batch_0000.npz": "f56e861d6f599b34a07776ef1741875a2625eb3b34311d1c2fdc8d51b1e51855",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_3/batch_0128.npz": "dd8cc1f5ad4cc6af33b57ce6367666ca564a35f48a570a7eac3023803df60333",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_3/batch_0256.npz": "b5ab43b486503e05b5a34704e70314ee169f8cff54431d13130dd0975ae24280",
+    "runs/analysis/rebuttal_20260926b/attention_192/repair/consistent_random_3/batch_0384.npz": "dd2544370ac82e946e10c1786925a429b54db07b90a9d116138dcdac52061944",
+    "runs/analysis/attention_transfer_20260923/attention_192/interventions/intact/batch_0000.npz": "00f56104908ff0c1ced8fa2310e136dbecd6dc3d5ef8f58e9fb47400dd8d9609",
+    "runs/analysis/attention_transfer_20260923/attention_192/interventions/intact/batch_0128.npz": "26fe9a81fa78b301491dc954d54ec85e64ed8723d3d7928304e40e1ae96a123f",
+    "runs/analysis/rebuttal_20260926c/attention_192/state/messages_frozen/batch_0000.npz": "5bafed2ac8ecc7c430b38a72bb6935968d6cba6270af0ddff54eeeb2c3cab047",
+    "runs/analysis/rebuttal_20260926c/attention_192/state/messages_frozen/batch_0064.npz": "9990db2163045688bd9f440d1dc6aeeb8e2cb700b24e73cfec92aeb15fd09c5d",
+    "runs/analysis/rebuttal_20260926c/attention_192/state/messages_frozen/batch_0128.npz": "7f8ef9ddf11433e3d3834116f85dca1197e0989418d0a21920f34f36a2fba587",
+    "runs/analysis/rebuttal_20260926c/attention_192/state/messages_frozen/batch_0192.npz": "695127241c05a6fe073ce5fef91c5f254554a447c6ad1ae5170d87d8413a2c56",
+    "runs/analysis/rebuttal_20260926c/attention_192/state/messages_mean/batch_0000.npz": "681adb721d63a2d93459f9d8f7f3077035a40b1a5a62626603be363dffa70356",
+    "runs/analysis/rebuttal_20260926c/attention_192/state/messages_mean/batch_0064.npz": "d5eaadb386755134c38cc67af596190758521b5b06b15a3d67511858e40b89bf",
+    "runs/analysis/rebuttal_20260926c/attention_192/state/messages_mean/batch_0128.npz": "b4f5789f041afd0b25f805d0079bdc9c310fd82c710dfa9005362ad98250de26",
+    "runs/analysis/rebuttal_20260926c/attention_192/state/messages_mean/batch_0192.npz": "cc79e6a81aae0dc9d9bec67d14ace13e1248fffe0cfa250f14e02ec7473b5644",
+    "runs/analysis/p2b_validation_20260926/attention_192/validation.json": "b170a2c28982e0995bdbcd4839ccd6ee78f30c25b2ad26c75e4b8dc0b8ac0e27",
+    "runs/analysis/attention_transfer_20260923/attention_256/repair/eqr/batch_0000.npz": "3f8c7d4d98d5875822a676c8b60cefa8b41f2c19a00d6edc926ae7d8a6efcb14",
+    "runs/analysis/attention_transfer_20260923/attention_256/repair/eqr/batch_0128.npz": "69c271f2e9f1ae833b16b7c79b6a9bcf6e34b9a472c0b349c5ffcea610027383",
+    "runs/analysis/attention_transfer_20260923/attention_256/repair/eqr/batch_0256.npz": "ae27efe33ba746f0722089ec52a5c979106a3f1ab103a63b21e3ccafe68045df",
+    "runs/analysis/attention_transfer_20260923/attention_256/repair/eqr/batch_0384.npz": "d93480155a336b4a27e426fd8fb5050c832a28dab83d81d748999b40501c37ab",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_0/batch_0000.npz": "5160447d148816c2dfa846e23c5a1270cc6edbe579b9029c91cc88425fcaecd0",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_0/batch_0128.npz": "ba296828ce99f6ae2c4a03cfc139b8737a198e3a22fee8562d24ff442055d71f",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_0/batch_0256.npz": "ea2b62558452921374d65ed1d11a359a546febe27f57b3f73dc443bdf5c09335",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_0/batch_0384.npz": "ba22b14adea07cf0f539fa1e55da5bc7d8e58551a75194ab470acc5bcf3fb853",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_1/batch_0000.npz": "635e88a6124eb2e580641e3c9abe9c9e18d8ed181d02bb30c3e12f0507ad02e1",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_1/batch_0128.npz": "f435f5b90b13ff2875e91cbd6894afdfd8c2568ea4dcc90c24b8a5c9b3576de8",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_1/batch_0256.npz": "b108d2b7453f294a502432e523253e88fc6bc47e1d4a45934c80014f2203f055",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_1/batch_0384.npz": "2a0732b2ef76576068ad7202149dc4ca6ac5b6259f8d9babede089fe85931eb6",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_2/batch_0000.npz": "1a0a3bc451badccd4069b3ac59b6f63b5ba58fbedaac44ee1f2828d80c492514",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_2/batch_0128.npz": "71f51ae01e5f6dae67492ce72d25b8dc0421117e3e6e433f9ab890026e7a2624",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_2/batch_0256.npz": "754ab7b8731c78214f5ebb7bc385768bd1ea4f917117526ddc7ebf10fefb5f0a",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_2/batch_0384.npz": "f0e478e25d555fa5d46c95619a729c777a5b0ceb2ab1f1696792f96d17e37a19",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_3/batch_0000.npz": "5a60d13e39fa5b287642d8123f7162453ee26a538dbd23f7e778227764d5042f",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_3/batch_0128.npz": "811de02a13763c0860c4f2c363268d05d2b3e32dda200af1aa84c7203077fff5",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_3/batch_0256.npz": "c41809555417d292cfa91e777cd16b18520954c9e5e665c7f9dfc59173b5a742",
+    "runs/analysis/rebuttal_20260926b/attention_256/repair/consistent_random_3/batch_0384.npz": "e3e082fdb6bf9e8d22070907854e2ed045f380344544b001e8f922ddc5e4285e",
+    "runs/analysis/attention_transfer_20260923/attention_256/interventions/intact/batch_0000.npz": "91d66890fc4189687c9601ffb39edd389aa87e2fbea3f50bbeb09aea308c4bb7",
+    "runs/analysis/attention_transfer_20260923/attention_256/interventions/intact/batch_0128.npz": "a3a1a56bc851bec67450240c1b48f53c12db01774cfd2a4aca7ae6d595f44767",
+    "runs/analysis/rebuttal_20260926c/attention_256/state/messages_frozen/batch_0000.npz": "cc34c43869eeaf762ec73e6e4f057ee186b500433b13094b68b018ee1807a1ab",
+    "runs/analysis/rebuttal_20260926c/attention_256/state/messages_frozen/batch_0064.npz": "f78cc7e5439787874871c8208d97c121e71d7441b4bbda7067ff8eb1e19d0db0",
+    "runs/analysis/rebuttal_20260926c/attention_256/state/messages_frozen/batch_0128.npz": "588927a322a6f121403ae4b5a94d0d0fefa07a32b77a59475431d7be45808ca6",
+    "runs/analysis/rebuttal_20260926c/attention_256/state/messages_frozen/batch_0192.npz": "bfb7a8df8f30144c3944feaeaf94a5f91799694f9be9299020518a2db4f2272b",
+    "runs/analysis/rebuttal_20260926c/attention_256/state/messages_mean/batch_0000.npz": "abf03fc29bfca449fb4d7d7a012bddc56ff587be5c608dcd93e89a9b59f10c56",
+    "runs/analysis/rebuttal_20260926c/attention_256/state/messages_mean/batch_0064.npz": "e7ed6775ced238d1d239298526407c219f46d3873eccb17396590d99a4fe6f80",
+    "runs/analysis/rebuttal_20260926c/attention_256/state/messages_mean/batch_0128.npz": "8f42e8c51e12e5fe2516ecf9100460bbfc0e6f18ebf395d58c6bf03bf1023c8b",
+    "runs/analysis/rebuttal_20260926c/attention_256/state/messages_mean/batch_0192.npz": "e699f92d39b3616292af6ff48a7fa1f5b1b2f82e442e495904a99ddf5681c856",
+    "runs/analysis/p2b_validation_20260926/attention_256/validation.json": "955d7eaae5d5ab56dad10240ee55b82bc2334e70cc7a0e4ef2e0e31d99c4b992",
+    "runs/analysis/rebuttal_20260926b/port_C5.npz": "94bfaa432f7211817da278ac62cf9775f419ded78c18af4ea13312d1519b9fcd",
+    "runs/analysis/rebuttal_20260926/port_C5.npz": "de0a9db0db3e21f5f083cdeb2d25e4a436bce71f908b7e447c55755e30b35f8c",
+    "runs/analysis/rebuttal_20260926b/port_EQR.npz": "f51d08564e4ec714208825110014d4fddbeb1b131b63344ad6b51ced805b2d43",
+    "runs/analysis/rebuttal_20260926/port_EQR.npz": "3d2dc9137d74adc827aaf1f311d73f446804fc0344373581463ba6ed69d4a37f",
+    "runs/analysis/rebuttal_20260926b/report.json": "6a7983c17ed654dd7eb60f234fa49f617024667d37198960eb1b80ad489e1cee",
+    "tools/rebuttal_p1c.py": "bb7c240c02ffb5e4d833c7f335dea46182b1bf241d221ea3926c1ca9fdc0bbd2",
+    "tools/rebuttal_p2b.py": "1a6e34e355a8bb9f192d7f7034b28ce6e84cf99cfeb8399e87604d6dc8837ffc",
+    "tools/verify_p2b_continuation.py": "29cae9257c056f8cfb9d30e3a42e18680fa8d0d14cabb81b062de27be3d9ccbd",
+    "Documentation/Note_2026-09-26_Review_Period_P1c_P2b_Registration.md": "f607e41891f09ae6cec04c517de95304269aec37a3dad8f4241f76dc260ab383"
+  },
+  "exported_arrays": {
+    "input__ids": {
+      "shape": [
+        512
+      ],
+      "dtype": "int64",
+      "npy_sha256": "d8df79ce9a57021b3c69da6dda2e6ea27513af3438c8a3128b8770390f4707ff"
+    },
+    "input__puz": {
+      "shape": [
+        512,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "90720e06c56a25d0bc7fd6c361924afd2228fd52e347139cf8d7ca571b58ce58"
+    },
+    "input__sol": {
+      "shape": [
+        512,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "5ed34247a5b04eb422b8ec269fab1092aad440a6850c93ef3e6b537e22eed555"
+    },
+    "input__eqr": {
+      "shape": [
+        512,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "8ee09f35d361d97b9d7f090099a26a782ae5f9649fb91b3f02aa3db4b3409743"
+    },
+    "input__wrong_count": {
+      "shape": [
+        512
+      ],
+      "dtype": "int64",
+      "npy_sha256": "968cbc052ce5e101b07febb91899732fc0163fa7414305b7aadd614061b0ef34"
+    },
+    "input__rating_bin": {
+      "shape": [
+        512
+      ],
+      "dtype": "int64",
+      "npy_sha256": "29f858f0bf26cb554adea15565e35b8de5870a690b689244dc80c1a13224e60a"
+    },
+    "input__consistent_random_0": {
+      "shape": [
+        512,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "407ffc6d24ce17eadfea8197d8ccf1ef3a1a86350ea7f57e3ccde66919d2aa46"
+    },
+    "input__consistent_random_1": {
+      "shape": [
+        512,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "79ca0d4f4cee1888c04ecced3bbd201515e17628fffa5bc2c4c1e13c24c106a7"
+    },
+    "input__consistent_random_2": {
+      "shape": [
+        512,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "0245b17b0809ef115b19dfa98f788e8f59e0d3684b76b90f70f3d4ecc213b309"
+    },
+    "input__consistent_random_3": {
+      "shape": [
+        512,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "339c684dc8eb78ff46f3c1b1f769b5c8fc8b6d06a005449cc9987a4b44538bbc"
+    },
+    "input__uniform_0": {
+      "shape": [
+        512,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "fdbff0f844c744a8c50de6008e24b91f4f8932b56ed47f09c15a358cbd9b1976"
+    },
+    "input__legal_random_0": {
+      "shape": [
+        512,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "65348be2bcc057f75b8c7f5b2cdc7467bddccaf4484f336908cdf93cd4b96d79"
+    },
+    "repair_128__eqr": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "7d7456417d549e0ba6c80a6297ef396ece647ac2a7a0421700ec3daaa9c9d531"
+    },
+    "repair_128__structured_0": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "7f2d095d1d6fb14116fa5b5664f8c9b31bf42a4c834e52a13b19034c492bb00c"
+    },
+    "repair_128__structured_1": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "227a25255bdce3f469cdcd9a88819a5b5f71df9d2468f7e8ddb817d51e7757b6"
+    },
+    "repair_128__structured_2": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "e92c7a1dd65f7ffd4466319a206ecfde5703be4f2df3c7acb103a82400400af4"
+    },
+    "repair_128__structured_3": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "b46f03b339d33e2e91278e7bc83614ef5f9d6ac15841c56e28ac28266d80a614"
+    },
+    "messages_128__intact": {
+      "shape": [
+        16,
+        256,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "0750659164af7dba3b979fc0b65c5c93f7e69de0757297ba27e88767a0227fab"
+    },
+    "messages_128__ids": {
+      "shape": [
+        256
+      ],
+      "dtype": "int64",
+      "npy_sha256": "d1bb5433e3633bea8d47ed21c038dfb827a4b422e53e8ca22dc3993ab23fe247"
+    },
+    "messages_128__puz": {
+      "shape": [
+        256,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "2a3ade8018ff67e8fce442a4f084e6d57873ddaaf23f4ff4354bf1ceb744f23b"
+    },
+    "messages_128__sol": {
+      "shape": [
+        256,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "fdd2ececb22226478345241e399e5642179f98a1ce839e659f57d831394b2a10"
+    },
+    "messages_128__messages_frozen": {
+      "shape": [
+        16,
+        256,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "4d3d928670289f641646ddb4ca619f80555c634690825988662b0396b8e1bfbd"
+    },
+    "messages_128__messages_mean": {
+      "shape": [
+        16,
+        256,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "f88a6905734f4cb0babe6ba4d4bc6626dedee3fdfa4905f86306c925c974f06a"
+    },
+    "repair_192__eqr": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "7d35b186f51566113454d730bbf9109b569ab48e1ad8ad15fed2515583afa2ae"
+    },
+    "repair_192__structured_0": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "b36b231c1bae855686ebff855e45311f21cfab479df00a9c74e2fd5df8a210b1"
+    },
+    "repair_192__structured_1": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "6ce00ab463f39e8aa9e32539c0c9d55e32c73f3afdac804791c3498136194a11"
+    },
+    "repair_192__structured_2": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "2abb3083682d0bc72b850e45b51156cc08e6c1467b7fd49c74c5b03af8daca87"
+    },
+    "repair_192__structured_3": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "c90e2aaeafd114deab85f361a5162d2bc10d02955744e7bf0b38dcbde19ea9da"
+    },
+    "messages_192__intact": {
+      "shape": [
+        16,
+        256,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "72d7da354c810c89c27b56db1e299a132e5c82898a4081a0c9fa5d5a23356054"
+    },
+    "messages_192__ids": {
+      "shape": [
+        256
+      ],
+      "dtype": "int64",
+      "npy_sha256": "d1bb5433e3633bea8d47ed21c038dfb827a4b422e53e8ca22dc3993ab23fe247"
+    },
+    "messages_192__puz": {
+      "shape": [
+        256,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "2a3ade8018ff67e8fce442a4f084e6d57873ddaaf23f4ff4354bf1ceb744f23b"
+    },
+    "messages_192__sol": {
+      "shape": [
+        256,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "fdd2ececb22226478345241e399e5642179f98a1ce839e659f57d831394b2a10"
+    },
+    "messages_192__messages_frozen": {
+      "shape": [
+        16,
+        256,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "85828e72511f86f3f1a35ef5311f01906df1416448af77e014e1f5d3f120e345"
+    },
+    "messages_192__messages_mean": {
+      "shape": [
+        16,
+        256,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "abb7b471df0338e71dab67d20c97848b7de6ca6e40174fde66f2733d0c345a03"
+    },
+    "repair_256__eqr": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "0629beadd4efbc96e396bc79f672d7cba6c8a0d2f9d9afa04ec2931037ee21c1"
+    },
+    "repair_256__structured_0": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "52c8d48a446447d3448ceb57d54bd09159f33a72bd5f8b409ea186bb66e5a26b"
+    },
+    "repair_256__structured_1": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "a2863991ecf42d00f050906e66e44d8b667051f323cd8d6c8eac1850bb471d2a"
+    },
+    "repair_256__structured_2": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "b805f54d76050ecabf4b8b795ab044a6aadc2a8f1a6579c8770947eec830abb3"
+    },
+    "repair_256__structured_3": {
+      "shape": [
+        16,
+        512,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "91212e8eccabe9a3e42bc9b166997e45d791268e7097e5a607228a11bd88e534"
+    },
+    "messages_256__intact": {
+      "shape": [
+        16,
+        256,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "01a1ecaa64d02525215ad543f234ca8b068143128ba076ebbad6e98418a5f840"
+    },
+    "messages_256__ids": {
+      "shape": [
+        256
+      ],
+      "dtype": "int64",
+      "npy_sha256": "d1bb5433e3633bea8d47ed21c038dfb827a4b422e53e8ca22dc3993ab23fe247"
+    },
+    "messages_256__puz": {
+      "shape": [
+        256,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "2a3ade8018ff67e8fce442a4f084e6d57873ddaaf23f4ff4354bf1ceb744f23b"
+    },
+    "messages_256__sol": {
+      "shape": [
+        256,
+        9,
+        9
+      ],
+      "dtype": "int32",
+      "npy_sha256": "fdd2ececb22226478345241e399e5642179f98a1ce839e659f57d831394b2a10"
+    },
+    "messages_256__messages_frozen": {
+      "shape": [
+        16,
+        256,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "fd08e59246e9288f4bef75927aef1c00318e51d37a3fb91e53a9c6d0d7afd9fc"
+    },
+    "messages_256__messages_mean": {
+      "shape": [
+        16,
+        256,
+        9,
+        9
+      ],
+      "dtype": "int8",
+      "npy_sha256": "6bb6f0b03a564aaabdeffab8939037bd54481f5b43bf96856d0e3435026bf589"
+    },
+    "port_C5__eqr_e1": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "npy_sha256": "4f8fb55f14d4186e96a66d0769494e94c06d41cd6af772e01af0a892c4fc1869"
+    },
+    "port_C5__eqr_ex16": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "npy_sha256": "2d117fdbd742e744523167338f8d27fac08219af2400e718c05c8433c434bb0d"
+    },
+    "port_C5__structured_0_e1": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "npy_sha256": "84edc7363a22ed03c637e8b2ff623c9b0adec107eba70ae1728a8387e91348f7"
+    },
+    "port_C5__structured_0_ex16": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "npy_sha256": "816366ad850dd9b040d0fbaf458550b85682bab6e8e0804c9d1c55bf9d4a97a6"
+    },
+    "port_C5__structured_1_e1": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "npy_sha256": "994a32abe2e3a6862d25f3a2b90a37f51b1e7c5498170f9ec7c2294f89240e5f"
+    },
+    "port_C5__structured_1_ex16": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "npy_sha256": "1185c4783906ced93495445b2c151e870df00627d1edddac3de9dcf887f9cfa2"
+    },
+    "port_C5__structured_2_e1": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "npy_sha256": "777e155413fd0de7279a795b0777ec9df9b2183156114ad011a5bffc65e9ddf1"
+    },
+    "port_C5__structured_2_ex16": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "npy_sha256": "f227ad73fd3aa8375564476f27f5bf81bc228524914f2866aab52da630d3c35d"
+    },
+    "port_C5__structured_3_e1": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "npy_sha256": "86830d493522d629df3a09a55bce7d585fe7b49b06e894eff0c03d48e23a97a7"
+    },
+    "port_C5__structured_3_ex16": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "npy_sha256": "277d2eaa8aa4439a88bbe8c25a9434f8faf9bd9735b05e3542b4485d237f4bef"
+    },
+    "port_EQR__eqr_e1": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "npy_sha256": "746b499c13010003b0e0bd22d30268ba224812fec045f31e567e138952920a49"
+    },
+    "port_EQR__eqr_ex16": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "npy_sha256": "fb05c620db3742f83a64f7784e8b1e6bdb16ea4794be334d4c047afc95f931d9"
+    },
+    "port_EQR__structured_0_e1": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "npy_sha256": "a9142c7ebf5162de1933ca27b4b4be9f7b26e145e052eb68020d7066b1658cce"
+    },
+    "port_EQR__structured_0_ex16": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "npy_sha256": "71388e2fd986d5656cd302b60363ce5c001310e88cf3d204db92d04a9e7519cd"
+    },
+    "port_EQR__structured_1_e1": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "npy_sha256": "9ac5fad64399335c1b1aba353a8d60ef034c0a9cd80e79064dec3f3fbbc5389c"
+    },
+    "port_EQR__structured_1_ex16": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "npy_sha256": "b2fe708bae62265bd00bfd9dcf586cbcfca41b7d06dd1c0cb836ab1711696c67"
+    },
+    "port_EQR__structured_2_e1": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "npy_sha256": "6fea3e922970c90f8c897483df4dd6de68999778792df4caf6472c0b71011898"
+    },
+    "port_EQR__structured_2_ex16": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "npy_sha256": "ecb52c9d7fa34d484e4662301b9d55bc4f9dd3760604294e5c8dc8de7bc4fc07"
+    },
+    "port_EQR__structured_3_e1": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "npy_sha256": "54124b70d751a77f1ed4e35cb505a33f928bbaebd1d5ee7bfd2995a04653badf"
+    },
+    "port_EQR__structured_3_ex16": {
+      "shape": [
+        512
+      ],
+      "dtype": "bool",
+      "npy_sha256": "7aa7145ce6fc0adf0cb2e9b5e2a0a3837162d785fab5dd60f611db19303190ee"
+    }
+  },
+  "attention_pre_export_check": "Every exported prediction matches stored-logit argmax and exactness flags. IDs, solutions and shared first predictions are paired.",
+  "limits": "Logits and latent states are omitted. MLP/EqR records are per-puzzle summaries. Saved implementation checks cover complete first states on all 256 puzzles and intact logits on the first 64 per model; the recount does not rerun them."
+}

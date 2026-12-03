@@ -1,0 +1,900 @@
+[
+  {
+    "name": "attention_128_d16",
+    "path": "evidence/benchmark/attention_128_d16.npz",
+    "kind": "benchmark",
+    "model": "attention_128",
+    "depth": 16
+  },
+  {
+    "name": "attention_128_d64",
+    "path": "evidence/benchmark/attention_128_d64.npz",
+    "kind": "benchmark",
+    "model": "attention_128",
+    "depth": 64
+  },
+  {
+    "name": "attention_128_d128",
+    "path": "evidence/depth/attention_128_d128.npz",
+    "kind": "depth",
+    "model": "attention_128",
+    "depth": 128
+  },
+  {
+    "name": "attention_128_d256",
+    "path": "evidence/depth/attention_128_d256.npz",
+    "kind": "depth",
+    "model": "attention_128",
+    "depth": 256
+  },
+  {
+    "name": "attention_128_k128",
+    "path": "evidence/selection/attention_128_k128.npz",
+    "kind": "selection",
+    "model": "attention_128",
+    "depth": 64
+  },
+  {
+    "name": "attention_192_d16",
+    "path": "evidence/benchmark/attention_192_d16.npz",
+    "kind": "benchmark",
+    "model": "attention_192",
+    "depth": 16
+  },
+  {
+    "name": "attention_192_d64",
+    "path": "evidence/benchmark/attention_192_d64.npz",
+    "kind": "benchmark",
+    "model": "attention_192",
+    "depth": 64
+  },
+  {
+    "name": "attention_192_d128",
+    "path": "evidence/depth/attention_192_d128.npz",
+    "kind": "depth",
+    "model": "attention_192",
+    "depth": 128
+  },
+  {
+    "name": "attention_192_d256",
+    "path": "evidence/depth/attention_192_d256.npz",
+    "kind": "depth",
+    "model": "attention_192",
+    "depth": 256
+  },
+  {
+    "name": "attention_192_k128",
+    "path": "evidence/selection/attention_192_k128.npz",
+    "kind": "selection",
+    "model": "attention_192",
+    "depth": 64
+  },
+  {
+    "name": "attention_256_d16",
+    "path": "evidence/benchmark/attention_256_d16.npz",
+    "kind": "benchmark",
+    "model": "attention_256",
+    "depth": 16
+  },
+  {
+    "name": "attention_256_d64",
+    "path": "evidence/benchmark/attention_256_d64.npz",
+    "kind": "benchmark",
+    "model": "attention_256",
+    "depth": 64
+  },
+  {
+    "name": "attention_256_d128",
+    "path": "evidence/depth/attention_256_d128.npz",
+    "kind": "depth",
+    "model": "attention_256",
+    "depth": 128
+  },
+  {
+    "name": "attention_256_d256",
+    "path": "evidence/depth/attention_256_d256.npz",
+    "kind": "depth",
+    "model": "attention_256",
+    "depth": 256
+  },
+  {
+    "name": "attention_256_k128",
+    "path": "evidence/selection/attention_256_k128.npz",
+    "kind": "selection",
+    "model": "attention_256",
+    "depth": 64
+  },
+  {
+    "name": "mlp_192_seed0_d16",
+    "path": "evidence/benchmark/mlp_192_seed0_d16.npz",
+    "kind": "benchmark",
+    "model": "mlp_192_seed0",
+    "depth": 16
+  },
+  {
+    "name": "mlp_192_seed0_d64",
+    "path": "evidence/benchmark/mlp_192_seed0_d64.npz",
+    "kind": "benchmark",
+    "model": "mlp_192_seed0",
+    "depth": 64
+  },
+  {
+    "name": "mlp_192_seed1_d16",
+    "path": "evidence/benchmark/mlp_192_seed1_d16.npz",
+    "kind": "benchmark",
+    "model": "mlp_192_seed1",
+    "depth": 16
+  },
+  {
+    "name": "mlp_192_seed1_d64",
+    "path": "evidence/benchmark/mlp_192_seed1_d64.npz",
+    "kind": "benchmark",
+    "model": "mlp_192_seed1",
+    "depth": 64
+  },
+  {
+    "name": "mlp_192_seed2_d16",
+    "path": "evidence/benchmark/mlp_192_seed2_d16.npz",
+    "kind": "benchmark",
+    "model": "mlp_192_seed2",
+    "depth": 16
+  },
+  {
+    "name": "mlp_192_seed2_d64",
+    "path": "evidence/benchmark/mlp_192_seed2_d64.npz",
+    "kind": "benchmark",
+    "model": "mlp_192_seed2",
+    "depth": 64
+  },
+  {
+    "name": "trm_baseline",
+    "path": "evidence/selection/trm_baseline.npz",
+    "kind": "selection",
+    "depth": 64
+  },
+  {
+    "name": "trm_baseline_seed1",
+    "path": "evidence/selection/trm_baseline_seed1.npz",
+    "kind": "selection",
+    "depth": 64
+  },
+  {
+    "name": "trm_anchors",
+    "path": "evidence/selection/trm_anchors.npz",
+    "kind": "selection",
+    "depth": 64
+  },
+  {
+    "name": "trm_random_init",
+    "path": "evidence/selection/trm_random_init.npz",
+    "kind": "selection",
+    "depth": 64
+  },
+  {
+    "name": "attention_256_30k_reference",
+    "path": "evidence/selection/attention_256_30k_reference.npz",
+    "kind": "selection",
+    "depth": 64
+  },
+  {
+    "name": "attention_256_30k_no_random_init_or_anchors",
+    "path": "evidence/selection/attention_256_30k_no_random_init_or_anchors.npz",
+    "kind": "selection",
+    "depth": 64
+  },
+  {
+    "name": "attention_256_30k_batch_lr",
+    "path": "evidence/selection/attention_256_30k_batch_lr.npz",
+    "kind": "selection",
+    "depth": 64
+  },
+  {
+    "name": "attention_256_30k_optimizer",
+    "path": "evidence/selection/attention_256_30k_optimizer.npz",
+    "kind": "selection",
+    "depth": 64
+  },
+  {
+    "name": "s002000",
+    "path": "evidence/initialization/s002000.npz",
+    "kind": "initialization",
+    "step": 2000,
+    "depth": 16
+  },
+  {
+    "name": "s006000",
+    "path": "evidence/initialization/s006000.npz",
+    "kind": "initialization",
+    "step": 6000,
+    "depth": 16
+  },
+  {
+    "name": "s010000",
+    "path": "evidence/initialization/s010000.npz",
+    "kind": "initialization",
+    "step": 10000,
+    "depth": 16
+  },
+  {
+    "name": "s014000",
+    "path": "evidence/initialization/s014000.npz",
+    "kind": "initialization",
+    "step": 14000,
+    "depth": 16
+  },
+  {
+    "name": "s018000",
+    "path": "evidence/initialization/s018000.npz",
+    "kind": "initialization",
+    "step": 18000,
+    "depth": 16
+  },
+  {
+    "name": "s022000",
+    "path": "evidence/initialization/s022000.npz",
+    "kind": "initialization",
+    "step": 22000,
+    "depth": 16
+  },
+  {
+    "name": "s026000",
+    "path": "evidence/initialization/s026000.npz",
+    "kind": "initialization",
+    "step": 26000,
+    "depth": 16
+  },
+  {
+    "name": "s030000",
+    "path": "evidence/initialization/s030000.npz",
+    "kind": "initialization",
+    "step": 30000,
+    "depth": 16
+  },
+  {
+    "name": "s034000",
+    "path": "evidence/initialization/s034000.npz",
+    "kind": "initialization",
+    "step": 34000,
+    "depth": 16
+  },
+  {
+    "name": "s038000",
+    "path": "evidence/initialization/s038000.npz",
+    "kind": "initialization",
+    "step": 38000,
+    "depth": 16
+  },
+  {
+    "name": "s042000",
+    "path": "evidence/initialization/s042000.npz",
+    "kind": "initialization",
+    "step": 42000,
+    "depth": 16
+  },
+  {
+    "name": "s046000",
+    "path": "evidence/initialization/s046000.npz",
+    "kind": "initialization",
+    "step": 46000,
+    "depth": 16
+  },
+  {
+    "name": "s050000",
+    "path": "evidence/initialization/s050000.npz",
+    "kind": "initialization",
+    "step": 50000,
+    "depth": 16
+  },
+  {
+    "name": "s054000",
+    "path": "evidence/initialization/s054000.npz",
+    "kind": "initialization",
+    "step": 54000,
+    "depth": 16
+  },
+  {
+    "name": "s058000",
+    "path": "evidence/initialization/s058000.npz",
+    "kind": "initialization",
+    "step": 58000,
+    "depth": 16
+  },
+  {
+    "name": "s062000",
+    "path": "evidence/initialization/s062000.npz",
+    "kind": "initialization",
+    "step": 62000,
+    "depth": 16
+  },
+  {
+    "name": "s066000",
+    "path": "evidence/initialization/s066000.npz",
+    "kind": "initialization",
+    "step": 66000,
+    "depth": 16
+  },
+  {
+    "name": "s070000",
+    "path": "evidence/initialization/s070000.npz",
+    "kind": "initialization",
+    "step": 70000,
+    "depth": 16
+  },
+  {
+    "name": "s074000",
+    "path": "evidence/initialization/s074000.npz",
+    "kind": "initialization",
+    "step": 74000,
+    "depth": 16
+  },
+  {
+    "name": "s078000",
+    "path": "evidence/initialization/s078000.npz",
+    "kind": "initialization",
+    "step": 78000,
+    "depth": 16
+  },
+  {
+    "name": "s082000",
+    "path": "evidence/initialization/s082000.npz",
+    "kind": "initialization",
+    "step": 82000,
+    "depth": 16
+  },
+  {
+    "name": "s086000",
+    "path": "evidence/initialization/s086000.npz",
+    "kind": "initialization",
+    "step": 86000,
+    "depth": 16
+  },
+  {
+    "name": "s090000",
+    "path": "evidence/initialization/s090000.npz",
+    "kind": "initialization",
+    "step": 90000,
+    "depth": 16
+  },
+  {
+    "name": "s094000",
+    "path": "evidence/initialization/s094000.npz",
+    "kind": "initialization",
+    "step": 94000,
+    "depth": 16
+  },
+  {
+    "name": "s098000",
+    "path": "evidence/initialization/s098000.npz",
+    "kind": "initialization",
+    "step": 98000,
+    "depth": 16
+  },
+  {
+    "name": "s102000",
+    "path": "evidence/initialization/s102000.npz",
+    "kind": "initialization",
+    "step": 102000,
+    "depth": 16
+  },
+  {
+    "name": "s106000",
+    "path": "evidence/initialization/s106000.npz",
+    "kind": "initialization",
+    "step": 106000,
+    "depth": 16
+  },
+  {
+    "name": "s110000",
+    "path": "evidence/initialization/s110000.npz",
+    "kind": "initialization",
+    "step": 110000,
+    "depth": 16
+  },
+  {
+    "name": "s114000",
+    "path": "evidence/initialization/s114000.npz",
+    "kind": "initialization",
+    "step": 114000,
+    "depth": 16
+  },
+  {
+    "name": "s118000",
+    "path": "evidence/initialization/s118000.npz",
+    "kind": "initialization",
+    "step": 118000,
+    "depth": 16
+  },
+  {
+    "name": "s122000",
+    "path": "evidence/initialization/s122000.npz",
+    "kind": "initialization",
+    "step": 122000,
+    "depth": 16
+  },
+  {
+    "name": "s126000",
+    "path": "evidence/initialization/s126000.npz",
+    "kind": "initialization",
+    "step": 126000,
+    "depth": 16
+  },
+  {
+    "name": "s130000",
+    "path": "evidence/initialization/s130000.npz",
+    "kind": "initialization",
+    "step": 130000,
+    "depth": 16
+  },
+  {
+    "name": "s134000",
+    "path": "evidence/initialization/s134000.npz",
+    "kind": "initialization",
+    "step": 134000,
+    "depth": 16
+  },
+  {
+    "name": "s138000",
+    "path": "evidence/initialization/s138000.npz",
+    "kind": "initialization",
+    "step": 138000,
+    "depth": 16
+  },
+  {
+    "name": "s142000",
+    "path": "evidence/initialization/s142000.npz",
+    "kind": "initialization",
+    "step": 142000,
+    "depth": 16
+  },
+  {
+    "name": "s146000",
+    "path": "evidence/initialization/s146000.npz",
+    "kind": "initialization",
+    "step": 146000,
+    "depth": 16
+  },
+  {
+    "name": "s150000",
+    "path": "evidence/initialization/s150000.npz",
+    "kind": "initialization",
+    "step": 150000,
+    "depth": 16
+  },
+  {
+    "name": "matched_repair",
+    "path": "evidence/interventions/matched_repair.npz",
+    "kind": "interventions"
+  },
+  {
+    "name": "coupling_mlp",
+    "path": "evidence/interventions/coupling_mlp.npz",
+    "kind": "interventions"
+  },
+  {
+    "name": "coupling_extension",
+    "path": "evidence/interventions/coupling_extension.npz",
+    "kind": "interventions"
+  },
+  {
+    "name": "corpus_statistics",
+    "path": "evidence/interventions/corpus_statistics.npz",
+    "kind": "interventions"
+  },
+  {
+    "name": "C5",
+    "path": "evidence/state_reset/C5.npz",
+    "kind": "state_reset",
+    "depth": 16
+  },
+  {
+    "name": "C0",
+    "path": "evidence/state_reset/C0.npz",
+    "kind": "state_reset",
+    "depth": 16
+  },
+  {
+    "name": "X0",
+    "path": "evidence/state_reset/X0.npz",
+    "kind": "state_reset",
+    "depth": 16
+  },
+  {
+    "name": "EQR",
+    "path": "evidence/state_reset/EQR.npz",
+    "kind": "state_reset",
+    "depth": 16
+  },
+  {
+    "name": "A_ablate__SA256L",
+    "path": "evidence/trajectories/A_ablate__SA256L.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_ablate__SA256O",
+    "path": "evidence/trajectories/A_ablate__SA256O.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_ablate__SA256S",
+    "path": "evidence/trajectories/A_ablate__SA256S.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C0_at_10k-ign",
+    "path": "evidence/trajectories/A_champ__C0_at_10k-ign.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C0_at_16k-vsel",
+    "path": "evidence/trajectories/A_champ__C0_at_16k-vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C0_at_2k-ign",
+    "path": "evidence/trajectories/A_champ__C0_at_2k-ign.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C0_at_30k-final",
+    "path": "evidence/trajectories/A_champ__C0_at_30k-final.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C0_at_4k-ign",
+    "path": "evidence/trajectories/A_champ__C0_at_4k-ign.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C0_at_6k-ign",
+    "path": "evidence/trajectories/A_champ__C0_at_6k-ign.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C0_at_8k-ign",
+    "path": "evidence/trajectories/A_champ__C0_at_8k-ign.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C1_at_28k-vsel",
+    "path": "evidence/trajectories/A_champ__C1_at_28k-vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C1_at_50k-final",
+    "path": "evidence/trajectories/A_champ__C1_at_50k-final.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C2_at_24k-vsel",
+    "path": "evidence/trajectories/A_champ__C2_at_24k-vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C3_at_18k-vsel",
+    "path": "evidence/trajectories/A_champ__C3_at_18k-vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C3_at_50k-final",
+    "path": "evidence/trajectories/A_champ__C3_at_50k-final.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C4_at_20k-vsel",
+    "path": "evidence/trajectories/A_champ__C4_at_20k-vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C5_at_10k-traj",
+    "path": "evidence/trajectories/A_champ__C5_at_10k-traj.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C5_at_14k-traj",
+    "path": "evidence/trajectories/A_champ__C5_at_14k-traj.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C5_at_20k-excursion",
+    "path": "evidence/trajectories/A_champ__C5_at_20k-excursion.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C5_at_30k-traj",
+    "path": "evidence/trajectories/A_champ__C5_at_30k-traj.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C5_at_40k-traj",
+    "path": "evidence/trajectories/A_champ__C5_at_40k-traj.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C5_at_46k-vsel",
+    "path": "evidence/trajectories/A_champ__C5_at_46k-vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C5_at_50k-final",
+    "path": "evidence/trajectories/A_champ__C5_at_50k-final.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C6_at_28k-vsel",
+    "path": "evidence/trajectories/A_champ__C6_at_28k-vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C7_at_46k-vsel",
+    "path": "evidence/trajectories/A_champ__C7_at_46k-vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_champ__C8_at_46k-vsel",
+    "path": "evidence/trajectories/A_champ__C8_at_46k-vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_finalA__A1_at_vsel",
+    "path": "evidence/trajectories/A_finalA__A1_at_vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_finalA__A2_at_vsel",
+    "path": "evidence/trajectories/A_finalA__A2_at_vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_finalA__A3_at_42k",
+    "path": "evidence/trajectories/A_finalA__A3_at_42k.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_finalA__A4_at_vsel",
+    "path": "evidence/trajectories/A_finalA__A4_at_vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_finalA__A7_at_22k",
+    "path": "evidence/trajectories/A_finalA__A7_at_22k.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_frontier__cgar_at_released",
+    "path": "evidence/trajectories/A_frontier__cgar_at_released.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_frontier__eqr_at_released",
+    "path": "evidence/trajectories/A_frontier__eqr_at_released.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_frontier__trmpub60k_at_released",
+    "path": "evidence/trajectories/A_frontier__trmpub60k_at_released.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_frontier__trmpub_at_released",
+    "path": "evidence/trajectories/A_frontier__trmpub_at_released.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_ladder__SA128_at_30k",
+    "path": "evidence/trajectories/A_ladder__SA128_at_30k.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_ladder__SA192_at_30k",
+    "path": "evidence/trajectories/A_ladder__SA192_at_30k.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_ladder__SA256_at_28k",
+    "path": "evidence/trajectories/A_ladder__SA256_at_28k.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_ladder__W128_at_30k",
+    "path": "evidence/trajectories/A_ladder__W128_at_30k.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_ladder__W256_at_18k",
+    "path": "evidence/trajectories/A_ladder__W256_at_18k.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sport2__S5_at_final",
+    "path": "evidence/trajectories/A_sport2__S5_at_final.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sport3a__A2_at_final",
+    "path": "evidence/trajectories/A_sport3a__A2_at_final.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sport3a__A3_at_final",
+    "path": "evidence/trajectories/A_sport3a__A3_at_final.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sport3a__A7_at_final",
+    "path": "evidence/trajectories/A_sport3a__A7_at_final.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportB__B2_at_final",
+    "path": "evidence/trajectories/A_sportB__B2_at_final.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportBr2__C3_at_final",
+    "path": "evidence/trajectories/A_sportBr2__C3_at_final.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportBr2b__C3X_at_final",
+    "path": "evidence/trajectories/A_sportBr2b__C3X_at_final.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportBr2b__D3_at_vb",
+    "path": "evidence/trajectories/A_sportBr2b__D3_at_vb.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportBr2b__D4_at_final",
+    "path": "evidence/trajectories/A_sportBr2b__D4_at_final.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportC0__P1_at_final",
+    "path": "evidence/trajectories/A_sportC0__P1_at_final.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportC0__P3s1_at_final",
+    "path": "evidence/trajectories/A_sportC0__P3s1_at_final.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportC1__B0_at_A20k",
+    "path": "evidence/trajectories/A_sportC1__B0_at_A20k.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportC1__R0_at_vsel",
+    "path": "evidence/trajectories/A_sportC1__R0_at_vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportC2__R1_at_vsel",
+    "path": "evidence/trajectories/A_sportC2__R1_at_vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportC2__R2_at_vsel",
+    "path": "evidence/trajectories/A_sportC2__R2_at_vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportC2__R3_at_vsel",
+    "path": "evidence/trajectories/A_sportC2__R3_at_vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportC2__R4_at_vsel",
+    "path": "evidence/trajectories/A_sportC2__R4_at_vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportC2__W0_at_vsel",
+    "path": "evidence/trajectories/A_sportC2__W0_at_vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportC2__X1_at_vsel",
+    "path": "evidence/trajectories/A_sportC2__X1_at_vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_sportC2__X2_at_vsel",
+    "path": "evidence/trajectories/A_sportC2__X2_at_vsel.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "A_x5long__X5_at_660k",
+    "path": "evidence/trajectories/A_x5long__X5_at_660k.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "B_C0",
+    "path": "evidence/trajectories/B_C0.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "B_C5",
+    "path": "evidence/trajectories/B_C5.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "B_C7",
+    "path": "evidence/trajectories/B_C7.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "B_C8",
+    "path": "evidence/trajectories/B_C8.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "B_CGAR",
+    "path": "evidence/trajectories/B_CGAR.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "B_EQR",
+    "path": "evidence/trajectories/B_EQR.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "B_SA256",
+    "path": "evidence/trajectories/B_SA256.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "B_TRMPUB",
+    "path": "evidence/trajectories/B_TRMPUB.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "B_X0",
+    "path": "evidence/trajectories/B_X0.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "C_C0",
+    "path": "evidence/trajectories/C_C0.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "C_C5",
+    "path": "evidence/trajectories/C_C5.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "C_EQR",
+    "path": "evidence/trajectories/C_EQR.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "C_SA256",
+    "path": "evidence/trajectories/C_SA256.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "C_X0",
+    "path": "evidence/trajectories/C_X0.npz",
+    "kind": "trajectories"
+  },
+  {
+    "name": "attention_128_selected",
+    "path": "evidence/probabilities/attention_128_selected.npz",
+    "kind": "probabilities",
+    "depth": 16
+  },
+  {
+    "name": "attention_192_selected",
+    "path": "evidence/probabilities/attention_192_selected.npz",
+    "kind": "probabilities",
+    "depth": 16
+  },
+  {
+    "name": "attention_256_selected",
+    "path": "evidence/probabilities/attention_256_selected.npz",
+    "kind": "probabilities",
+    "depth": 16
+  }
+]

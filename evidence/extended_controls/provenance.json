@@ -1,0 +1,236 @@
+{
+  "format": 1,
+  "exporter": "paper/tools/package_account_hardening.py",
+  "exporter_sha256": "d5dd32b515a65c377df7d006f118a808ff525228ce284f144b3d8fa90b79addc",
+  "sources": [
+    {
+      "path": "evidence/hardening/repair_context.npz",
+      "source": "data/sudoku_extreme/sudoku_extreme_seed0.npz",
+      "source_sha256": "0d241764fa2f31ff5a94995312e537275d2badf72da45f362dcda7327806a808",
+      "transformation": "Export named saved arrays; align all rows to the released 512 puzzle IDs; no neural inference"
+    },
+    {
+      "path": "evidence/hardening/repair_context.npz",
+      "source": "runs/analysis/repair_radius_20260917/C5_A.npz",
+      "source_sha256": "f469b7dfe665c6e45f9f7d34dc01080d2f85d59074e9f44c35b46adc8d56dcc8",
+      "transformation": "Export named saved arrays; align all rows to the released 512 puzzle IDs; no neural inference"
+    },
+    {
+      "path": "evidence/hardening/repair_context.npz",
+      "source": "runs/analysis/repair_radius_20260917/EQR_A.npz",
+      "source_sha256": "2687e7da9b23d7267d8c45a10f52395cf987f40c2fa729a999ebeadcacb549d0",
+      "transformation": "Export named saved arrays; align all rows to the released 512 puzzle IDs; no neural inference"
+    },
+    {
+      "path": "evidence/hardening/repair_context.npz",
+      "source": "runs/analysis/repair_radius_20260917/EQR_G.npz",
+      "source_sha256": "01f9eabf24e7a774245003c2f9ac265fc573e3e2c425528891cc82ef8414c2be",
+      "transformation": "Export named saved arrays; align all rows to the released 512 puzzle IDs; no neural inference"
+    },
+    {
+      "path": "evidence/hardening/historical/repair_executor.py",
+      "source": "tools/lens_repair_radius.py",
+      "source_sha256": "1201e77d228497fcb46360379a8c8028e2a5e9232e5f5c5888c62c6d7159d0e5",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/split_questions.npz",
+      "source": "data/sudoku_extreme/sudoku_extreme_seed0_mon512.npz",
+      "source_sha256": "0c78e6d10d97372800118cd36e5a44439160d56d5922481a8d467a71cc17b68f",
+      "transformation": "Export the three question arrays unchanged; val_q is the 512-row monitor; no answer arrays needed for equivalence search"
+    },
+    {
+      "path": "evidence/hardening/historical/symmetry_audit.py",
+      "source": "runs/external_audit_2026-09-19/sym_audit.py",
+      "source_sha256": "4d7fce818932c27c19c2d8455756b6da50e80272101285f71a0ec9efe7dff6da",
+      "transformation": "Historical source copy with absolute research-root prefix redacted; executable portable adaptation is tools/audit_split_symmetry.py"
+    },
+    {
+      "path": "evidence/hardening/comparisons/eqr_d64.npz",
+      "source": "runs/sxeval_pfrontiereqr/full_vsel_t64/records_all.npz",
+      "source_sha256": "4e2e5c516fccd9d379a8a22dda81c291c6bf9f17ee49ab0d2bb759179ece04b9",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/comparisons/eqr_d64.protocol.json",
+      "source": "runs/sxeval_pfrontiereqr/full_vsel_t64/summary_all.json",
+      "source_sha256": "dea67408fd7e49ffd73faab3d3908d38fe88febeeafcbe28134dc2136600a340",
+      "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+    },
+    {
+      "path": "evidence/hardening/comparisons/cgar_d64.npz",
+      "source": "runs/sxeval_pfrontiercgar/full_vsel_t64/records_all.npz",
+      "source_sha256": "5b4b8e5d7cd28c9c3c8418623435e8867346a0a347e73e778ee6a91f20595090",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/comparisons/cgar_d64.protocol.json",
+      "source": "runs/sxeval_pfrontiercgar/full_vsel_t64/summary_all.json",
+      "source_sha256": "79eca2eac0473d74847929ec6d06826d212a5891250a6ee9fa74ecc45b8eac5c",
+      "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+    },
+    {
+      "path": "evidence/hardening/comparisons/trmpub_d64.npz",
+      "source": "runs/sxeval_pfrontiertrmpub/full_vsel_t64/records_all.npz",
+      "source_sha256": "5baf2301195b6db78f8be1d5ad2a915507ec8f24df3f143cb7d2ba3d703205df",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/comparisons/trmpub_d64.protocol.json",
+      "source": "runs/sxeval_pfrontiertrmpub/full_vsel_t64/summary_all.json",
+      "source_sha256": "6062e6129d810accb9af407d2d9a3be0f7502da0a1f8290459b160b6a344e442",
+      "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+    },
+    {
+      "path": "evidence/hardening/comparisons/x5_d16.npz",
+      "source": "runs/_x5long_pull/x/runs/sxeval_pchampX5/full_vsel_t16/records_all.npz",
+      "source_sha256": "17a88ee7a00d7172182144df7efd1b663e8f776c0bd2524bc3fec4b12fd8e882",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/comparisons/x5_d16.protocol.json",
+      "source": "runs/_x5long_pull/x/runs/sxeval_pchampX5/full_vsel_t16/summary_all.json",
+      "source_sha256": "d26a9030aaa5bc0fedf3937a98940d00ea4ab607af14c1eaf262a9664edbdcee",
+      "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+    },
+    {
+      "path": "evidence/hardening/comparisons/x5_d64.npz",
+      "source": "runs/_x5long_pull/x/runs/sxeval_pchampX5/full_vsel_t64/records_all.npz",
+      "source_sha256": "c6c6cb7d09655db56e35abd6ac62784ebd2db298394f561e82f02ba611f846b7",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/comparisons/x5_d64.protocol.json",
+      "source": "runs/_x5long_pull/x/runs/sxeval_pchampX5/full_vsel_t64/summary_all.json",
+      "source_sha256": "999181bd4d97ff6f3d150c007f2e9a87875539e7441dd0d02749238836be59ae",
+      "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+    },
+    {
+      "path": "evidence/hardening/comparisons/x5_config.json",
+      "source": "runs/_x5long_pull/x_final/runs/pretrainchamp_X5/config.json",
+      "source_sha256": "1453dfab9b4b3a1405dd68406ad6e79df3df5962eac7af42a467fa967c1a1935",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/recipes/reference_d16.npz",
+      "source": "runs/_wladder_pull/x/runs/sxeval_pchampSA256/sub5k_vsel_t16/records_all.npz",
+      "source_sha256": "bfbfa89a9f75ce1216ca3df77d6d53849d71796492bc3caf96116d647b3350c4",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/recipes/reference_d16.protocol.json",
+      "source": "runs/_wladder_pull/x/runs/sxeval_pchampSA256/sub5k_vsel_t16/summary_all.json",
+      "source_sha256": "c3ff3e402422306091f73a35a7f4be0dc5b97f768239ee6c4ed406bc7a800d17",
+      "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+    },
+    {
+      "path": "evidence/hardening/recipes/reference_d64.npz",
+      "source": "runs/_wladder_pull/x/runs/sxeval_pchampSA256/sub5k_vsel_t64/records_all.npz",
+      "source_sha256": "d1f3cc702c496d4a30456dd3a22a996cb7abedc481c446f320d7ac55107b31d6",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/recipes/reference_d64.protocol.json",
+      "source": "runs/_wladder_pull/x/runs/sxeval_pchampSA256/sub5k_vsel_t64/summary_all.json",
+      "source_sha256": "c946d429d70de0eb6f6b685d171cf0f96a473a385eec8f04cd3dc0afc7ee1413",
+      "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+    },
+    {
+      "path": "evidence/hardening/recipes/no_damping_noise_d16.npz",
+      "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256L/sub5k_vsel_t16/records_all.npz",
+      "source_sha256": "73448d9ac7af2a6e15c5b40cb662259f97c145938444d9f028b7871ad37d7b68",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/recipes/no_damping_noise_d16.protocol.json",
+      "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256L/sub5k_vsel_t16/summary_all.json",
+      "source_sha256": "11f83a86a4dadad3c27261dd9e8ba77145a6d8a6a4e84f49ec2dbd6e346ac44b",
+      "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+    },
+    {
+      "path": "evidence/hardening/recipes/no_damping_noise_d64.npz",
+      "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256L/sub5k_vsel_t64/records_all.npz",
+      "source_sha256": "51d54bf56e12605de8b745990dcba50fd675131e6d387768575e7d3537619ac5",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/recipes/no_damping_noise_d64.protocol.json",
+      "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256L/sub5k_vsel_t64/summary_all.json",
+      "source_sha256": "4f817893de405230208601a6aa3d1b280f0e3cf5ad873fd11223f34f12e97ddf",
+      "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+    },
+    {
+      "path": "evidence/hardening/recipes/no_random_init_anchors_d16.npz",
+      "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256S/sub5k_vsel_t16/records_all.npz",
+      "source_sha256": "cae4e3502516ad1ff51b93ba00d2fc7f15679aa7dcf0a953af29be66172b7fac",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/recipes/no_random_init_anchors_d16.protocol.json",
+      "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256S/sub5k_vsel_t16/summary_all.json",
+      "source_sha256": "33f90f30e7ed0fa4b4d1b24bbcc971316d9484f5665bf979377e604130cef617",
+      "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+    },
+    {
+      "path": "evidence/hardening/recipes/no_random_init_anchors_d64.npz",
+      "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256S/sub5k_vsel_t64/records_all.npz",
+      "source_sha256": "36637c3fced226c793a4dc24ea1a01582e1adecdc3e87b3b4e218108feb1ae75",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/recipes/no_random_init_anchors_d64.protocol.json",
+      "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256S/sub5k_vsel_t64/summary_all.json",
+      "source_sha256": "3e963ada5ff1d400f2f8896354e9ea2705fed44f60eeeb72150b3d02b4da3736",
+      "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+    },
+    {
+      "path": "evidence/hardening/recipes/batch_lr_d16.npz",
+      "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256O/sub5k_vsel_t16/records_all.npz",
+      "source_sha256": "54b8126efd679d0c0d33c9a672bf4484faaa4babb312031fa88a3f1f94ce2e97",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/recipes/batch_lr_d16.protocol.json",
+      "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256O/sub5k_vsel_t16/summary_all.json",
+      "source_sha256": "55aed6be7760b0770cc376ab50c638d8bd76e9cf1ab6871d2d189a470c97ea3a",
+      "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+    },
+    {
+      "path": "evidence/hardening/recipes/batch_lr_d64.npz",
+      "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256O/sub5k_vsel_t64/records_all.npz",
+      "source_sha256": "861e8569145da7003e4dd34d83ebe4d990bccaa722bbcc802079a5ee0280e9f4",
+      "transformation": "byte-for-byte copy"
+    },
+    {
+      "path": "evidence/hardening/recipes/batch_lr_d64.protocol.json",
+      "source": "runs/_sablate_pull/stage/runs/sxeval_pchampSA256O/sub5k_vsel_t64/summary_all.json",
+      "source_sha256": "1d79f5d0427498663a4d94b0376a1ba11122a5054eabe47ae8f497f4626fac69",
+      "transformation": "JSON reformatting; saved evaluator protocol fields preserved"
+    },
+    {
+      "path": "evidence/hardening/comparisons/x5_training_times.json",
+      "source": "runs/_x5long_pull/x_final/runs/pretrainchamp_X5/metrics.jsonl",
+      "source_sha256": "33c5a30885db4255ab7e72bce4cd74217b03bbd53db66e50deed4df8010af3f7",
+      "transformation": "Export step and timestamp from ordinary training-loss rows; omit asynchronous steps_per_sec"
+    },
+    {
+      "path": "evidence/hardening/comparisons/mlp_seed1_training_times.json",
+      "source": "runs/_paperfinal_pull/x/runs/pretrainchamp_C7/metrics.jsonl",
+      "source_sha256": "d774083f83afe311ee7d69a415e6980aeb980c9182401a5ef99a622e0505f38b",
+      "transformation": "Export step and timestamp from ordinary training-loss rows; omit asynchronous steps_per_sec"
+    },
+    {
+      "path": "evidence/hardening/comparisons/mlp_seed2_training_times.json",
+      "source": "runs/_paperfinal_pull/x/runs/pretrainchamp_C8/metrics.jsonl",
+      "source_sha256": "012eafb68c8727295e9d3d82b4eead4ec92ef160cd721c55537dc5c2b80dc608",
+      "transformation": "Export step and timestamp from ordinary training-loss rows; omit asynchronous steps_per_sec"
+    },
+    {
+      "path": "evidence/hardening/historical/corrections.md",
+      "source": "Documentation/Report_2026-09-19_Adversarial_Writing_Audit.md",
+      "source_sha256": "b5e4833b7c5201bf1f71dbf9941fb31ffe095a2ad68606d3c531e8b5c2575a4d",
+      "transformation": "Exact excerpts F08, F09 and F17 only; other historical audit material omitted"
+    }
+  ],
+  "scope": "Retrospective archive exports and descriptive analyses; no new training or inference."
+}

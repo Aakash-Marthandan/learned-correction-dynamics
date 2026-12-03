@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "created": "2026-09-22T22:12:46.603839+00:00",
+  "bitwise_all_predictions": true,
+  "bitwise_all_digit_logits": true,
+  "n": 128,
+  "steps": 16,
+  "checkpoint_identity": true,
+  "input_sha256": "574c7e74db762c5ba4739e0ba38014eb6cdd7cd26c965b2b30357c8e7f6a529f",
+  "output_sha256": "5f8cefa461a9c8b82894b2a3721e5a94fa9c501445deb8390b7d52b9259c097d",
+  "source_manifest_sha256": "0b44b42146c47e753c39e2127582ed4c73994f0f278ee9c2fad4cb53267d7cff"
+}

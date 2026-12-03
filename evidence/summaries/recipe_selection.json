@@ -1,0 +1,463 @@
+{
+  "SA256": {
+    "n": 5000,
+    "k": 32,
+    "depth": 64,
+    "checkpoint": "runs/pretrainchamp_SA256/ckpt_028000.pkl",
+    "curves": {
+      "1": {
+        "selected": 4979,
+        "oracle": 4979,
+        "coverage_misses": 21,
+        "selection_misses": 0,
+        "selection_miss_rate_given_covered": 0.0,
+        "binomial_ci95_descriptive": [
+          0.0,
+          0.0007406132293580794
+        ],
+        "lost_since_previous": null,
+        "gained_since_previous": null
+      },
+      "2": {
+        "selected": 4984,
+        "oracle": 4984,
+        "coverage_misses": 16,
+        "selection_misses": 0,
+        "selection_miss_rate_given_covered": 0.0,
+        "binomial_ci95_descriptive": [
+          0.0,
+          0.0007398705134844996
+        ],
+        "lost_since_previous": 0,
+        "gained_since_previous": 5
+      },
+      "4": {
+        "selected": 4989,
+        "oracle": 4989,
+        "coverage_misses": 11,
+        "selection_misses": 0,
+        "selection_miss_rate_given_covered": 0.0,
+        "binomial_ci95_descriptive": [
+          0.0,
+          0.0007391292857674451
+        ],
+        "lost_since_previous": 0,
+        "gained_since_previous": 5
+      },
+      "8": {
+        "selected": 4991,
+        "oracle": 4992,
+        "coverage_misses": 8,
+        "selection_misses": 1,
+        "selection_miss_rate_given_covered": 0.00020032051282051281,
+        "binomial_ci95_descriptive": [
+          5.071663417975825e-06,
+          0.001115603530013748
+        ],
+        "lost_since_previous": 0,
+        "gained_since_previous": 2
+      },
+      "16": {
+        "selected": 4995,
+        "oracle": 4996,
+        "coverage_misses": 4,
+        "selection_misses": 1,
+        "selection_miss_rate_given_covered": 0.00020016012810248197,
+        "binomial_ci95_descriptive": [
+          5.0676028490668055e-06,
+          0.0011147107412694274
+        ],
+        "lost_since_previous": 0,
+        "gained_since_previous": 4
+      },
+      "32": {
+        "selected": 4996,
+        "oracle": 4997,
+        "coverage_misses": 3,
+        "selection_misses": 1,
+        "selection_miss_rate_given_covered": 0.00020012007204322593,
+        "binomial_ci95_descriptive": [
+          5.066588722588655e-06,
+          0.0011144877673123588
+        ],
+        "lost_since_previous": 0,
+        "gained_since_previous": 1
+      }
+    },
+    "scope": "Fixed saved checkpoint and first k saved random initializations; identical puzzle IDs; uncertainty does not include training-seed or restart-seed variation. Residual selector is not oracle or majority vote."
+  },
+  "SA256L": {
+    "n": 5000,
+    "k": 32,
+    "depth": 64,
+    "checkpoint": "runs/pretrainchamp_SA256L/ckpt_020000.pkl",
+    "curves": {
+      "1": {
+        "selected": 4977,
+        "oracle": 4977,
+        "coverage_misses": 23,
+        "selection_misses": 0,
+        "selection_miss_rate_given_covered": 0.0,
+        "binomial_ci95_descriptive": [
+          0.0,
+          0.0007409107333956287
+        ],
+        "lost_since_previous": null,
+        "gained_since_previous": null
+      },
+      "2": {
+        "selected": 4990,
+        "oracle": 4990,
+        "coverage_misses": 10,
+        "selection_misses": 0,
+        "selection_miss_rate_given_covered": 0.0,
+        "binomial_ci95_descriptive": [
+          0.0,
+          0.0007389812184093021
+        ],
+        "lost_since_previous": 0,
+        "gained_since_previous": 13
+      },
+      "4": {
+        "selected": 4994,
+        "oracle": 4994,
+        "coverage_misses": 6,
+        "selection_misses": 0,
+        "selection_miss_rate_given_covered": 0.0,
+        "binomial_ci95_descriptive": [
+          0.0,
+          0.0007383895417387336
+        ],
+        "lost_since_previous": 0,
+        "gained_since_previous": 4
+      },
+      "8": {
+        "selected": 4997,
+        "oracle": 4997,
+        "coverage_misses": 3,
+        "selection_misses": 0,
+        "selection_miss_rate_given_covered": 0.0,
+        "binomial_ci95_descriptive": [
+          0.0,
+          0.0007379464056398405
+        ],
+        "lost_since_previous": 0,
+        "gained_since_previous": 3
+      },
+      "16": {
+        "selected": 4998,
+        "oracle": 4998,
+        "coverage_misses": 2,
+        "selection_misses": 0,
+        "selection_miss_rate_given_covered": 0.0,
+        "binomial_ci95_descriptive": [
+          0.0,
+          0.0007377988117801631
+        ],
+        "lost_since_previous": 0,
+        "gained_since_previous": 1
+      },
+      "32": {
+        "selected": 4998,
+        "oracle": 4998,
+        "coverage_misses": 2,
+        "selection_misses": 0,
+        "selection_miss_rate_given_covered": 0.0,
+        "binomial_ci95_descriptive": [
+          0.0,
+          0.0007377988117801631
+        ],
+        "lost_since_previous": 0,
+        "gained_since_previous": 0
+      }
+    },
+    "scope": "Fixed saved checkpoint and first k saved random initializations; identical puzzle IDs; uncertainty does not include training-seed or restart-seed variation. Residual selector is not oracle or majority vote."
+  },
+  "SA256S": {
+    "n": 5000,
+    "k": 32,
+    "depth": 64,
+    "checkpoint": "runs/pretrainchamp_SA256S/ckpt_030000.pkl",
+    "curves": {
+      "1": {
+        "selected": 4956,
+        "oracle": 4956,
+        "coverage_misses": 44,
+        "selection_misses": 0,
+        "selection_miss_rate_given_covered": 0.0,
+        "binomial_ci95_descriptive": [
+          0.0,
+          0.000744049017413427
+        ],
+        "lost_since_previous": null,
+        "gained_since_previous": null
+      },
+      "2": {
+        "selected": 4961,
+        "oracle": 4984,
+        "coverage_misses": 16,
+        "selection_misses": 23,
+        "selection_miss_rate_given_covered": 0.004614767255216694,
+        "binomial_ci95_descriptive": [
+          0.002927547871305931,
+          0.006916417679292104
+        ],
+        "lost_since_previous": 13,
+        "gained_since_previous": 18
+      },
+      "4": {
+        "selected": 4969,
+        "oracle": 4990,
+        "coverage_misses": 10,
+        "selection_misses": 21,
+        "selection_miss_rate_given_covered": 0.004208416833667334,
+        "binomial_ci95_descriptive": [
+          0.002606906598282104,
+          0.00642585496902806
+        ],
+        "lost_since_previous": 8,
+        "gained_since_previous": 16
+      },
+      "8": {
+        "selected": 4965,
+        "oracle": 4994,
+        "coverage_misses": 6,
+        "selection_misses": 29,
+        "selection_miss_rate_given_covered": 0.0058069683620344415,
+        "binomial_ci95_descriptive": [
+          0.003892364930870863,
+          0.008329208066268511
+        ],
+        "lost_since_previous": 15,
+        "gained_since_previous": 11
+      },
+      "16": {
+        "selected": 4949,
+        "oracle": 4998,
+        "coverage_misses": 2,
+        "selection_misses": 49,
+        "selection_miss_rate_given_covered": 0.00980392156862745,
+        "binomial_ci95_descriptive": [
+          0.007261548941027561,
+          0.01294081568938095
+        ],
+        "lost_since_previous": 28,
+        "gained_since_previous": 12
+      },
+      "32": {
+        "selected": 4929,
+        "oracle": 4998,
+        "coverage_misses": 2,
+        "selection_misses": 69,
+        "selection_miss_rate_given_covered": 0.013805522208883553,
+        "binomial_ci95_descriptive": [
+          0.010756971689283034,
+          0.017439676089994187
+        ],
+        "lost_since_previous": 33,
+        "gained_since_previous": 13
+      }
+    },
+    "scope": "Fixed saved checkpoint and first k saved random initializations; identical puzzle IDs; uncertainty does not include training-seed or restart-seed variation. Residual selector is not oracle or majority vote."
+  },
+  "SA256O": {
+    "n": 5000,
+    "k": 32,
+    "depth": 64,
+    "checkpoint": "runs/pretrainchamp_SA256O/ckpt_022000.pkl",
+    "curves": {
+      "1": {
+        "selected": 4587,
+        "oracle": 4587,
+        "coverage_misses": 413,
+        "selection_misses": 0,
+        "selection_miss_rate_given_covered": 0.0,
+        "binomial_ci95_descriptive": [
+          0.0,
+          0.0008038797792849837
+        ],
+        "lost_since_previous": null,
+        "gained_since_previous": null
+      },
+      "2": {
+        "selected": 4689,
+        "oracle": 4695,
+        "coverage_misses": 305,
+        "selection_misses": 6,
+        "selection_miss_rate_given_covered": 0.0012779552715654952,
+        "binomial_ci95_descriptive": [
+          0.0004691268877688462,
+          0.0027794798485986563
+        ],
+        "lost_since_previous": 1,
+        "gained_since_previous": 103
+      },
+      "4": {
+        "selected": 4754,
+        "oracle": 4756,
+        "coverage_misses": 244,
+        "selection_misses": 2,
+        "selection_miss_rate_given_covered": 0.00042052144659377626,
+        "binomial_ci95_descriptive": [
+          5.093115591192738e-05,
+          0.0015182339000425794
+        ],
+        "lost_since_previous": 0,
+        "gained_since_previous": 65
+      },
+      "8": {
+        "selected": 4795,
+        "oracle": 4797,
+        "coverage_misses": 203,
+        "selection_misses": 2,
+        "selection_miss_rate_given_covered": 0.0004169272461955389,
+        "binomial_ci95_descriptive": [
+          5.049581249609938e-05,
+          0.0015052646085894183
+        ],
+        "lost_since_previous": 0,
+        "gained_since_previous": 41
+      },
+      "16": {
+        "selected": 4835,
+        "oracle": 4838,
+        "coverage_misses": 162,
+        "selection_misses": 3,
+        "selection_miss_rate_given_covered": 0.0006200909466721786,
+        "binomial_ci95_descriptive": [
+          0.00012789592090318435,
+          0.001811089043619735
+        ],
+        "lost_since_previous": 0,
+        "gained_since_previous": 40
+      },
+      "32": {
+        "selected": 4867,
+        "oracle": 4868,
+        "coverage_misses": 132,
+        "selection_misses": 1,
+        "selection_miss_rate_given_covered": 0.00020542317173377156,
+        "binomial_ci95_descriptive": [
+          5.200850893007534e-06,
+          0.0011440073685314125
+        ],
+        "lost_since_previous": 0,
+        "gained_since_previous": 32
+      }
+    },
+    "scope": "Fixed saved checkpoint and first k saved random initializations; identical puzzle IDs; uncertainty does not include training-seed or restart-seed variation. Residual selector is not oracle or majority vote."
+  },
+  "X5long": {
+    "n": 5000,
+    "k": 128,
+    "depth": 64,
+    "checkpoint": "runs/pretrainchamp_X5/ckpt_660000.pkl",
+    "curves": {
+      "1": {
+        "selected": 3128,
+        "oracle": 3128,
+        "coverage_misses": 1872,
+        "selection_misses": 0,
+        "selection_miss_rate_given_covered": 0.0,
+        "binomial_ci95_descriptive": [
+          0.0,
+          0.0011786141764782432
+        ],
+        "lost_since_previous": null,
+        "gained_since_previous": null
+      },
+      "2": {
+        "selected": 3110,
+        "oracle": 3253,
+        "coverage_misses": 1747,
+        "selection_misses": 143,
+        "selection_miss_rate_given_covered": 0.0439594220719336,
+        "binomial_ci95_descriptive": [
+          0.0371738717711211,
+          0.05157930558078252
+        ],
+        "lost_since_previous": 68,
+        "gained_since_previous": 50
+      },
+      "4": {
+        "selected": 3093,
+        "oracle": 3373,
+        "coverage_misses": 1627,
+        "selection_misses": 280,
+        "selection_miss_rate_given_covered": 0.0830121553513193,
+        "binomial_ci95_descriptive": [
+          0.07391752365861567,
+          0.09283707509913366
+        ],
+        "lost_since_previous": 60,
+        "gained_since_previous": 43
+      },
+      "8": {
+        "selected": 3092,
+        "oracle": 3480,
+        "coverage_misses": 1520,
+        "selection_misses": 388,
+        "selection_miss_rate_given_covered": 0.11149425287356322,
+        "binomial_ci95_descriptive": [
+          0.10122300458302246,
+          0.12242315903679138
+        ],
+        "lost_since_previous": 48,
+        "gained_since_previous": 47
+      },
+      "16": {
+        "selected": 3087,
+        "oracle": 3586,
+        "coverage_misses": 1414,
+        "selection_misses": 499,
+        "selection_miss_rate_given_covered": 0.13915225878416063,
+        "binomial_ci95_descriptive": [
+          0.12798243851187857,
+          0.1509137802898356
+        ],
+        "lost_since_previous": 39,
+        "gained_since_previous": 34
+      },
+      "32": {
+        "selected": 3062,
+        "oracle": 3677,
+        "coverage_misses": 1323,
+        "selection_misses": 615,
+        "selection_miss_rate_given_covered": 0.16725591514821866,
+        "binomial_ci95_descriptive": [
+          0.15532523469842224,
+          0.17971800600454874
+        ],
+        "lost_since_previous": 50,
+        "gained_since_previous": 25
+      },
+      "64": {
+        "selected": 3047,
+        "oracle": 3770,
+        "coverage_misses": 1230,
+        "selection_misses": 723,
+        "selection_miss_rate_given_covered": 0.19177718832891247,
+        "binomial_ci95_descriptive": [
+          0.17931992071442915,
+          0.20471412025104585
+        ],
+        "lost_since_previous": 41,
+        "gained_since_previous": 26
+      },
+      "128": {
+        "selected": 3033,
+        "oracle": 3847,
+        "coverage_misses": 1153,
+        "selection_misses": 814,
+        "selection_miss_rate_given_covered": 0.21159344944112296,
+        "binomial_ci95_descriptive": [
+          0.1987796954598635,
+          0.22484677417726212
+        ],
+        "lost_since_previous": 38,
+        "gained_since_previous": 24
+      }
+    },
+    "scope": "Fixed saved checkpoint and first k saved random initializations; identical puzzle IDs; uncertainty does not include training-seed or restart-seed variation. Residual selector is not oracle or majority vote."
+  }
+}

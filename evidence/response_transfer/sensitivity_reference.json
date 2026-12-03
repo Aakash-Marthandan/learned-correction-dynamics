@@ -1,0 +1,46 @@
+{
+  "192": {
+    "equal_digit_swaps": {
+      "full_minus_random": 0.23179205280546744,
+      "interval_95": [
+        0.1199057409788,
+        0.3420262969924664
+      ],
+      "mask_draws_before_counting_directions": 651,
+      "puzzle_doses": 213,
+      "puzzles": 131
+    },
+    "separate_recipient_gains": {
+      "full_minus_random": 0.1498927426859948,
+      "interval_95": [
+        0.08553231458751741,
+        0.21491719524068068
+      ],
+      "mask_draws_before_counting_directions": 2304,
+      "puzzle_doses": 576,
+      "puzzles": 192
+    }
+  },
+  "256": {
+    "equal_digit_swaps": {
+      "full_minus_random": 0.12054844937881644,
+      "interval_95": [
+        -0.04829382026661896,
+        0.28968150513051305
+      ],
+      "mask_draws_before_counting_directions": 143,
+      "puzzle_doses": 58,
+      "puzzles": 48
+    },
+    "separate_recipient_gains": {
+      "full_minus_random": 0.08700417411737665,
+      "interval_95": [
+        0.024507441392221024,
+        0.15255395099608923
+      ],
+      "mask_draws_before_counting_directions": 1860,
+      "puzzle_doses": 465,
+      "puzzles": 155
+    }
+  }
+}

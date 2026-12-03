@@ -1,0 +1,87 @@
+{
+  "models": {
+    "MLP192": {
+      "width": 192,
+      "parameter_count": 789125,
+      "serialized_step": 46000,
+      "per_stack_parts": {
+        "position_swiglu": 214990848,
+        "field_value_projection": 53747712,
+        "channel_swiglu": 429981696
+      },
+      "stack_applications_per_iteration": 21,
+      "readout_macs": 140352,
+      "dense_macs_per_iteration": 14673265728,
+      "dense_gmacs_per_iteration": 14.673265728,
+      "ratio_to_MLP192": 1.0
+    },
+    "SA128": {
+      "width": 128,
+      "parameter_count": 623365,
+      "serialized_step": 50000,
+      "per_stack_parts": {
+        "position_projections": 95551488,
+        "position_scores_and_values": 30233088,
+        "field_value_projection": 23887872,
+        "field_qk_projections": 47775744,
+        "field_scores": 1679616,
+        "field_values": 1679616,
+        "channel_swiglu": 286654464
+      },
+      "stack_applications_per_iteration": 21,
+      "readout_macs": 93568,
+      "dense_macs_per_iteration": 10236793216,
+      "dense_gmacs_per_iteration": 10.236793216,
+      "ratio_to_MLP192": 0.6976492762934035
+    },
+    "SA192": {
+      "width": 192,
+      "parameter_count": 1057925,
+      "serialized_step": 50000,
+      "per_stack_parts": {
+        "position_projections": 214990848,
+        "position_scores_and_values": 45349632,
+        "field_value_projection": 53747712,
+        "field_qk_projections": 71663616,
+        "field_scores": 1679616,
+        "field_values": 2519424,
+        "channel_swiglu": 429981696
+      },
+      "stack_applications_per_iteration": 21,
+      "readout_macs": 140352,
+      "dense_macs_per_iteration": 17218723776,
+      "dense_gmacs_per_iteration": 17.218723776,
+      "ratio_to_MLP192": 1.1734759047634962
+    },
+    "SA256": {
+      "width": 256,
+      "parameter_count": 1967621,
+      "serialized_step": 50000,
+      "per_stack_parts": {
+        "position_projections": 382205952,
+        "position_scores_and_values": 60466176,
+        "field_value_projection": 95551488,
+        "field_qk_projections": 95551488,
+        "field_scores": 1679616,
+        "field_values": 3359232,
+        "channel_swiglu": 859963392
+      },
+      "stack_applications_per_iteration": 21,
+      "readout_macs": 187136,
+      "dense_macs_per_iteration": 31474511360,
+      "dense_gmacs_per_iteration": 31.47451136,
+      "ratio_to_MLP192": 2.1450242872613776
+    }
+  },
+  "sources": {
+    "runs/pretrainchamp_C5/ckpt_046000.pkl": "87802c9f7ce8ee655e61a0917096a43a9fe1504d491b44acd5a6193682a9843e",
+    "runs/_saext_pull/tgz/p0/SA128_ckpt.pkl": "a7140e57abab8c3a3fab669e03e239a456f4517381f0fd76d826c587056497c7",
+    "runs/_saext_pull/tgz/p1/SA192_ckpt.pkl": "8d31eec144cc0e7f0c2f90e992a3ef1134d73937c28ffa0d346fcc720e7f1842",
+    "runs/_saext_pull/tgz/p2/SA256_ckpt.pkl": "1e9cbc3f8ced4d5415d4083a5c213939e0e071cb5ffad877e60e20504137f2b8",
+    "runs/analysis/paper_update_20260920/dense_mac_analysis.py": "4a84018d8a01d867d96eb99bb53117857a027397e78f12c20b97c9be5a1ba12e",
+    "src/qhrrn2/dec_cell.py": "588411fa30f66fc4725f8b200f3f921f1fc4192e8844855c292a880da91351bb",
+    "src/qhrrn2/trm_cell.py": "443c4ca4ad81c3ba2fc1bce1e1625e7d058df80bfe7ade81067a0bfff5a2434c"
+  },
+  "scope": "Count dense multiply-accumulates from saved shapes, without model execution.\n\nOne matrix-product scalar accumulation counts as one MAC. This is not XLA's\nflops/2 convention: nonlinearities, normalization, rotary arithmetic, softmax,\nelementwise operations and memory traffic are excluded. Attention score and\nvalue contractions include masked diagonal entries because they are computed.\n",
+  "checkpoint_scope": "New attention files serialize the final 50k state; only their unchanged architecture shapes are used here, not selected-checkpoint predictions."
+}

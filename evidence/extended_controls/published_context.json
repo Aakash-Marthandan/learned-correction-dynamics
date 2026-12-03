@@ -1,0 +1,25 @@
+{
+  "checked_on": "2026-09-22",
+  "status": "Primary-source reported values, not reproduced evaluations or matched-compute comparisons",
+  "se_rrm_rope2d": {
+    "url": "https://arxiv.org/html/2603.02193v1",
+    "location": "Table 2",
+    "iterations": [1, 2, 4, 8, 16, 32, 64, 128],
+    "accuracy_percent": [16.05, 62.06, 77.31, 87.38, 93.73, 96.82, 98.22, 98.84],
+    "scope": "Published Sudoku-Extreme test-time scaling; retain the author's protocol. RoPE D16=95.4 in Table A6 is a separate variant."
+  },
+  "trm_mlp": {
+    "url": "https://arxiv.org/html/2510.04871v1",
+    "location": "Tables 1 and 4; Section 5",
+    "accuracy_percent": 87.4,
+    "reported_parameters_millions": 5,
+    "scope": "Original TRM-MLP Sudoku result, 1,000 training puzzles and approximately 423,000 test puzzles; distinct from the alphaXiv checkpoint port."
+  },
+  "fprm": {
+    "url": "https://arxiv.org/html/2606.18206v1",
+    "location": "Table 1; Section 4.2",
+    "accuracy_percent": 94.2,
+    "reported_parameters_millions": 7,
+    "scope": "Published FPRM Sudoku result under its fixed-point solver/adaptive computation protocol; not a rerun or an equal-update-cost point."
+  }
+}

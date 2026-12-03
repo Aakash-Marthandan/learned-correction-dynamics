@@ -1,0 +1,19 @@
+{
+  "model": "trm_arc1",
+  "mode": "retain",
+  "set": "all",
+  "D": 16,
+  "k": 8,
+  "init": "fixed",
+  "std": 1.0,
+  "dtype": "fp32",
+  "device": "mps",
+  "seed": 20260905,
+  "subset_seed": 20260908,
+  "H_cycles": 3,
+  "L_cycles": 4,
+  "n_tasks": 400,
+  "n": 419,
+  "tasks": "all",
+  "wall_s": 2617.2
+}

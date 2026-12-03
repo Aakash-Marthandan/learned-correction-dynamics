@@ -1,0 +1,280 @@
+{
+  "status": "exploratory; not admitted to manuscript",
+  "model": "FPRM ARC-1 final step_518071 EMA",
+  "n": 40,
+  "k": 4,
+  "max_iter": 1000,
+  "batch": 8,
+  "dtype": "float32",
+  "device": "mps",
+  "base_seed": 20260921,
+  "config": {
+    "batch_size": 8,
+    "seq_len": 900,
+    "puzzle_emb_ndim": 512,
+    "num_puzzle_identifiers": 876406,
+    "vocab_size": 12,
+    "H_cycles": 3,
+    "L_cycles": 6,
+    "n_backwards_L": 6,
+    "H_layers": 0,
+    "L_layers": 2,
+    "hidden_size": 512,
+    "expansion": 4.0,
+    "num_heads": 8,
+    "pos_encodings": "rope",
+    "rms_norm_eps": 1e-05,
+    "rope_theta": 10000.0,
+    "halt_max_steps": 1,
+    "halt_exploration_prob": 0.0,
+    "forward_dtype": "float32",
+    "mlp_t": false,
+    "puzzle_emb_len": 16,
+    "no_ACT_continue": true,
+    "q_logit_from_puzzle_emb": true,
+    "q_logit_detach_model": false,
+    "causal": false,
+    "softmax_temp": 1.0,
+    "norm_type": "pre-norm",
+    "norm_placement": "none",
+    "conv_type": "conv1d",
+    "conv_kernel_size": 4,
+    "conv_bias": false,
+    "residual_scale": "input-independent",
+    "alpha_1_init": 0.75,
+    "alpha_2_init": 0.25,
+    "normalize_input_injection": false,
+    "use_spec_norm_linear": false,
+    "outer_only": false,
+    "weight_dropout": 0.0,
+    "halting_mechanism": "fixed_point",
+    "max_iter": 8,
+    "max_iter_eval": 1000,
+    "variational_dropout": 0.0,
+    "jacobian_reg": "none",
+    "n_jacobian_samples": 0,
+    "jacobian_eps": 0.001,
+    "fp_thresh": 0.1,
+    "outlier_quantile": 0.25,
+    "stepsize": 1.0,
+    "stepsize_decay": 0.9,
+    "decay_patience": 5,
+    "eps": 1e-08,
+    "init_std": 1.0,
+    "additive_noise_std": 0.0,
+    "fixed_init": false,
+    "gamma_alpha": 4.0,
+    "gamma_scale": 16.6666666667,
+    "max_iter_dist": "det",
+    "expon_scale": 72.1347520444,
+    "disable_q_head": false,
+    "n_decode_steps": 0
+  },
+  "torch": "2.14.0",
+  "dependency_commit": "1f266ec8cadbc0578dedbae5a760cf3829c95e48",
+  "hub_revision": "0f20ef7cf2c0f444d9549a9372ce6f0e5adf637e",
+  "source_sha256": {
+    "paper/tools/fprm_arc_pilot.py": "9da5a09badb4c23f9b033f0098103fc6822e84e37ab26d1c00099451837a376c",
+    "paper/final draft/experiments/fprm_arc1_assets/step_518071": "def6b01ca20982c63b9c319ecd6c8b8afd9e79dc6ba79cf4de3162488d1d36c6",
+    "paper/final draft/experiments/fprm_arc1_assets/fp_trm_singlez.py": "807dfe0f9522475cf974fbfb4290b724ecaa2cea65b3be6eeff3e18ce1237384",
+    "paper/final draft/experiments/fprm_arc1_assets/all_config.yaml": "93b7b90ecc5ce49d27375528724861fc818401e97748581a9bbb02142bcbd530",
+    "paper/code/evidence/arc/model_data/canonical.npz": "d53f0c75ac33f35fed0740cde60702e61980837b5565caa9a4784a5ff572cf82",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/config.py": "9e66cfb7d95a28bec4482057d64b128e784471847818c600e599f2a06bffae36",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/sparse_embedding.py": "9429742ce022918751331acf92c1a9b8d0f2f364e9acef5d71fb81b886c7a2d0",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/ema.py": "10f4dcbcda44dc044e51aeefa1344cc06e89b42c9d782d012dc018310e98c609",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/common.py": "fa749ad9b68ac0852f9cda157baa3a9c2ff8abaee973751b32b7cd010a4cf859",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/transformer.py": "3626c0957a2c7a81faddb16a6d88324cd0d19611d88ed1c103eec5fb00eda7a3",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/losses.py": "f473bed991a89798b8f2d34e2173d1be3e34e9cbc22c38d0902e34a06a0af9d1",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/layers.py": "b840343defa15008803fee1985ee2bcf74381096623108bcb01534776134c0e4",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/recursive_reasoning/trm_singlez.py": "c9c9aa2830bcaeb1a648124ea93ade936cb866757616e44f1bb892e17067f8f0",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/recursive_reasoning/trm_hier6.py": "942530c633b1487a94df239038d5879efc7fb21b78f18621613834272597991c",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/recursive_reasoning/hrm.py": "4add7acad96e8346b1cfeaa25c7ba09bb663fcc87b2259531cc37686d8b47ad4",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/recursive_reasoning/transformers_baseline.py": "bf2502cfd6ceca054c741f029c487bd69e1727b1b84954b557ffeacc78714440",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/recursive_reasoning/trm.py": "96baac5c5fe25240c7923a2a7ebc52e4f1ef29a61e47b0b8d3c0a6120749183b",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/fixed_point_reasoning/model_utils.py": "5f999d375f8f9a9f79c6048b25ed17b07da667c5d3d9dc5ebe2b9a257bab9646",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/fixed_point_reasoning/fprm_config.py": "fed89f8856103b116d926eef2172a538b02bc446e1a9ffc0ca0e331a10dbc5b7",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/fixed_point_reasoning/fprm.py": "bd1dfb8f67ecd670b21d0f966098552c37c464b1cdd11224b8c37da18bb5d520"
+  },
+  "row_keys": [
+    [
+      "c3202e5a",
+      0
+    ],
+    [
+      "4e45f183",
+      0
+    ],
+    [
+      "1acc24af",
+      0
+    ],
+    [
+      "ed98d772",
+      0
+    ],
+    [
+      "47996f11",
+      0
+    ],
+    [
+      "9c56f360",
+      0
+    ],
+    [
+      "4acc7107",
+      0
+    ],
+    [
+      "bf699163",
+      0
+    ],
+    [
+      "cad67732",
+      0
+    ],
+    [
+      "3f23242b",
+      0
+    ],
+    [
+      "2685904e",
+      0
+    ],
+    [
+      "c48954c1",
+      0
+    ],
+    [
+      "c074846d",
+      0
+    ],
+    [
+      "baf41dbf",
+      0
+    ],
+    [
+      "12422b43",
+      0
+    ],
+    [
+      "992798f6",
+      0
+    ],
+    [
+      "009d5c81",
+      0
+    ],
+    [
+      "d4b1c2b1",
+      0
+    ],
+    [
+      "319f2597",
+      0
+    ],
+    [
+      "e345f17b",
+      1
+    ],
+    [
+      "85fa5666",
+      0
+    ],
+    [
+      "506d28a5",
+      0
+    ],
+    [
+      "414297c0",
+      0
+    ],
+    [
+      "aa300dc3",
+      0
+    ],
+    [
+      "15663ba9",
+      0
+    ],
+    [
+      "e7b06bea",
+      0
+    ],
+    [
+      "070dd51e",
+      0
+    ],
+    [
+      "7ee1c6ea",
+      0
+    ],
+    [
+      "20981f0e",
+      0
+    ],
+    [
+      "9110e3c5",
+      1
+    ],
+    [
+      "67b4a34d",
+      0
+    ],
+    [
+      "a3f84088",
+      0
+    ],
+    [
+      "c62e2108",
+      0
+    ],
+    [
+      "af24b4cc",
+      0
+    ],
+    [
+      "55059096",
+      0
+    ],
+    [
+      "4852f2fa",
+      0
+    ],
+    [
+      "e872b94a",
+      0
+    ],
+    [
+      "782b5218",
+      0
+    ],
+    [
+      "dc2e9a9d",
+      0
+    ],
+    [
+      "62ab2642",
+      0
+    ]
+  ],
+  "native_halting": "batch-global maximum residual <0.1 OR maximum stepsize <1e-3 OR 1000 steps",
+  "solver_initialization": "native independent truncated normal; fresh seed per batch/draw",
+  "compatibility": "released FPTRMConfig import aliased to pinned official FPRMConfig; decay=0.9 from release YAML",
+  "nonlearned_missing_keys": [
+    "inner.lm_head.mask",
+    "inner.q_head.mask",
+    "inner.L_level.layers.0.self_attn.qkv_proj.mask",
+    "inner.L_level.layers.0.self_attn.o_proj.mask",
+    "inner.L_level.layers.0.mlp.gate_up_proj.mask",
+    "inner.L_level.layers.0.mlp.down_proj.mask",
+    "inner.L_level.layers.1.self_attn.qkv_proj.mask",
+    "inner.L_level.layers.1.self_attn.o_proj.mask",
+    "inner.L_level.layers.1.mlp.gate_up_proj.mask",
+    "inner.L_level.layers.1.mlp.down_proj.mask"
+  ],
+  "outstanding": [
+    "Confirm checkpoint training-input/task-ID map; same builder and table size are insufficient alone",
+    "Confirm historical FixedPointOptimizer semantics, including 0.01 patience improvement threshold",
+    "This single-view float32 pilot does not reproduce reported augmentation-voted pass@2"
+  ]
+}

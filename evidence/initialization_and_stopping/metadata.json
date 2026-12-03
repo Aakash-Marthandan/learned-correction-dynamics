@@ -1,0 +1,108 @@
+{
+  "draw_seed": 20261001,
+  "draw_shape": "iteration (1..16), puzzle (original validation ids)",
+  "draws": {
+    "46000": [
+      "ri_new_1",
+      "rifix_new_1",
+      "ri_new_2",
+      "rifix_new_2"
+    ],
+    "90000": [
+      "ri_new_1",
+      "rifix_new_1",
+      "ri_new_2",
+      "rifix_new_2"
+    ],
+    "94000": [
+      "ri_new_1",
+      "rifix_new_1",
+      "ri_new_2",
+      "rifix_new_2",
+      "ri_new_3",
+      "rifix_new_3",
+      "ri_new_4",
+      "rifix_new_4",
+      "ri_new_5",
+      "rifix_new_5",
+      "ri_new_6",
+      "rifix_new_6",
+      "ri_new_7",
+      "rifix_new_7",
+      "ri_new_8",
+      "rifix_new_8"
+    ],
+    "98000": [
+      "ri_new_1",
+      "rifix_new_1",
+      "ri_new_2",
+      "rifix_new_2"
+    ]
+  },
+  "initialization_seed": 4242,
+  "steps": [
+    46000,
+    90000,
+    94000,
+    98000
+  ],
+  "stop_alignment": "same row order as evidence/benchmark/attention_WIDTH_d64.npz; first_valid is zero-based, -1 means never valid",
+  "swap_numeric_gates": {
+    "114000": {
+      "original_flags_match": {
+        "F": true,
+        "G": true
+      },
+      "score_shift_max": {
+        "F<-hG": 0.0,
+        "F<-lG": 0.0,
+        "F<-perpG": 7.283303489202808e-07,
+        "F<-sham": 0.0,
+        "F<-zG": 0.0,
+        "G<-hF": 0.0,
+        "G<-lF": 0.0,
+        "G<-perpF": 8.058326415039119e-07,
+        "G<-zF": 0.0
+      }
+    },
+    "90000": {
+      "original_flags_match": {
+        "F": true,
+        "G": true
+      },
+      "score_shift_max": {
+        "F<-hG": 0.0,
+        "F<-lG": 0.0,
+        "F<-perpG": 8.362448298271374e-07,
+        "F<-sham": 0.0,
+        "F<-zG": 0.0,
+        "G<-hF": 0.0,
+        "G<-lF": 0.0,
+        "G<-perpF": 9.0327881707708e-07,
+        "G<-zF": 0.0
+      }
+    },
+    "94000": {
+      "original_flags_match": {
+        "F": true,
+        "G": true
+      },
+      "score_shift_max": {
+        "F<-hG": 0.0,
+        "F<-lG": 0.0,
+        "F<-perpG": 7.340277434764175e-07,
+        "F<-sham": 0.0,
+        "F<-zG": 0.0,
+        "G<-hF": 0.0,
+        "G<-lF": 0.0,
+        "G<-perpF": 8.605101129433024e-07,
+        "G<-zF": 0.0
+      }
+    }
+  },
+  "swap_steps": [
+    90000,
+    94000,
+    114000
+  ]
+}

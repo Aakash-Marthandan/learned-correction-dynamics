@@ -1,0 +1,12 @@
+{
+  "initially_correct": 94,
+  "initially_correct_and_correct_at_both_endpoints": 94,
+  "initially_wrong": 162,
+  "initially_wrong_solved": {
+    "both": 6,
+    "neither": 6,
+    "ordinary_only": 150,
+    "replay_only": 0
+  },
+  "puzzles": 256
+}

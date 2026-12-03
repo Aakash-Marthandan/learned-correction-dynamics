@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "shared_first_carry_by_identity": true,
+  "shared_first_logits_bitwise": true,
+  "original_A128_all_logits_matched": true,
+  "source_manifest_sha256": "0b44b42146c47e753c39e2127582ed4c73994f0f278ee9c2fad4cb53267d7cff"
+}

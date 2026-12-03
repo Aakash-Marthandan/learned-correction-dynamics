@@ -1,0 +1,1064 @@
+{
+  "status": "diagnostic; task-ID provenance remains unresolved; not admitted to manuscript",
+  "model": "FPRM ARC1 final EMA step_518071",
+  "dtype": "float32",
+  "device": "mps",
+  "batch": 8,
+  "torch": "2.14.0",
+  "numpy": "2.5.2",
+  "config": {
+    "batch_size": 8,
+    "seq_len": 900,
+    "puzzle_emb_ndim": 512,
+    "num_puzzle_identifiers": 876406,
+    "vocab_size": 12,
+    "H_cycles": 3,
+    "L_cycles": 6,
+    "n_backwards_L": 6,
+    "H_layers": 0,
+    "L_layers": 2,
+    "hidden_size": 512,
+    "expansion": 4.0,
+    "num_heads": 8,
+    "pos_encodings": "rope",
+    "rms_norm_eps": 1e-05,
+    "rope_theta": 10000.0,
+    "halt_max_steps": 1,
+    "halt_exploration_prob": 0.0,
+    "forward_dtype": "float32",
+    "mlp_t": false,
+    "puzzle_emb_len": 16,
+    "no_ACT_continue": true,
+    "q_logit_from_puzzle_emb": true,
+    "q_logit_detach_model": false,
+    "causal": false,
+    "softmax_temp": 1.0,
+    "norm_type": "pre-norm",
+    "norm_placement": "none",
+    "conv_type": "conv1d",
+    "conv_kernel_size": 4,
+    "conv_bias": false,
+    "residual_scale": "input-independent",
+    "alpha_1_init": 0.75,
+    "alpha_2_init": 0.25,
+    "normalize_input_injection": false,
+    "use_spec_norm_linear": false,
+    "outer_only": false,
+    "weight_dropout": 0.0,
+    "halting_mechanism": "fixed_point",
+    "max_iter": 8,
+    "max_iter_eval": 1000,
+    "variational_dropout": 0.0,
+    "jacobian_reg": "none",
+    "n_jacobian_samples": 0,
+    "jacobian_eps": 0.001,
+    "fp_thresh": 0.1,
+    "outlier_quantile": 0.25,
+    "stepsize": 1.0,
+    "stepsize_decay": 0.9,
+    "decay_patience": 5,
+    "eps": 1e-08,
+    "init_std": 1.0,
+    "additive_noise_std": 0.0,
+    "fixed_init": false,
+    "gamma_alpha": 4.0,
+    "gamma_scale": 16.6666666667,
+    "max_iter_dist": "det",
+    "expon_scale": 72.1347520444,
+    "disable_q_head": false,
+    "n_decode_steps": 0
+  },
+  "dependency_commit": "1f266ec8cadbc0578dedbae5a760cf3829c95e48",
+  "hub_revision": "0f20ef7cf2c0f444d9549a9372ce6f0e5adf637e",
+  "source_sha256": {
+    "paper/tools/fprm_arc_followup.py": "a7b0153ea114c276a4c6a81f665611806c41a0bb46c307f7a0dec2967f955a91",
+    "paper/final draft/experiments/fprm_arc1_assets/step_518071": "def6b01ca20982c63b9c319ecd6c8b8afd9e79dc6ba79cf4de3162488d1d36c6",
+    "paper/final draft/experiments/fprm_arc1_assets/fp_trm_singlez.py": "807dfe0f9522475cf974fbfb4290b724ecaa2cea65b3be6eeff3e18ce1237384",
+    "paper/final draft/experiments/fprm_arc1_assets/all_config.yaml": "93b7b90ecc5ce49d27375528724861fc818401e97748581a9bbb02142bcbd530",
+    "paper/final draft/experiments/fprm_arc1_assets/hub_manifest.json": "35e88f147456cc5e1ba15283a2166878466e04156e3a593bc322cf91355d2a51",
+    "paper/final draft/experiments/fprm_arc1_pilot_20260921_v2/protocol.json": "2a6a1464d9eb7f1444766acbf8447edea31258765105b6041e4e5f3e4b6466d0",
+    "paper/final draft/experiments/fprm_arc1_pilot_20260921_v2/queries.jsonl": "c7450e07295be85e2fcd19962c709d633428f75b4b0eea68db0189fc07332a6f",
+    "paper/final draft/experiments/fprm_arc1_pilot_20260921_v2/demonstrations.jsonl": "3aa3b60bad110710f9876ba8de4fba7beaa442dc81d9d0f92e220f5f66efcdce",
+    "paper/code/evidence/arc/model_data/canonical.npz": "d53f0c75ac33f35fed0740cde60702e61980837b5565caa9a4784a5ff572cf82",
+    "paper/code/evidence/arc/model_data/test/dataset.json": "71c5965306214dfdd362e034813c8ef63ac8974abb47d03c3814b9d6bd78ac9e",
+    "paper/code/evidence/arc/model_data/test_puzzles.json": "1b6ff27905c197a1d2dfa4f9896796cf6896e07d0d7a65a6bdcd42b000af6798",
+    "paper/code/evidence/arc/model_data/identifiers.json": "95acf068bf4c3cb26978a9901ec28c194c33a3d25ced5f99dbda30e055474bc1",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/config.py": "9e66cfb7d95a28bec4482057d64b128e784471847818c600e599f2a06bffae36",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/sparse_embedding.py": "9429742ce022918751331acf92c1a9b8d0f2f364e9acef5d71fb81b886c7a2d0",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/ema.py": "10f4dcbcda44dc044e51aeefa1344cc06e89b42c9d782d012dc018310e98c609",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/common.py": "fa749ad9b68ac0852f9cda157baa3a9c2ff8abaee973751b32b7cd010a4cf859",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/transformer.py": "3626c0957a2c7a81faddb16a6d88324cd0d19611d88ed1c103eec5fb00eda7a3",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/losses.py": "f473bed991a89798b8f2d34e2173d1be3e34e9cbc22c38d0902e34a06a0af9d1",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/layers.py": "b840343defa15008803fee1985ee2bcf74381096623108bcb01534776134c0e4",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/recursive_reasoning/trm_singlez.py": "c9c9aa2830bcaeb1a648124ea93ade936cb866757616e44f1bb892e17067f8f0",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/recursive_reasoning/trm_hier6.py": "942530c633b1487a94df239038d5879efc7fb21b78f18621613834272597991c",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/recursive_reasoning/hrm.py": "4add7acad96e8346b1cfeaa25c7ba09bb663fcc87b2259531cc37686d8b47ad4",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/recursive_reasoning/transformers_baseline.py": "bf2502cfd6ceca054c741f029c487bd69e1727b1b84954b557ffeacc78714440",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/recursive_reasoning/trm.py": "96baac5c5fe25240c7923a2a7ebc52e4f1ef29a61e47b0b8d3c0a6120749183b",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/fixed_point_reasoning/model_utils.py": "5f999d375f8f9a9f79c6048b25ed17b07da667c5d3d9dc5ebe2b9a257bab9646",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/fixed_point_reasoning/fprm_config.py": "fed89f8856103b116d926eef2172a538b02bc446e1a9ffc0ca0e331a10dbc5b7",
+    "paper/final draft/experiments/fprm_arc1_assets/source/models/fixed_point_reasoning/fprm.py": "bd1dfb8f67ecd670b21d0f966098552c37c464b1cdd11224b8c37da18bb5d520",
+    "paper/final draft/experiments/fprm_arc1_assets/source/dataset/build_state_tracking_dataset.py": "2ceb2da24277c06947e3f4558fca8809f356d3af82c5e68edf47ca0cc2b9e504",
+    "paper/final draft/experiments/fprm_arc1_assets/source/dataset/build_maze_dataset.py": "839f29bf5f9fa98f3620572691bc7b869d818b4d38907c4a7b3bdaec6931965b",
+    "paper/final draft/experiments/fprm_arc1_assets/source/dataset/common.py": "be9d442d6a72a9351fda551ac1aeb05328512417faf6e8b7ed481915470f24d6",
+    "paper/final draft/experiments/fprm_arc1_assets/source/dataset/build_arc_dataset.py": "c6ccf29d2c0391f710a36b4b2ee8a1ea039e6624d64eb1a725d504f838440b09",
+    "paper/final draft/experiments/fprm_arc1_assets/source/dataset/build_sudoku_dataset.py": "cc32c37ae4abe867d362ab2f636dadbf664081f3f14fa4c41768ac976095050d",
+    "paper/code/adapters/arc/run.py": "2ccd7f29917645e347daba652c1524c01889da4e270fcb7a45d4d43777b21004",
+    "paper/code/adapters/arc/field_models_arc.py": "5068231f3620d0270691b37501def6823f4942e72a17a1bcf66ce640b049ac9c",
+    "paper/code/adapters/arc/arc_shims/mps_patches.py": "e02b529050b54b4e9f9f42942ff6a49f7d3b8a33a740fee84610ef54992f2944",
+    "paper/code/adapters/arc/arc_shims/argdantic.py": "7bd3966434ba9269db8a237206010504dc24934afedf97613584ff1e16b6a1a5",
+    "runs/field_ckpts/src/TRM_alphaxiv/src/trm/evaluation/arc.py": "0a7f3b3de3aca23703debf35f606eb542a1a85518c1e3f1bb090eaa40d09ad63",
+    "runs/field_ckpts/src/TRM_alphaxiv/src/trm/data/build_arc_dataset.py": "351fcb9d8ca4d2017bc731c54c37a9cfe0792eb0bfcafbbd17b665fb54a0cd1b",
+    "runs/field_ckpts/src/TRM_alphaxiv/src/trm/data/common.py": "be9d442d6a72a9351fda551ac1aeb05328512417faf6e8b7ed481915470f24d6"
+  },
+  "nonlearned_missing_keys": [
+    "inner.lm_head.mask",
+    "inner.q_head.mask",
+    "inner.L_level.layers.0.self_attn.qkv_proj.mask",
+    "inner.L_level.layers.0.self_attn.o_proj.mask",
+    "inner.L_level.layers.0.mlp.gate_up_proj.mask",
+    "inner.L_level.layers.0.mlp.down_proj.mask",
+    "inner.L_level.layers.1.self_attn.qkv_proj.mask",
+    "inner.L_level.layers.1.self_attn.o_proj.mask",
+    "inner.L_level.layers.1.mlp.gate_up_proj.mask",
+    "inner.L_level.layers.1.mlp.down_proj.mask"
+  ],
+  "plans": [
+    {
+      "arm": "release_margin001",
+      "split": "queries",
+      "n": 40,
+      "draws": 4
+    },
+    {
+      "arm": "release_margin001",
+      "split": "demonstrations",
+      "n": 150,
+      "draws": 1
+    },
+    {
+      "arm": "strict_margin000",
+      "split": "queries",
+      "n": 40,
+      "draws": 4
+    },
+    {
+      "arm": "strict_margin000",
+      "split": "demonstrations",
+      "n": 150,
+      "draws": 1
+    },
+    {
+      "arm": "release_margin001_deranged_ids",
+      "split": "demonstrations",
+      "n": 150,
+      "draws": 1
+    }
+  ],
+  "query_indices": [
+    22,
+    40,
+    59,
+    67,
+    75,
+    79,
+    82,
+    94,
+    97,
+    102,
+    121,
+    124,
+    126,
+    134,
+    147,
+    149,
+    167,
+    172,
+    179,
+    184,
+    185,
+    205,
+    209,
+    222,
+    223,
+    229,
+    238,
+    257,
+    269,
+    272,
+    273,
+    296,
+    304,
+    326,
+    363,
+    373,
+    386,
+    397,
+    406,
+    418
+  ],
+  "query_keys": [
+    [
+      "c3202e5a",
+      0
+    ],
+    [
+      "4e45f183",
+      0
+    ],
+    [
+      "1acc24af",
+      0
+    ],
+    [
+      "ed98d772",
+      0
+    ],
+    [
+      "47996f11",
+      0
+    ],
+    [
+      "9c56f360",
+      0
+    ],
+    [
+      "4acc7107",
+      0
+    ],
+    [
+      "bf699163",
+      0
+    ],
+    [
+      "cad67732",
+      0
+    ],
+    [
+      "3f23242b",
+      0
+    ],
+    [
+      "2685904e",
+      0
+    ],
+    [
+      "c48954c1",
+      0
+    ],
+    [
+      "c074846d",
+      0
+    ],
+    [
+      "baf41dbf",
+      0
+    ],
+    [
+      "12422b43",
+      0
+    ],
+    [
+      "992798f6",
+      0
+    ],
+    [
+      "009d5c81",
+      0
+    ],
+    [
+      "d4b1c2b1",
+      0
+    ],
+    [
+      "319f2597",
+      0
+    ],
+    [
+      "e345f17b",
+      1
+    ],
+    [
+      "85fa5666",
+      0
+    ],
+    [
+      "506d28a5",
+      0
+    ],
+    [
+      "414297c0",
+      0
+    ],
+    [
+      "aa300dc3",
+      0
+    ],
+    [
+      "15663ba9",
+      0
+    ],
+    [
+      "e7b06bea",
+      0
+    ],
+    [
+      "070dd51e",
+      0
+    ],
+    [
+      "7ee1c6ea",
+      0
+    ],
+    [
+      "20981f0e",
+      0
+    ],
+    [
+      "9110e3c5",
+      1
+    ],
+    [
+      "67b4a34d",
+      0
+    ],
+    [
+      "a3f84088",
+      0
+    ],
+    [
+      "c62e2108",
+      0
+    ],
+    [
+      "af24b4cc",
+      0
+    ],
+    [
+      "55059096",
+      0
+    ],
+    [
+      "4852f2fa",
+      0
+    ],
+    [
+      "e872b94a",
+      0
+    ],
+    [
+      "782b5218",
+      0
+    ],
+    [
+      "dc2e9a9d",
+      0
+    ],
+    [
+      "62ab2642",
+      0
+    ]
+  ],
+  "demonstration_keys": [
+    [
+      "c3202e5a",
+      0
+    ],
+    [
+      "c3202e5a",
+      1
+    ],
+    [
+      "c3202e5a",
+      2
+    ],
+    [
+      "4e45f183",
+      0
+    ],
+    [
+      "4e45f183",
+      1
+    ],
+    [
+      "4e45f183",
+      2
+    ],
+    [
+      "1acc24af",
+      0
+    ],
+    [
+      "1acc24af",
+      1
+    ],
+    [
+      "1acc24af",
+      2
+    ],
+    [
+      "1acc24af",
+      3
+    ],
+    [
+      "ed98d772",
+      0
+    ],
+    [
+      "ed98d772",
+      1
+    ],
+    [
+      "ed98d772",
+      2
+    ],
+    [
+      "ed98d772",
+      3
+    ],
+    [
+      "ed98d772",
+      4
+    ],
+    [
+      "47996f11",
+      0
+    ],
+    [
+      "47996f11",
+      1
+    ],
+    [
+      "47996f11",
+      2
+    ],
+    [
+      "47996f11",
+      3
+    ],
+    [
+      "9c56f360",
+      0
+    ],
+    [
+      "9c56f360",
+      1
+    ],
+    [
+      "9c56f360",
+      2
+    ],
+    [
+      "4acc7107",
+      0
+    ],
+    [
+      "4acc7107",
+      1
+    ],
+    [
+      "4acc7107",
+      2
+    ],
+    [
+      "4acc7107",
+      3
+    ],
+    [
+      "bf699163",
+      0
+    ],
+    [
+      "bf699163",
+      1
+    ],
+    [
+      "cad67732",
+      0
+    ],
+    [
+      "cad67732",
+      1
+    ],
+    [
+      "cad67732",
+      2
+    ],
+    [
+      "3f23242b",
+      0
+    ],
+    [
+      "3f23242b",
+      1
+    ],
+    [
+      "2685904e",
+      0
+    ],
+    [
+      "2685904e",
+      1
+    ],
+    [
+      "2685904e",
+      2
+    ],
+    [
+      "2685904e",
+      3
+    ],
+    [
+      "2685904e",
+      4
+    ],
+    [
+      "2685904e",
+      5
+    ],
+    [
+      "c48954c1",
+      0
+    ],
+    [
+      "c48954c1",
+      1
+    ],
+    [
+      "c48954c1",
+      2
+    ],
+    [
+      "c074846d",
+      0
+    ],
+    [
+      "c074846d",
+      1
+    ],
+    [
+      "c074846d",
+      2
+    ],
+    [
+      "c074846d",
+      3
+    ],
+    [
+      "c074846d",
+      4
+    ],
+    [
+      "baf41dbf",
+      0
+    ],
+    [
+      "baf41dbf",
+      1
+    ],
+    [
+      "baf41dbf",
+      2
+    ],
+    [
+      "12422b43",
+      0
+    ],
+    [
+      "12422b43",
+      1
+    ],
+    [
+      "12422b43",
+      2
+    ],
+    [
+      "12422b43",
+      3
+    ],
+    [
+      "12422b43",
+      4
+    ],
+    [
+      "992798f6",
+      0
+    ],
+    [
+      "992798f6",
+      1
+    ],
+    [
+      "992798f6",
+      2
+    ],
+    [
+      "992798f6",
+      3
+    ],
+    [
+      "009d5c81",
+      0
+    ],
+    [
+      "009d5c81",
+      1
+    ],
+    [
+      "009d5c81",
+      2
+    ],
+    [
+      "009d5c81",
+      3
+    ],
+    [
+      "009d5c81",
+      4
+    ],
+    [
+      "d4b1c2b1",
+      0
+    ],
+    [
+      "d4b1c2b1",
+      1
+    ],
+    [
+      "d4b1c2b1",
+      2
+    ],
+    [
+      "d4b1c2b1",
+      3
+    ],
+    [
+      "d4b1c2b1",
+      4
+    ],
+    [
+      "d4b1c2b1",
+      5
+    ],
+    [
+      "d4b1c2b1",
+      6
+    ],
+    [
+      "319f2597",
+      0
+    ],
+    [
+      "319f2597",
+      1
+    ],
+    [
+      "319f2597",
+      2
+    ],
+    [
+      "e345f17b",
+      0
+    ],
+    [
+      "e345f17b",
+      1
+    ],
+    [
+      "e345f17b",
+      2
+    ],
+    [
+      "e345f17b",
+      3
+    ],
+    [
+      "85fa5666",
+      0
+    ],
+    [
+      "85fa5666",
+      1
+    ],
+    [
+      "85fa5666",
+      2
+    ],
+    [
+      "85fa5666",
+      3
+    ],
+    [
+      "506d28a5",
+      0
+    ],
+    [
+      "506d28a5",
+      1
+    ],
+    [
+      "506d28a5",
+      2
+    ],
+    [
+      "506d28a5",
+      3
+    ],
+    [
+      "414297c0",
+      0
+    ],
+    [
+      "414297c0",
+      1
+    ],
+    [
+      "414297c0",
+      2
+    ],
+    [
+      "aa300dc3",
+      0
+    ],
+    [
+      "aa300dc3",
+      1
+    ],
+    [
+      "aa300dc3",
+      2
+    ],
+    [
+      "aa300dc3",
+      3
+    ],
+    [
+      "15663ba9",
+      0
+    ],
+    [
+      "15663ba9",
+      1
+    ],
+    [
+      "15663ba9",
+      2
+    ],
+    [
+      "e7b06bea",
+      0
+    ],
+    [
+      "e7b06bea",
+      1
+    ],
+    [
+      "e7b06bea",
+      2
+    ],
+    [
+      "e7b06bea",
+      3
+    ],
+    [
+      "e7b06bea",
+      4
+    ],
+    [
+      "070dd51e",
+      0
+    ],
+    [
+      "070dd51e",
+      1
+    ],
+    [
+      "7ee1c6ea",
+      0
+    ],
+    [
+      "7ee1c6ea",
+      1
+    ],
+    [
+      "7ee1c6ea",
+      2
+    ],
+    [
+      "20981f0e",
+      0
+    ],
+    [
+      "20981f0e",
+      1
+    ],
+    [
+      "20981f0e",
+      2
+    ],
+    [
+      "9110e3c5",
+      0
+    ],
+    [
+      "9110e3c5",
+      1
+    ],
+    [
+      "9110e3c5",
+      2
+    ],
+    [
+      "9110e3c5",
+      3
+    ],
+    [
+      "9110e3c5",
+      4
+    ],
+    [
+      "9110e3c5",
+      5
+    ],
+    [
+      "9110e3c5",
+      6
+    ],
+    [
+      "67b4a34d",
+      0
+    ],
+    [
+      "67b4a34d",
+      1
+    ],
+    [
+      "67b4a34d",
+      2
+    ],
+    [
+      "a3f84088",
+      0
+    ],
+    [
+      "a3f84088",
+      1
+    ],
+    [
+      "a3f84088",
+      2
+    ],
+    [
+      "a3f84088",
+      3
+    ],
+    [
+      "c62e2108",
+      0
+    ],
+    [
+      "c62e2108",
+      1
+    ],
+    [
+      "c62e2108",
+      2
+    ],
+    [
+      "af24b4cc",
+      0
+    ],
+    [
+      "af24b4cc",
+      1
+    ],
+    [
+      "af24b4cc",
+      2
+    ],
+    [
+      "55059096",
+      0
+    ],
+    [
+      "55059096",
+      1
+    ],
+    [
+      "55059096",
+      2
+    ],
+    [
+      "4852f2fa",
+      0
+    ],
+    [
+      "4852f2fa",
+      1
+    ],
+    [
+      "4852f2fa",
+      2
+    ],
+    [
+      "4852f2fa",
+      3
+    ],
+    [
+      "4852f2fa",
+      4
+    ],
+    [
+      "e872b94a",
+      0
+    ],
+    [
+      "e872b94a",
+      1
+    ],
+    [
+      "e872b94a",
+      2
+    ],
+    [
+      "e872b94a",
+      3
+    ],
+    [
+      "782b5218",
+      0
+    ],
+    [
+      "782b5218",
+      1
+    ],
+    [
+      "782b5218",
+      2
+    ],
+    [
+      "dc2e9a9d",
+      0
+    ],
+    [
+      "dc2e9a9d",
+      1
+    ],
+    [
+      "dc2e9a9d",
+      2
+    ],
+    [
+      "62ab2642",
+      0
+    ],
+    [
+      "62ab2642",
+      1
+    ],
+    [
+      "62ab2642",
+      2
+    ]
+  ],
+  "task_ids": {
+    "c3202e5a": 382183,
+    "4e45f183": 397133,
+    "1acc24af": 414373,
+    "ed98d772": 420530,
+    "47996f11": 428113,
+    "9c56f360": 431125,
+    "4acc7107": 432773,
+    "bf699163": 443934,
+    "cad67732": 446937,
+    "3f23242b": 451517,
+    "2685904e": 467835,
+    "c48954c1": 470838,
+    "c074846d": 472840,
+    "baf41dbf": 479847,
+    "12422b43": 492010,
+    "992798f6": 494012,
+    "009d5c81": 508825,
+    "d4b1c2b1": 512901,
+    "319f2597": 519483,
+    "e345f17b": 523487,
+    "85fa5666": 524488,
+    "506d28a5": 543082,
+    "414297c0": 547086,
+    "aa300dc3": 558824,
+    "15663ba9": 559400,
+    "e7b06bea": 564556,
+    "070dd51e": 573565,
+    "7ee1c6ea": 589307,
+    "20981f0e": 600469,
+    "9110e3c5": 602046,
+    "67b4a34d": 603047,
+    "a3f84088": 622590,
+    "c62e2108": 628747,
+    "af24b4cc": 649768,
+    "55059096": 683449,
+    "4852f2fa": 692105,
+    "e872b94a": 701265,
+    "782b5218": 710920,
+    "dc2e9a9d": 718928,
+    "62ab2642": 729514
+  },
+  "deranged_task_ids": {
+    "c3202e5a": 397133,
+    "4e45f183": 414373,
+    "1acc24af": 420530,
+    "ed98d772": 428113,
+    "47996f11": 431125,
+    "9c56f360": 432773,
+    "4acc7107": 443934,
+    "bf699163": 446937,
+    "cad67732": 451517,
+    "3f23242b": 467835,
+    "2685904e": 470838,
+    "c48954c1": 472840,
+    "c074846d": 479847,
+    "baf41dbf": 492010,
+    "12422b43": 494012,
+    "992798f6": 508825,
+    "009d5c81": 512901,
+    "d4b1c2b1": 519483,
+    "319f2597": 523487,
+    "e345f17b": 524488,
+    "85fa5666": 543082,
+    "506d28a5": 547086,
+    "414297c0": 558824,
+    "aa300dc3": 559400,
+    "15663ba9": 564556,
+    "e7b06bea": 573565,
+    "070dd51e": 589307,
+    "7ee1c6ea": 600469,
+    "20981f0e": 602046,
+    "9110e3c5": 603047,
+    "67b4a34d": 622590,
+    "a3f84088": 628747,
+    "c62e2108": 649768,
+    "af24b4cc": 683449,
+    "55059096": 692105,
+    "4852f2fa": 701265,
+    "e872b94a": 710920,
+    "782b5218": 718928,
+    "dc2e9a9d": 729514,
+    "62ab2642": 382183
+  },
+  "seed_rule": "queries: 20260921 + batch_offset*100 + draw; demonstrations: 30260921 + batch_offset; identical seeds across arms",
+  "solver_intervention": "Only patience improvement margin changes from 0.01 to 0.0; decay remains 0.9, patience 5, threshold 0.1",
+  "release_history": "0.01 appears in initial code commit 9e0ebf3 (June 21); removed in 68e118c (June 24). Paper Algorithm 1 uses strict improvement without margin.",
+  "halting": "Released wrapper: batch-max proposal residual <0.1 OR batch-max damping step <1e-3 OR 1000 iterations",
+  "residual": "Maximum across tokens of infinity-norm proposal difference divided by proposal infinity norm plus epsilon; pre-damping, not actual damped update size",
+  "selector": "Endpoint minimum residual or maximum Q; earliest draw wins exact ties; oracle coverage is not deployable accuracy",
+  "hypotheses": [
+    "Solver margin may affect stopping, preservation, candidate coverage or selected answers",
+    "Replacing task IDs should impair demonstration fit if the reconstructed table supplies useful conditioning"
+  ],
+  "limitations": [
+    "Task-ID table size and shared builder do not certify historical training-input order",
+    "Task-ID negative control tests functional conditioning, not exact provenance or unseen-task generalization",
+    "40 identity-view queries; not published augmentation-voted pass@2; no threshold will be chosen by best test accuracy",
+    "Batch-global halting makes batch composition part of the protocol; small steps or decoded persistence are not proof of fixed points"
+  ]
+}

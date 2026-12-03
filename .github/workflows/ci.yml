@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  recount:
+    name: Recount saved observations (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements-recount.txt
+      - run: python scripts/verify_release.py --strict
+      - run: python -m reproduce --skip-verify
+
+  tests:
+    name: Tests (ubuntu-latest)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pytest
+        env:
+          JAX_PLATFORMS: cpu
+      - name: Redraw the figures added in the arXiv edition
+        run: |
+          python figures/architecture.py outputs/figures/architecture.pdf
+          python figures/depth.py outputs/figures/depth.pdf

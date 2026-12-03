@@ -1,0 +1,28 @@
+{
+  "attention_192_seeds": {
+    "0": {
+      "added_iterations": 0.4504169958324069,
+      "mean_iterations_cap_16": 3.1685746453288424,
+      "mean_iterations_cap_64": 3.6189916411612493,
+      "recovery_pct": 85.70171579410471,
+      "solved_at_17_to_64": 9740,
+      "unfinished_at_16": 11365
+    },
+    "1": {
+      "added_iterations": 0.5479793559862438,
+      "mean_iterations_cap_16": 3.0746666162077267,
+      "mean_iterations_cap_64": 3.6226459721939706,
+      "recovery_pct": 81.83919037373497,
+      "solved_at_17_to_64": 10270,
+      "unfinished_at_16": 12549
+    },
+    "2": {
+      "added_iterations": 0.48181585956015605,
+      "mean_iterations_cap_16": 3.431423935513475,
+      "mean_iterations_cap_64": 3.913239795073631,
+      "recovery_pct": 90.52896725440806,
+      "solved_at_17_to_64": 12579,
+      "unfinished_at_16": 13895
+    }
+  }
+}

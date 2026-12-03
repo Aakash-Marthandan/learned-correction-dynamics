@@ -1,0 +1,25 @@
+{
+  "width": 192,
+  "checkpoint_step": 40000,
+  "ema": true,
+  "checkpoint_sha256": "e4a25230dde3179e1715926614d2cbdb3df368e88a2700d7544cabe16221d905",
+  "source_checkpoint_sha256": "01b1f6c2de358dbabdf48aab4f27447d17bfbe335576db1748ccb0882b8dd2cd",
+  "source_manifest_sha256": "0b44b42146c47e753c39e2127582ed4c73994f0f278ee9c2fad4cb53267d7cff",
+  "batch": 128,
+  "steps": 16,
+  "backend": "cpu",
+  "devices": [
+    "cpu:0"
+  ],
+  "jax": "0.10.2",
+  "numpy": "2.5.1",
+  "python": "3.14.7",
+  "matmul_precision": "None",
+  "changed_message_leaves": [
+    "(DictKey(key='dec'), DictKey(key='blocks'), SequenceKey(idx=0), DictKey(key='fc'))",
+    "(DictKey(key='dec'), DictKey(key='blocks'), SequenceKey(idx=1), DictKey(key='fc'))"
+  ],
+  "full_vocabulary": true,
+  "operating_system": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "process_id": 2010
+}

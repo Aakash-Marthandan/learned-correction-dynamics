@@ -1,0 +1,282 @@
+{
+  "convention": "Recount dense inference MACs for the released ladder and official SE-RRM.\n\nRun with NumPy, PyTorch, PyYAML, einops and pydantic installed:\n  python paper/tools/compute_comparison.py --se-rrm-source /path/to/SE-RRM\nThe source checkout must be at SE_COMMIT below. No pretrained SE-RRM weights\nor test puzzles are needed: its randomly initialized official module is executed\nonce to verify operation shapes and recurrence counts, not accuracy or speed.\n\nOne scalar multiply-accumulate is one MAC. Count dense linear projections and\nattention score/value contractions, including computed masked entries and every\nouter-step readout. Exclude nonlinearities, normalization, rotary arithmetic,\nsoftmax, elementwise operations and memory traffic. Include our auxiliary-head\nprojection even when unused by fixed-depth inference. This is an architectural\narithmetic count, not measured latency or a compiler's total-FLOP estimate.\n",
+  "models": {
+    "attention_128": {
+      "parameters": 623365,
+      "selected_step": 42000,
+      "width": 128,
+      "fields": 9,
+      "positions": 81,
+      "stack_applications_per_iteration": 21,
+      "per_stack_parts": {
+        "position_projections": 95551488,
+        "position_scores_and_values": 30233088,
+        "field_value_projection": 23887872,
+        "field_qk_projections": 47775744,
+        "field_scores": 1679616,
+        "field_values": 1679616,
+        "channel_swiglu": 286654464
+      },
+      "readout_macs": 93568,
+      "dense_macs_per_iteration": 10236793216,
+      "accuracy_percent": {
+        "16": 95.44852478558893,
+        "64": 99.47916913048209
+      },
+      "accuracy_source": "released full-test counts in evidence/models.json",
+      "dense_gmacs_per_iteration": 10.236793216,
+      "dense_tmacs_per_puzzle": {
+        "16": 0.163788691456,
+        "64": 0.655154765824
+      },
+      "mac_ratio_to_se_rrm_same_depth": 0.29544246730778706
+    },
+    "attention_192": {
+      "parameters": 1057925,
+      "selected_step": 40000,
+      "width": 192,
+      "fields": 9,
+      "positions": 81,
+      "stack_applications_per_iteration": 21,
+      "per_stack_parts": {
+        "position_projections": 214990848,
+        "position_scores_and_values": 45349632,
+        "field_value_projection": 53747712,
+        "field_qk_projections": 71663616,
+        "field_scores": 1679616,
+        "field_values": 2519424,
+        "channel_swiglu": 429981696
+      },
+      "readout_macs": 140352,
+      "dense_macs_per_iteration": 17218723776,
+      "accuracy_percent": {
+        "16": 97.311878822856,
+        "64": 99.61564479429309
+      },
+      "accuracy_source": "released full-test counts in evidence/models.json",
+      "dense_gmacs_per_iteration": 17.218723776,
+      "dense_tmacs_per_puzzle": {
+        "16": 0.275499580416,
+        "64": 1.101998321664
+      },
+      "mac_ratio_to_se_rrm_same_depth": 0.4969468591317783
+    },
+    "attention_256": {
+      "parameters": 1967621,
+      "selected_step": 46000,
+      "width": 256,
+      "fields": 9,
+      "positions": 81,
+      "stack_applications_per_iteration": 21,
+      "per_stack_parts": {
+        "position_projections": 382205952,
+        "position_scores_and_values": 60466176,
+        "field_value_projection": 95551488,
+        "field_qk_projections": 95551488,
+        "field_scores": 1679616,
+        "field_values": 3359232,
+        "channel_swiglu": 859963392
+      },
+      "readout_macs": 187136,
+      "dense_macs_per_iteration": 31474511360,
+      "accuracy_percent": {
+        "16": 97.93110462503489,
+        "64": 99.61682742569526
+      },
+      "accuracy_source": "released full-test counts in evidence/models.json",
+      "dense_gmacs_per_iteration": 31.47451136,
+      "dense_tmacs_per_puzzle": {
+        "16": 0.50359218176,
+        "64": 2.01436872704
+      },
+      "mac_ratio_to_se_rrm_same_depth": 0.9083808862106619
+    },
+    "mlp_192_seed0": {
+      "parameters": 789125,
+      "selected_step": 46000,
+      "width": 192,
+      "fields": 9,
+      "positions": 81,
+      "stack_applications_per_iteration": 21,
+      "per_stack_parts": {
+        "position_swiglu": 214990848,
+        "field_value_projection": 53747712,
+        "channel_swiglu": 429981696
+      },
+      "readout_macs": 140352,
+      "dense_macs_per_iteration": 14673265728,
+      "accuracy_percent": {
+        "16": 95.90596661195025,
+        "64": 99.15536465256655
+      },
+      "accuracy_source": "released full-test counts in evidence/models.json",
+      "dense_gmacs_per_iteration": 14.673265728,
+      "dense_tmacs_per_puzzle": {
+        "16": 0.234772251648,
+        "64": 0.939089006592
+      },
+      "mac_ratio_to_se_rrm_same_depth": 0.4234827976565344
+    },
+    "mlp_192_seed1": {
+      "parameters": 789125,
+      "selected_step": 46000,
+      "width": 192,
+      "fields": 9,
+      "positions": 81,
+      "stack_applications_per_iteration": 21,
+      "per_stack_parts": {
+        "position_swiglu": 214990848,
+        "field_value_projection": 53747712,
+        "channel_swiglu": 429981696
+      },
+      "readout_macs": 140352,
+      "dense_macs_per_iteration": 14673265728,
+      "accuracy_percent": {
+        "16": 94.82338582639917,
+        "64": 98.81689554526403
+      },
+      "accuracy_source": "released full-test counts in evidence/models.json",
+      "dense_gmacs_per_iteration": 14.673265728,
+      "dense_tmacs_per_puzzle": {
+        "16": 0.234772251648,
+        "64": 0.939089006592
+      },
+      "mac_ratio_to_se_rrm_same_depth": 0.4234827976565344
+    },
+    "mlp_192_seed2": {
+      "parameters": 789125,
+      "selected_step": 46000,
+      "width": 192,
+      "fields": 9,
+      "positions": 81,
+      "stack_applications_per_iteration": 21,
+      "per_stack_parts": {
+        "position_swiglu": 214990848,
+        "field_value_projection": 53747712,
+        "channel_swiglu": 429981696
+      },
+      "readout_macs": 140352,
+      "dense_macs_per_iteration": 14673265728,
+      "accuracy_percent": {
+        "16": 95.48731509558027,
+        "64": 99.17688854408614
+      },
+      "accuracy_source": "released full-test counts in evidence/models.json",
+      "dense_gmacs_per_iteration": 14.673265728,
+      "dense_tmacs_per_puzzle": {
+        "16": 0.234772251648,
+        "64": 0.939089006592
+      },
+      "mac_ratio_to_se_rrm_same_depth": 0.4234827976565344
+    },
+    "se_rrm_rope2d": {
+      "parameters": 1970176,
+      "width": 256,
+      "fields": 11,
+      "positions": 85,
+      "stack_applications_per_iteration": 18,
+      "per_stack_parts": {
+        "position_projections": 490209280,
+        "position_scores_and_values": 81382400,
+        "symbol_projections": 245104640,
+        "symbol_scores_and_values": 5265920,
+        "channel_swiglu": 1102970880
+      },
+      "readout_macs": 228096,
+      "dense_macs_per_iteration": 34649024256,
+      "accuracy_percent": {
+        "16": 93.73,
+        "64": 98.22
+      },
+      "accuracy_source": "SE-RRM v1 Table 2, RoPE2D; published, not rerun",
+      "paper": "https://arxiv.org/html/2603.02193v1",
+      "config": {
+        "halt_exploration_prob": 0.05,
+        "halt_max_steps": 16,
+        "puzzle_emb_ndim": 0,
+        "H_cycles": 3,
+        "L_cycles": 6,
+        "H_layers": 0,
+        "L_layers": 2,
+        "hidden_size": 256,
+        "num_heads": 4,
+        "num_heads_t": 2,
+        "head_dim": 64,
+        "head_dim_t": 64,
+        "expansion": 4,
+        "pos_encodings": "rope2d",
+        "forward_dtype": "float32",
+        "equivariant_symbols": true,
+        "add_tokens": 4,
+        "dropout": 0.2,
+        "batch_size": 1,
+        "seq_len": 81,
+        "vocab_size": 11,
+        "num_puzzle_identifiers": 1
+      },
+      "verification": {
+        "linear_macs": 33089354496,
+        "attention_macs": 1559669760,
+        "stack_calls": 18,
+        "torch_version": "2.14.0",
+        "dtype": "float32",
+        "native_dtype": "bfloat16",
+        "cpu_sdpa_layout_copy": true,
+        "weights": "random; execution verifies arithmetic shapes only"
+      },
+      "dense_gmacs_per_iteration": 34.649024256,
+      "dense_tmacs_per_puzzle": {
+        "16": 0.554384388096,
+        "64": 2.217537552384
+      },
+      "mac_ratio_to_se_rrm_same_depth": 1.0
+    }
+  },
+  "local_sources": {
+    "paper/code/evidence/models.json": "69d3146bea878f7f56f2928a1564975f34b1b4488eb1255af8359a227ad4eca5",
+    "paper/code/src/recursive_reasoning/checkpoints.py": "61d31c5e55e619a96c8b2745b430f0caba475b7c58547330df670a42fb21fb88",
+    "paper/code/src/qhrrn2/dec_cell.py": "ed2aded860ddc74c9310335b04a9114f4b7eb3d61fdfb610ea7a60d910fd990e",
+    "paper/code/src/qhrrn2/trm_cell.py": "e64c0a9a00908b044333bf85df065f0320f503e4be9402bceee815b0fd9ac6fd",
+    "paper/code/checkpoints/attention_128.npz": "80f5c885bce8cea309fe5ae247136747a1ca40d0ca44050944cf3629971b9202",
+    "paper/code/checkpoints/attention_192.npz": "e4a25230dde3179e1715926614d2cbdb3df368e88a2700d7544cabe16221d905",
+    "paper/code/checkpoints/attention_256.npz": "f1d75cb7b8d99866af25c14bc4e584c0419b5ce3e0856d7293fe90e96f909a92",
+    "paper/code/checkpoints/mlp_192_seed0.npz": "dacefe1790b3fc776af4bd7d8d1fbdf867a59d2f52cdf485c88ea0317563674a",
+    "paper/code/checkpoints/mlp_192_seed1.npz": "1fb326b03bb4ca03563f273b9e96fdbf03cc48a774618bfaf5a43813bb6d2bc8",
+    "paper/code/checkpoints/mlp_192_seed2.npz": "51cce562f9b39f9809f84fa75c2256f8ed67d4133c0988e054344e7bcd963d7e",
+    "paper/tools/compute_comparison.py": "1065e8729874ed725ce12ae868ffdda03cfd37d8ddfa1c8710ef2acb75860052"
+  },
+  "external_source": {
+    "repository": "https://github.com/ml-jku/SE-RRM",
+    "commit": "59ff163407fe217e5ddf44da520b67459fe3f4f9",
+    "files": {
+      "README.md": {
+        "sha256": "c0332857031f7c666f5d97607ed0720fcabe7527d6172dc41550cbbdfe99e582",
+        "url": "https://github.com/ml-jku/SE-RRM/blob/59ff163407fe217e5ddf44da520b67459fe3f4f9/README.md"
+      },
+      "config/arch/trm_equi.yaml": {
+        "sha256": "911c65074de64e0a4b0d1fac55b863fa8344623baf908e526093e7c49b75e9e0",
+        "url": "https://github.com/ml-jku/SE-RRM/blob/59ff163407fe217e5ddf44da520b67459fe3f4f9/config/arch/trm_equi.yaml"
+      },
+      "dataset/build_sudoku_dataset.py": {
+        "sha256": "9cd1c28c4b186d990b9d671f82e4697eac19ae63ac58c3c29a54c662f2da1ea4",
+        "url": "https://github.com/ml-jku/SE-RRM/blob/59ff163407fe217e5ddf44da520b67459fe3f4f9/dataset/build_sudoku_dataset.py"
+      },
+      "models/recursive_reasoning/trm_equi.py": {
+        "sha256": "f592950c1b0334a21f9b1f08ac08df679b6a72da75d29fdaae709e12f5219044",
+        "url": "https://github.com/ml-jku/SE-RRM/blob/59ff163407fe217e5ddf44da520b67459fe3f4f9/models/recursive_reasoning/trm_equi.py"
+      },
+      "models/layers.py": {
+        "sha256": "836d1268f7e947c94a38d3b5a7a341cda0883068451d1398066ee417900e121d",
+        "url": "https://github.com/ml-jku/SE-RRM/blob/59ff163407fe217e5ddf44da520b67459fe3f4f9/models/layers.py"
+      },
+      "models/common.py": {
+        "sha256": "fa749ad9b68ac0852f9cda157baa3a9c2ff8abaee973751b32b7cd010a4cf859",
+        "url": "https://github.com/ml-jku/SE-RRM/blob/59ff163407fe217e5ddf44da520b67459fe3f4f9/models/common.py"
+      },
+      "models/sparse_embedding.py": {
+        "sha256": "9429742ce022918751331acf92c1a9b8d0f2f364e9acef5d71fb81b886c7a2d0",
+        "url": "https://github.com/ml-jku/SE-RRM/blob/59ff163407fe217e5ddf44da520b67459fe3f4f9/models/sparse_embedding.py"
+      }
+    }
+  }
+}

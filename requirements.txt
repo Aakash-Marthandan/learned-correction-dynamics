@@ -1,0 +1,8 @@
+# Environment used for release verification; accelerator installation is separate.
+numpy==2.5.1
+jax==0.10.2
+jaxlib==0.10.2
+optax==0.2.8
+scipy==1.18.0
+matplotlib==3.11.1
+pytest==9.1.1
