@@ -2,7 +2,7 @@
 
 Code, model weights and per-puzzle records for the paper
 **Learned Correction Dynamics in Recursive Reasoning Models**
-by Aakash Marthandan (The City College of New York, CUNY) and Anita Raja (Hunter College, CUNY).
+by Aakash Marthandan (Graduate Center, City University of New York) and Anita Raja (Hunter College, City University of New York).
 
 [![CI](https://github.com/Aakash-Marthandan/learned-correction-dynamics/actions/workflows/ci.yml/badge.svg)](https://github.com/Aakash-Marthandan/learned-correction-dynamics/actions/workflows/ci.yml)
 
